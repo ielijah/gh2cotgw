@@ -259,5 +259,23 @@
     "offset": "039A70",
     "source": "Give ",
     "ru": "Дать "
+  },
+  {
+    "offset": "03D6D0",
+    "source": " is ",
+    "ru": ": ",
+    "terminate": true
+  },
+  {
+    "offset": "03D6B2",
+    "source": " is now ",
+    "ru": ": ",
+    "terminate": true
+  },
+  {
+    "offset": "03D6BC",
+    "source": ". Change it",
+    "ru": ". Менять?",
+    "terminate": true
   }
 ]

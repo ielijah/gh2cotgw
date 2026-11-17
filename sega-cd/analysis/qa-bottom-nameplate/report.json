@@ -1,0 +1,14 @@
+{
+  "iso_sha256": "26bfcdda984d8d522ec9f10b4016b90c4442b0f1141ec2062e6e151e4607b5a4",
+  "name_columns": 10,
+  "name_lines": 2,
+  "right_edge_tile": 14,
+  "checks": [
+    "statistics remain pixel-identical",
+    "long-to-short and close/reopen restore every pixel",
+    "44-column speech retains both name rows"
+  ],
+  "request": "Позвольте обратиться.",
+  "original_fragment": "この私めに",
+  "scope": "Native rendering on a cold-booted current build; prepared scene, not a complete event playthrough."
+}

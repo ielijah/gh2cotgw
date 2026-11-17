@@ -20,8 +20,10 @@ u=Uc(UC_ARCH_M68K,UC_MODE_BIG_ENDIAN);u.ctl_set_cpu_model(UC_CPU_M68K_M68000);u.
 def cstr(a):return bytes(u.mem_read(a,150)).split(b'\0')[0]
 captured=[]
 def hook(uc,pc,size,data):
- if pc not in (0x82000,0x17436):return
- sp=uc.reg_read(UC_M68K_REG_A7);ptr=int.from_bytes(uc.mem_read(sp+4,4),'big');captured.append(cstr(ptr))
+ if pc not in (0x82000,0x17436,0x67128,0xfd0c,0xfc16,0x10af8,0x66f8c,0x66fd6):return
+ sp=uc.reg_read(UC_M68K_REG_A7)
+ if pc in (0x82000,0x17436,0x10af8):
+  ptr=int.from_bytes(uc.mem_read(sp+4,4),'big');captured.append(cstr(ptr))
  uc.reg_write(UC_M68K_REG_D0,1);uc.reg_write(UC_M68K_REG_PC,int.from_bytes(uc.mem_read(sp,4),'big'));uc.reg_write(UC_M68K_REG_A7,sp+4)
 u.hook_add(UC_HOOK_CODE,hook)
 def call(fn,args):
@@ -32,6 +34,14 @@ def call(fn,args):
 entries=m['applied']+m['text_compositor']['relocated_texts'];byoff={int(e['offset'],16):e for e in entries if e['file']=='HEX.PRG;1'}
 def ptr(off):
  e=byoff[off];return 0xc000+e['storage_offset'] if 'storage_offset' in e else 0x66000+off
+for command, expected in [(2, 'Сюда нельзя\nидти маршем.'), (3, 'Здесь нельзя\nустроить засаду.')]:
+ captured.clear()
+ u.reg_write(UC_M68K_REG_D3, command)
+ u.mem_write(0x59ec8, b'stale name,%s:?\0')
+ call(0x6c844,[ptr(0x13cf8 if command==2 else 0x13cf2)])
+ assert len(captured)==1
+ assert '\n'.join(line.rstrip() for line in decode(captured[0]).split('\n'))==expected
+ assert cstr(0x59ec8)==b'stale name,%s:?'
 wave=json.loads((r/'analysis/battle-dialogue-wave.json').read_text('utf8'))
 for e in wave:
  off=int(e['offset'],16);raw=cstr(ptr(off));args=[];u.mem_write(0x80000,encode('Константин',pairs)+b'\0')
@@ -71,6 +81,12 @@ march_suffix=decode(cstr(ptr(0x13afa)))
 assert march_suffix.strip()=='' and (1+len(march_suffix))*2<=6,repr(march_suffix)
 tactical_format=decode(cstr(ptr(0x14248)))
 assert tactical_format=='%2d' and 2*2<=10,repr(tactical_format)
+for day in (1,9,10,30):
+ u.mem_write(0x80200,struct.pack('>I',day));captured.clear()
+ call(0x10214,[ptr(0x13af4),0x80200,0x82000]);out=decode(b''.join(captured))
+ assert out==f'{day:2d}д ' and len(out)==4,(day,out)
+assert files['HEX.PRG;1'][0x19fc:0x19fe]==bytes.fromhex('0006')
+assert files['HEX.PRG;1'][0x1a00:0x1a02]==bytes.fromhex('0003')
 # Reserve 17 columns for province number/name, then a separate defence field.
 assert files['HEX.PRG;1'][0xd780:0xd782]==bytes.fromhex('0014')
 for amount in (0,4,99,100,255):

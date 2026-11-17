@@ -1,16 +1,29 @@
 """Eighth Start-menu item: optional generated portraits, saved in unused bit 6."""
-import struct,sys
-from pathlib import Path
-from text_encoding import encode
+import struct
+from text_encoding import encode_stream
 TEXTS=[dict(ru='Новые карточки:')]
-ROOT=Path(__file__).resolve().parents[1]
+
+def portrait_icon():
+ """Two framed portrait cards, in the native menu palette and 32x16 tiles."""
+ p=[[9]*32 for _ in range(16)]
+ def box(x0,y0,x1,y1,color):
+  for y in range(y0,y1):
+   for x in range(x0,x1):p[y][x]=color
+ box(0,0,32,1,15);box(0,0,1,16,15)
+ box(0,15,32,16,1);box(31,0,32,16,1)
+ box(12,3,25,15,1);box(13,4,24,14,10);box(14,5,23,13,9)
+ box(7,1,22,14,1);box(8,2,21,13,10);box(9,3,20,12,1)
+ box(13,4,17,5,15);box(12,5,18,8,14);box(13,8,17,9,14)
+ box(14,9,16,10,14);box(12,10,18,11,10);box(10,11,20,12,10)
+ raw=bytearray(256)
+ for y in range(16):
+  for x in range(0,32,2):raw[(y//8*4+x//8)*32+y%8*4+x%8//2]=(p[y][x]<<4)|p[y][x+1]
+ return bytes(raw)
 
 def allocate(reserve,put,pairs,Code):
- text=reserve(32,'harem_option_text');put(text,encode(TEXTS[0]['ru'],pairs)+b'\0')
+ text=reserve(32,'harem_option_text');put(text,encode_stream(TEXTS[0]['ru'],pairs)+b'\0')
  label=reserve(256,'harem_option_label')
- sys.path.insert(0,str(ROOT.parent/'mega-drive/tools'))
- from menu_graphics import render
- put(label,render(bytes([0x99])*256,0xdc,'Образы',{},b''))
+ put(label,portrait_icon())
  handler=reserve(64,'harem_option_toggle')
  # Native boolean dialog uses positive bits. Invert only our bit around it,
  # so the saved zero/default means generated cards ON, including old saves.
@@ -26,10 +39,12 @@ def allocate(reserve,put,pairs,Code):
  c.emit('2f0f4878000248780004487800154878001942a74878001b4eb90000c0f44fef001c4fef0020')
  c.label('done');c.emit('4cdf7fff4e75')
  raw=c.finish();assert len(raw)<=192;put(draw,raw)
- return dict(text=text,label=label,handler=handler,handler_size=len(toggle),table=table,draw=draw,draw_size=len(raw),caption='Образы',option='Новые карточки',bit=6,default_enabled=True)
+ return dict(text=text,label=label,handler=handler,handler_size=len(toggle),table=table,draw=draw,draw_size=len(raw),icon='portrait_cards',option='Новые карточки',bit=6,default_enabled=True,clear_rows=16)
 
 def patches(d):
  return [('SMAIN.PRG;1',0x4b949,'07','08'),
+         # The native close routine still cleared only seven two-row items.
+         ('SMAIN.PRG;1',0xf56e,'4878000e','48780010'),
          ('SMAIN.PRG;1',0x26396,'0005990c',f'{0xc000+d["table"]:08x}'),
          ('SMAIN.PRG;1',0xf7d0,'4eb90001485a','4eb9'+f'{0xc000+d["draw"]:08x}')]
 

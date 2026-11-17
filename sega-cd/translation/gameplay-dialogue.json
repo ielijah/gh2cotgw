@@ -311,8 +311,11 @@
     "file": "SMAIN.PRG;1",
     "offset": "28740",
     "ja": "ｲｶﾅﾙ部隊ｦ\n徴兵ｼﾏｽｶ          ",
-    "ru": "Какие войска\nнабирать?",
-    "kind": "gameplay_dialogue"
+    "ru": "Набирать              ",
+    "layout_note": "Рамка на 22 колонки; recruitment_text.py обновляет обе строки полным названием выбранного типа войск.",
+    "kind": "gameplay_dialogue",
+    "max_columns": 22,
+    "max_lines": 1
   },
   {
     "file": "SMAIN.PRG;1",
@@ -402,7 +405,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "28932",
     "ja": "何ｦｵ売ﾘﾆ\nﾅﾙﾉﾃﾞｽｶ        ",
-    "ru": "Что желаете\nпродать?",
+    "ru": "Продать             ",
     "kind": "gameplay_dialogue"
   },
   {
@@ -437,7 +440,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "289D6",
     "ja": "何ｦｵ買ｲﾆ\nﾅﾙﾉﾃﾞｽｶ        ",
-    "ru": "Что желаете\nкупить?",
+    "ru": "Купить              ",
     "kind": "gameplay_dialogue"
   },
   {
@@ -984,7 +987,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "29A1A",
     "ja": "……\nｱﾅﾀﾉｺﾄｦ愛ｾﾙｶｼﾗ",
-    "ru": "Вас полюбить?",
+    "ru": " Вас полюбить?",
     "kind": "captives_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1327,15 +1330,6 @@
     "offset": "28FE0",
     "ja": "必ｽﾞﾔ後悔ｽﾙ事ﾆ\nﾅﾘﾏｼｮｳｿﾞ",
     "ru": "Вы ещё пожалеете",
-    "kind": "governance_dialogue",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "297FE",
-    "ja": "兵糧ﾉ量ｦ\nｵ決ﾒｸﾀﾞｻｲ",
-    "ru": "Сколько провизии?",
     "kind": "governance_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -2305,15 +2299,6 @@
   },
   {
     "file": "HEX.PRG;1",
-    "offset": "13B30",
-    "ja": "…\nｺﾉ屈辱忘ﾚﾇｿﾞ!",
-    "ru": "Не прощу позор!",
-    "kind": "battle_dialogue",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "HEX.PRG;1",
     "offset": "13B9E",
     "ja": "病ﾆ苦ｼﾝﾃﾞｲﾙﾖｳﾃﾞｽ",
     "ru": "Тяжко болен",
@@ -2874,15 +2859,6 @@
   },
   {
     "file": "SMAIN.PRG;1",
-    "offset": "297AE",
-    "ja": "ﾄﾞﾉ部隊ﾆ\nｼﾏｽｶ",
-    "ru": "Какой отряд?",
-    "kind": "interface_followup",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
     "offset": "297BC",
     "ja": "軍団ｦ\n編成ｼﾃｸﾀﾞｻｲ",
     "ru": "Соберите легион",
@@ -2922,24 +2898,6 @@
     "offset": "29852",
     "ja": " 内  乱 ",
     "ru": "Мятеж",
-    "kind": "interface_followup",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "29A46",
-    "ja": "登用ｽﾙ",
-    "ru": "Нанять",
-    "kind": "interface_followup",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "29A54",
-    "ja": "処刑ｽﾙ",
-    "ru": "Казнь",
     "kind": "interface_followup",
     "max_columns": 22,
     "max_lines": 2
@@ -3114,7 +3072,7 @@
     "file": "INIT.PRG;1",
     "offset": "4E36",
     "ja": "ｺﾚﾖﾘ舞台ﾊ世界ﾍﾄ移行ｼﾏｽ\nｺﾚﾆ備ｴ､人事異動ｦ行ｲﾏｽｶ",
-    "ru": "Выходим на мировую\nарену. Сменить состав?",
+    "ru": "Карта мира: выбрать\nсоветника и генералов?",
     "kind": "gameplay_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -4707,51 +4665,6 @@
     "md_section": "people",
     "md_key": "Yalawach",
     "max_columns": 12,
-    "max_lines": 1
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "270D2",
-    "ja": "(武具)",
-    "ru": "Оружие",
-    "kind": "goods_label",
-    "max_columns": 10,
-    "max_lines": 1
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "270DA",
-    "ja": "(食糧)",
-    "ru": "Еда",
-    "kind": "goods_label",
-    "max_columns": 10,
-    "max_lines": 1
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "270EA",
-    "ja": "(織物)",
-    "ru": "Ткани",
-    "kind": "goods_label",
-    "max_columns": 10,
-    "max_lines": 1
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "270F2",
-    "ja": "\u001bK(ｶﾞﾗｽ)\u001bH",
-    "ru": "Стекло",
-    "kind": "goods_label",
-    "max_columns": 10,
-    "max_lines": 1
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "270FE",
-    "ja": "(陶磁器)",
-    "ru": "Фарфор",
-    "kind": "goods_label",
-    "max_columns": 10,
     "max_lines": 1
   },
   {
@@ -14231,15 +14144,6 @@
   },
   {
     "file": "SMAIN.PRG;1",
-    "offset": "4D48C",
-    "ja": "金ｦﾄﾞﾚﾀﾞｹ\n持ﾀｾﾏｽｶﾅ",
-    "ru": "Сколько золота?",
-    "kind": "dialogue",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
     "offset": "4D4B0",
     "ja": "自ﾗ軍ﾉ総指揮ｦ\nﾅｻｲﾏｽｶ",
     "ru": "Возглавите армию?",
@@ -14323,9 +14227,9 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C504",
     "ja": "住民ﾉ配分ｦ\nｵ決ﾒｸﾀﾞｻｲ",
-    "ru": "Назначьте работы.",
+    "ru": "Назначьте\nработы",
     "kind": "dialogue",
-    "max_columns": 22,
+    "max_columns": 12,
     "max_lines": 2
   },
   {
@@ -14897,24 +14801,6 @@
   },
   {
     "file": "SMAIN.PRG;1",
-    "offset": "28786",
-    "ja": "減ﾗｽ",
-    "ru": "Убав",
-    "kind": "dialogue",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "28798",
-    "ja": "増ﾔｽ",
-    "ru": "Доб",
-    "kind": "dialogue",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
     "offset": "28850",
     "ja": "特産品",
     "ru": "Товары",
@@ -15070,7 +14956,7 @@
     "file": "HEX.PRG;1",
     "offset": "13C20",
     "ja": "軍団ﾊ\n退却ﾆ失敗ｼﾏｼﾀ",
-    "ru": "Отход не удался.",
+    "ru": "\nОтход не удался.",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -15394,7 +15280,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27478",
     "ja": "(突撃騎兵)",
-    "ru": "(Мамлюки)",
+    "ru": "Мамлюки",
     "kind": "unit_name",
     "max_columns": 12,
     "max_lines": 2
@@ -15403,7 +15289,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27484",
     "ja": "(軽弓騎兵)",
-    "ru": "(Лучники)",
+    "ru": "Лучники",
     "kind": "unit_name",
     "max_columns": 12,
     "max_lines": 2
@@ -15412,7 +15298,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27490",
     "ja": "(蒙古騎兵)",
-    "ru": "(Монголы)",
+    "ru": "Монголы",
     "kind": "unit_name",
     "max_columns": 12,
     "max_lines": 2
@@ -15421,7 +15307,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2749C",
     "ja": "(槍騎兵)",
-    "ru": "(Уланы)",
+    "ru": "Уланы",
     "kind": "unit_name",
     "max_columns": 12,
     "max_lines": 2
@@ -15430,7 +15316,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "274A6",
     "ja": "(狩猟騎兵)",
-    "ru": "(Кочевые)",
+    "ru": "Кочевые",
     "kind": "unit_name",
     "max_columns": 12,
     "max_lines": 2
@@ -15439,7 +15325,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "274CE",
     "ja": "(長弓兵)",
-    "ru": "(Дл лук)",
+    "ru": "Дл лук",
     "kind": "unit_name",
     "max_columns": 12,
     "max_lines": 2
@@ -15448,7 +15334,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "274D8",
     "ja": "(短弓兵)",
-    "ru": "(Кр лук)",
+    "ru": "Кр лук",
     "kind": "unit_name",
     "max_columns": 12,
     "max_lines": 2
@@ -15457,7 +15343,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "274E2",
     "ja": "(火砲兵)",
-    "ru": "(Пушки)",
+    "ru": "Пушки",
     "kind": "unit_name",
     "max_columns": 12,
     "max_lines": 2
@@ -15466,7 +15352,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "274EC",
     "ja": "(長槍兵)",
-    "ru": "(Пики)",
+    "ru": "Пики",
     "kind": "unit_name",
     "max_columns": 12,
     "max_lines": 2
@@ -15538,7 +15424,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "29A2E",
     "ja": "ｶﾞ\nﾄﾞﾝﾅ男ﾅﾉｶ見定ﾒﾃﾔﾙﾜ!",
-    "ru": "Каков ты мужчина!",
+    "ru": ",\nпосмотрим, кто ты!",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -15547,7 +15433,7 @@
     "file": "HEX.PRG;1",
     "offset": "13B46",
     "ja": "軍団ﾊ\n隣接国ﾆ退却ｼﾏｼﾀ",
-    "ru": "Отход\nк соседям.",
+    "ru": "\nОтход к соседям.",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -15574,7 +15460,7 @@
     "file": "HEX.PRG;1",
     "offset": "14304",
     "ja": "\n自分ﾃﾞ部隊ｦ\n配置ｼﾏｽｶ",
-    "ru": "Расставите\nвойска?",
+    "ru": "\nРасставить войска?",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -16236,22 +16122,6 @@
   },
   {
     "file": "SMAIN.PRG;1",
-    "offset": "2AF88",
-    "ja": "行軍\u001bKﾓ-ﾄﾞ\u001bH",
-    "ru": "Марш",
-    "max_columns": 22,
-    "max_lines": 5
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "2AF96",
-    "ja": "戦闘\u001bKﾓ-ﾄﾞ\u001bH",
-    "ru": "Бой",
-    "max_columns": 22,
-    "max_lines": 5
-  },
-  {
-    "file": "SMAIN.PRG;1",
     "offset": "2C97A",
     "ja": "木曾義高",
     "ru": "Ёситака",
@@ -16599,7 +16469,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4D4E0",
     "ja": "ﾖﾛｼｲ\nﾃﾞｽﾅ",
-    "ru": "Хорошо?",
+    "ru": "Ок?",
     "kind": "interface",
     "max_columns": 22,
     "max_lines": 2
@@ -16609,24 +16479,6 @@
     "offset": "2AAC2",
     "ja": "出来ﾏｾﾝ",
     "ru": "Нельзя",
-    "kind": "interface",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "284E6",
-    "ja": "大ﾗｶﾆ愛ｦ語ﾙ",
-    "ru": "О любви",
-    "kind": "interface",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "284FE",
-    "ja": "ｼﾞｯﾄ目ｦ見ﾙ",
-    "ru": "Взгляд",
     "kind": "interface",
     "max_columns": 22,
     "max_lines": 2
@@ -19521,7 +19373,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "277A8",
     "ja": "』ﾄﾊ\nﾖｲｵ名前ﾃﾞｽﾅ…",
-    "ru": " - прекрасное имя!",
+    "ru": "\nПрекрасное имя!",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4
@@ -19663,18 +19515,9 @@
   },
   {
     "file": "SMAIN.PRG;1",
-    "offset": "2AFA4",
-    "ja": "\u001bKｵﾙﾄﾞ\u001bH",
-    "ru": "Ордо",
-    "kind": "dialogue_fragment",
-    "max_columns": 22,
-    "max_lines": 4
-  },
-  {
-    "file": "SMAIN.PRG;1",
     "offset": "2AFDE",
     "ja": "ﾃﾞｽ\nﾄﾞｳ変更ｼﾏｽｶ      ",
-    "ru": "\nКакую выбрать?",
+    "ru": "",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4
@@ -20109,60 +19952,6 @@
   },
   {
     "file": "SMAIN.PRG;1",
-    "offset": "270E2",
-    "ja": "(香料)",
-    "ru": "(Прян)",
-    "kind": "dialogue_fragment",
-    "max_columns": 22,
-    "max_lines": 4
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "27108",
-    "ja": "(木工品)",
-    "ru": "(Дерево)",
-    "kind": "dialogue_fragment",
-    "max_columns": 22,
-    "max_lines": 4
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "27112",
-    "ja": "(医薬品)",
-    "ru": "(Лекар)",
-    "kind": "dialogue_fragment",
-    "max_columns": 22,
-    "max_lines": 4
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "2711C",
-    "ja": "(貴金属)",
-    "ru": "(Метал)",
-    "kind": "dialogue_fragment",
-    "max_columns": 22,
-    "max_lines": 4
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "27126",
-    "ja": "(宝石)",
-    "ru": "(Кам)",
-    "kind": "dialogue_fragment",
-    "max_columns": 22,
-    "max_lines": 4
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "27134",
-    "ja": "(毛皮)",
-    "ru": "(Мех)",
-    "kind": "dialogue_fragment",
-    "max_columns": 22,
-    "max_lines": 4
-  },
-  {
-    "file": "SMAIN.PRG;1",
     "offset": "27156",
     "ja": "(従順)",
     "ru": "(Пок)",
@@ -20265,15 +20054,6 @@
     "offset": "296B2",
     "ja": "購入ｼﾏｽ\n実行ｼﾃ",
     "ru": "\nКупить. ",
-    "kind": "dialogue_fragment",
-    "max_columns": 22,
-    "max_lines": 4
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "298A6",
-    "ja": "\nｺﾉ私ﾒﾆ",
-    "ru": "\nМне ",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4
@@ -20608,24 +20388,6 @@
     "offset": "2AC0C",
     "ja": "年",
     "ru": "г ",
-    "kind": "dialogue_fragment",
-    "max_columns": 22,
-    "max_lines": 4
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "2AF66",
-    "ja": "ｦOFF",
-    "ru": "выкл",
-    "kind": "dialogue_fragment",
-    "max_columns": 22,
-    "max_lines": 4
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "2AF7E",
-    "ja": "ﾊOFF",
-    "ru": "выкл",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4
@@ -21035,10 +20797,14 @@
     "file": "INIT.PRG;1",
     "offset": "15BE2",
     "ja": "\u001bKｼｷﾞ･ｸﾄｸ\u001bH",
-    "ru": "Шиги-Хутуг",
+    "ru": "Шиги-Хутуху",
     "kind": "person_name",
     "max_columns": 14,
-    "max_lines": 1
+    "max_lines": 1,
+    "md_key": "Shigi-Qutuq",
+    "md_section": "people",
+    "original_padding_bytes": 3,
+    "name_capacity": 14
   },
   {
     "file": "INIT.PRG;1",
@@ -21165,10 +20931,12 @@
     "file": "INIT.PRG;1",
     "offset": "167D6",
     "ja": "\u001bKﾌﾟﾘﾄﾋﾞﾗｰｼﾞｬ\u001bH",
-    "ru": "Притхвирадж",
+    "ru": "Притхвираджа",
     "kind": "person_name",
     "max_columns": 14,
-    "max_lines": 1
+    "max_lines": 1,
+    "md_key": "Prithviraja",
+    "md_section": "people"
   },
   {
     "file": "INIT.PRG;1",
@@ -21353,7 +21121,7 @@
     "file": "HEX.PRG;1",
     "offset": "13B42",
     "ja": "ｵﾉﾚ",
-    "ru": "!",
+    "ru": "",
     "kind": "battle_dialogue",
     "max_columns": 22,
     "max_lines": 4,
@@ -21616,7 +21384,8 @@
     "ru": " ",
     "kind": "battle_dialogue",
     "max_columns": 22,
-    "max_lines": 4
+    "max_lines": 4,
+    "native_stream": true
   },
   {
     "file": "HEX.PRG;1",
@@ -21634,7 +21403,8 @@
     "ru": " ",
     "kind": "battle_dialogue",
     "max_columns": 22,
-    "max_lines": 4
+    "max_lines": 4,
+    "native_stream": true
   },
   {
     "file": "HEX.PRG;1",
@@ -21667,12 +21437,14 @@
     "file": "SMAIN.PRG;1",
     "offset": "2D8F8",
     "ja": "\u001bKｼｷﾞ･ｸﾄｸ\u001bH",
-    "ru": "Шиги-Хутуг",
+    "ru": "Шиги-Хутуху",
     "kind": "person_name",
     "max_columns": 14,
     "max_lines": 1,
     "original_padding_bytes": 3,
-    "name_capacity": 14
+    "name_capacity": 14,
+    "md_key": "Shigi-Qutuq",
+    "md_section": "people"
   },
   {
     "file": "SMAIN.PRG;1",
@@ -21755,10 +21527,12 @@
     "file": "SMAIN.PRG;1",
     "offset": "33B82",
     "ja": "\u001bKﾌﾟﾘﾄﾋﾞﾗｰｼﾞｬ\u001bH",
-    "ru": "Притхвирадж",
+    "ru": "Притхвираджа",
     "kind": "person_name",
     "max_columns": 14,
-    "max_lines": 1
+    "max_lines": 1,
+    "md_key": "Prithviraja",
+    "md_section": "people"
   },
   {
     "file": "SMAIN.PRG;1",
@@ -21881,6 +21655,24 @@
     "ru": " (Д/Н)",
     "kind": "gameplay_dialogue",
     "max_columns": 6,
+    "max_lines": 1
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "277BC",
+    "ja": "『",
+    "ru": "",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "13AF4",
+    "ja": "%2d]^",
+    "ru": "%2dд",
+    "kind": "battle_day_counter",
+    "native_decimal_format": true,
     "max_lines": 1
   }
 ]

@@ -1,0 +1,12 @@
+{
+  "iso_sha256": "eb5b760c4d7d859c95025181484ec3c2c6b62c372529c17dd9f86b434809561f",
+  "screens": [
+    "other-battles",
+    "legion-battles",
+    "ok",
+    "gold",
+    "provisions",
+    "march"
+  ],
+  "scope": "Cold production CUE; native campaign supply and commander dialogs; startup draw/yes-no calls use relocated INIT pointers; march uses its exact patched call target"
+}

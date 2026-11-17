@@ -78,10 +78,13 @@ prompt = json.loads((ROOT/'translation/start-menu-prompt.json').read_text('utf8'
 relocated = json.loads((ROOT/'translation/relocated-text.json').read_text('utf8'))
 from chronicle_tables import TEXTS as CHRONICLE_TEXTS, apply as apply_chronicle_tables
 from battle_text import TEXTS as BATTLE_TEXTS, apply as apply_battle_text
+from dialogue_layout import TEXTS as DIALOGUE_LAYOUT_TEXTS
 pairs = []
 from women_traits import texts as women_trait_texts, apply as apply_women_traits
 from harem_options import TEXTS as HAREM_OPTIONS_TEXTS, apply as apply_harem_options
-for entry in translations + [prompt] + relocated + CHRONICLE_TEXTS + BATTLE_TEXTS + HAREM_OPTIONS_TEXTS + [{'ru':t} for t in women_trait_texts()]:
+from recruitment_text import TEXTS as RECRUITMENT_TEXTS, apply as apply_recruitment_text
+from save_summary import TEXTS as SAVE_SUMMARY_TEXTS, apply as apply_save_summary
+for entry in translations + [prompt] + relocated + CHRONICLE_TEXTS + BATTLE_TEXTS + DIALOGUE_LAYOUT_TEXTS + HAREM_OPTIONS_TEXTS + RECRUITMENT_TEXTS + SAVE_SUMMARY_TEXTS + [{'ru':t} for t in women_trait_texts()]:
     formatted=entry.get('native_decimal_format',False)
     if entry.get('native_stream'):
         oldstream=re.sub(r'\x1b[KH]','',entry['ja'])
@@ -110,6 +113,8 @@ image[start:start+len(main)] = main
 from relocated_text import apply as apply_relocated_text
 apply_relocated_text(image, source, files, compositor['relocated_texts'])
 apply_chronicle_tables(image,source,files,compositor['chronicle_tables'])
+from world_transition import apply as apply_world_transition
+apply_world_transition(image,source,files)
 applied = []
 from biography_bank import offsets as biography_offsets, apply as apply_biographies
 bio_offsets = set(biography_offsets(source, files))
@@ -181,6 +186,18 @@ apply_catalog_list(image,source,files,compositor['catalog_list'])
 from dialogue_buffers import apply as apply_dialogue_buffers
 dialogue_buffers=apply_dialogue_buffers(image,source,files)
 apply_battle_text(image,source,files,compositor['battle_text'])
+from dialogue_layout import apply as apply_dialogue_layout
+apply_dialogue_layout(image,source,files,compositor['dialogue_layout'])
+from bottom_nameplate import apply as apply_bottom_nameplate
+apply_bottom_nameplate(image,files,compositor['bottom_nameplate'])
+from tactical_input import apply as apply_tactical_input
+apply_tactical_input(image,source,files,compositor['tactical_input'])
+from attack_speed import apply as apply_attack_speed
+apply_attack_speed(image,source,files,compositor['attack_speed'])
+from cd_music import apply as apply_cd_music
+apply_cd_music(image,source,files,compositor['cd_music'])
+apply_recruitment_text(image,source,files,compositor['recruitment_text'])
+apply_save_summary(image,source,files,compositor['save_summary'])
 
 apply_harem_options(image,source,files,compositor['harem_options'])
 from map_labels import apply as apply_map_labels

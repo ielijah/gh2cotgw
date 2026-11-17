@@ -1,0 +1,46 @@
+{
+  "iso_sha256": "a231dc3acc7e557ee9b742b516611754ed38349f2f4c9eb5e53ba3f1a33a0fe4",
+  "scope": "Prepared Japan unification with 35 eligible candidates, including 14-column Japanese names. Native chronicle, disc loading, selection of advisor and all eight generals, world campaign, first Japan player turn, and C opens command menu. User save not supplied.",
+  "cpu_regression": "Original 36-candidate gather writes NULL over saved A6; fixed 0..36 candidates preserve stack, saved registers and list terminator. Valid ruler excluded from normal 35-candidate end-to-end fixture.",
+  "visuals": [
+    "chronicle-1",
+    "clean-question",
+    "clean-advisor",
+    "last-page",
+    "final-name-confirm",
+    "final-general8",
+    "final-command-menu",
+    "chronicle-0"
+  ],
+  "world": {
+    "scenario": 4,
+    "year": 1189,
+    "player_province": "0x7ed1c",
+    "commands_react_to_c": true
+  },
+  "layout": {
+    "candidate_rows": 4,
+    "name_columns": 14,
+    "roster_columns": 1,
+    "roster_rows": 8,
+    "prompt_glyphs": [
+      0,
+      43
+    ],
+    "list_glyphs": [
+      44,
+      107
+    ],
+    "card_glyphs": [
+      108,
+      175
+    ]
+  },
+  "checks": [
+    "verify.py: both CUE packages PASS",
+    "test_world_transition_cpu.py: 37 sizes PASS, original overflow reproduced",
+    "test_chronicle_composition.py PASS",
+    "test_nameplate_cpu.py: 553 cases PASS",
+    "Last partial page and confirmation cancellation visually checked"
+  ]
+}

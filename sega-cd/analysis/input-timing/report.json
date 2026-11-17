@@ -1,0 +1,650 @@
+{
+  "iso_sha256": "a5897a94ebe7a9974dc675ff8de52969ecacc63b911645d932bfea1ba87ff3b0",
+  "emulator": "Genesis Plus GX",
+  "cases": [
+    {
+      "button": "C",
+      "phase": 12,
+      "duration_frames": 3,
+      "position": [
+        12,
+        11
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 13,
+      "duration_frames": 3,
+      "position": [
+        12,
+        11
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 14,
+      "duration_frames": 3,
+      "position": [
+        12,
+        11
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 15,
+      "duration_frames": 3,
+      "position": [
+        12,
+        11
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 16,
+      "duration_frames": 3,
+      "position": [
+        12,
+        11
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 17,
+      "duration_frames": 3,
+      "position": [
+        12,
+        11
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 18,
+      "duration_frames": 3,
+      "position": [
+        12,
+        11
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 19,
+      "duration_frames": 3,
+      "position": [
+        12,
+        11
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 20,
+      "duration_frames": 3,
+      "position": [
+        12,
+        10
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 21,
+      "duration_frames": 3,
+      "position": [
+        12,
+        10
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 22,
+      "duration_frames": 3,
+      "position": [
+        12,
+        10
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 23,
+      "duration_frames": 3,
+      "position": [
+        12,
+        10
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 24,
+      "duration_frames": 3,
+      "position": [
+        12,
+        10
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 25,
+      "duration_frames": 3,
+      "position": [
+        12,
+        10
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 26,
+      "duration_frames": 3,
+      "position": [
+        12,
+        10
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 27,
+      "duration_frames": 3,
+      "position": [
+        12,
+        10
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 28,
+      "duration_frames": 3,
+      "position": [
+        12,
+        9
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 29,
+      "duration_frames": 3,
+      "position": [
+        12,
+        9
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 30,
+      "duration_frames": 3,
+      "position": [
+        12,
+        9
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 31,
+      "duration_frames": 3,
+      "position": [
+        12,
+        9
+      ]
+    },
+    {
+      "button": "C",
+      "phase": 32,
+      "duration_frames": 3,
+      "position": [
+        12,
+        9
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 12,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 13,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 14,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 15,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 16,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 17,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 18,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 19,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 20,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 21,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 22,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 23,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 24,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 25,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 26,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 27,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 28,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 29,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 30,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 31,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    },
+    {
+      "button": "B",
+      "phase": 32,
+      "duration_frames": 3,
+      "position": [
+        12,
+        12
+      ]
+    }
+  ],
+  "scope": "Native tactical encounter initialized with existing armies; current SMAIN and HEX loaded. Original battle setup state, not a full campaign replay.",
+  "movement": {
+    "original-right": {
+      "changes": [
+        [
+          0,
+          [
+            12,
+            12
+          ]
+        ],
+        [
+          13,
+          [
+            11,
+            12
+          ]
+        ],
+        [
+          34,
+          [
+            10,
+            12
+          ]
+        ],
+        [
+          55,
+          [
+            9,
+            12
+          ]
+        ]
+      ],
+      "intervals": [
+        21,
+        21
+      ]
+    },
+    "original-up": {
+      "changes": [
+        [
+          0,
+          [
+            12,
+            12
+          ]
+        ],
+        [
+          13,
+          [
+            12,
+            11
+          ]
+        ],
+        [
+          35,
+          [
+            12,
+            10
+          ]
+        ],
+        [
+          56,
+          [
+            12,
+            9
+          ]
+        ]
+      ],
+      "intervals": [
+        22,
+        21
+      ]
+    },
+    "patched-right": {
+      "changes": [
+        [
+          0,
+          [
+            12,
+            12
+          ]
+        ],
+        [
+          11,
+          [
+            11,
+            12
+          ]
+        ],
+        [
+          20,
+          [
+            10,
+            12
+          ]
+        ],
+        [
+          28,
+          [
+            9,
+            12
+          ]
+        ],
+        [
+          36,
+          [
+            8,
+            12
+          ]
+        ],
+        [
+          44,
+          [
+            7,
+            12
+          ]
+        ],
+        [
+          52,
+          [
+            6,
+            12
+          ]
+        ],
+        [
+          60,
+          [
+            5,
+            12
+          ]
+        ]
+      ],
+      "intervals": [
+        9,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    "patched-up": {
+      "changes": [
+        [
+          0,
+          [
+            12,
+            12
+          ]
+        ],
+        [
+          11,
+          [
+            12,
+            11
+          ]
+        ],
+        [
+          16,
+          [
+            12,
+            10
+          ]
+        ],
+        [
+          20,
+          [
+            12,
+            9
+          ]
+        ],
+        [
+          24,
+          [
+            12,
+            8
+          ]
+        ],
+        [
+          29,
+          [
+            12,
+            7
+          ]
+        ],
+        [
+          33,
+          [
+            12,
+            6
+          ]
+        ],
+        [
+          37,
+          [
+            12,
+            5
+          ]
+        ],
+        [
+          42,
+          [
+            12,
+            4
+          ]
+        ],
+        [
+          47,
+          [
+            12,
+            3
+          ]
+        ],
+        [
+          51,
+          [
+            12,
+            2
+          ]
+        ],
+        [
+          56,
+          [
+            12,
+            1
+          ]
+        ],
+        [
+          60,
+          [
+            12,
+            0
+          ]
+        ]
+      ],
+      "intervals": [
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        5,
+        4,
+        5,
+        4
+      ]
+    }
+  },
+  "smd_reference": {
+    "movement_routine": "0x1EFDC",
+    "horizontal_steps": 8,
+    "vertical_steps": 4,
+    "wait_frames_per_step": 1,
+    "confirmation_poll": "0x1F19A"
+  },
+  "movement_fixture": "Open passability grid only for timing both axes without collisions; production terrain/costs unchanged.",
+  "input_limit": "A one-frame pulse wholly inside an interrupt-masked native VRAM DMA can evade the original hardware sampler; 3-frame presses passed all 42 phases.",
+  "hud_days": [
+    1,
+    9,
+    10,
+    30
+  ]
+}

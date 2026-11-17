@@ -4,4 +4,6 @@
 /analysis/memory-*.bin
 /analysis/screen-*.png
 /analysis/*.asm
+/analysis/**/*.asm
+/analysis/**/*.npy
 __pycache__/

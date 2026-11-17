@@ -1,7 +1,8 @@
 """Build a paged pair dictionary and a 68000 compositor in unused font cells.
 
 No new RAM bank or loader changes. A pair still consumes two bytes/two columns.
-The only extra RAM is 32 bytes in the existing renderer's stack frame.
+The renderer has 32 extra scratch bytes. Speech paging uses a private 128-byte
+stack frame; expanded nameplate backgrounds occupy reserved unused font cells.
 """
 import struct
 
@@ -74,12 +75,24 @@ def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=()):
     harem_options=allocate_harem_options(reserve,put,{p:pair_code(i) for i,p in enumerate(pairs)},Code)
     from map_labels import allocate as allocate_map_labels
     map_labels=allocate_map_labels(reserve,put,Code)
+    from dialogue_layout import allocate as allocate_dialogue_layout, NAME_COLUMNS
+    dialogue_layout=allocate_dialogue_layout(reserve,put,Code,{p:pair_code(i) for i,p in enumerate(pairs)})
+    from tactical_input import allocate as allocate_tactical_input
+    tactical_input=allocate_tactical_input(reserve,put,Code)
+    from attack_speed import allocate as allocate_attack_speed
+    attack_speed=allocate_attack_speed(reserve,put,Code)
+    from cd_music import allocate as allocate_cd_music
+    cd_music=allocate_cd_music(reserve,put,Code)
+    from recruitment_text import allocate as allocate_recruitment_text
+    recruitment_text=allocate_recruitment_text(reserve,put,{p:pair_code(i) for i,p in enumerate(pairs)},Code)
+    from save_summary import allocate as allocate_save_summary
+    save_summary=allocate_save_summary(reserve,put,{p:pair_code(i) for i,p in enumerate(pairs)},Code)
     name_trim = reserve(96 + 2*(len(padded_codes)+1), 'nameplate_trim')
     n = Code()
     n.emit('2f2f00044eb90000ff58588f')  # original width function, same argument
     n.emit('48e740c0')                 # preserve D1/A0/A1
-    n.emit('0c40000a'); n.branch('63','within')
-    n.emit('700a'); n.branch('60','done')
+    n.emit('0c40'+f'{NAME_COLUMNS:04x}'); n.branch('63','within')
+    n.emit('70'+f'{NAME_COLUMNS:02x}'); n.branch('60','done')
     n.label('within')
     n.emit('0c400002'); n.branch('65','done')
     n.emit('206f0010')                 # original string argument
@@ -95,17 +108,17 @@ def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=()):
     assert len(trim_code) <= 96
     put(name_trim, trim_code)
     put(name_trim+96, bytes.fromhex(''.join(padded_codes)+'0000'))
-    # The native nameplate has ten columns and a 40-byte stack tilemap.
-    # Longer names used to underflow the clear width and overwrite that map.
+    # dialogue_layout expands both the tilemap and its backing store. Keep a
+    # guard for user-entered names beyond the new fourteen-column capacity.
     name_draw = reserve(192, 'nameplate_draw')
     q = Code()
-    q.emit('48e7f0e04fefffe02f2f00404eb90000ff58588f0c40000a')
+    q.emit('48e7f0e04fefffe02f2f00404eb90000ff58588f0c40'+f'{NAME_COLUMNS:04x}')
     q.branch('63','original')
     q.emit('206f004043d77400')  # A0 source, A1 local buffer, D2 columns
     q.label('scan'); q.emit('70001010'); q.branch('67','suffix')
     q.emit('72010c000080'); q.branch('65','fits')
     q.emit('72020c0000fc'); q.branch('66','fits'); q.emit('7201')
-    q.label('fits'); q.emit('3602d6410c430008'); q.branch('62','suffix')
+    q.label('fits'); q.emit('3602d6410c43'+f'{NAME_COLUMNS-2:04x}'); q.branch('62','suffix')
     q.emit('12d80c000080'); q.branch('65','next'); q.emit('12d8')
     q.label('next'); q.emit('3403'); q.branch('60','scan')
     q.label('suffix'); q.emit('12fc002e12fc002e42112f0f')
@@ -123,12 +136,52 @@ def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=()):
     font_table = reserve(len(alphabet)*2, 'character_offsets')
     helper = reserve(32, 'copy_character')
     root = reserve(32, 'dictionary_root')
+    from bottom_nameplate import allocate as allocate_bottom_nameplate
+    bottom_nameplate=allocate_bottom_nameplate(main,reserve,put,Code,alphabet,root,FONT)
     font_addresses = []
-    for ch in alphabet:
-        address = reserve(16, 'character')
+    for index,ch in enumerate(alphabet):
+        # Two 8x16 bitmaps fit one unused 32-byte Japanese glyph cell.
+        # Keep both offsets even for the compositor's longword reads.
+        address = reserve(32, 'character') if index%2==0 else address+16
         put(address, rows[ch])
         font_addresses.append(address)
     put(font_table, words([rel(a) for a in font_addresses]))
+    prompt_record = None
+    if start_prompt is not None:
+        from text_encoding import encode
+        data = encode(start_prompt, {pair:pair_code(i) for i,pair in enumerate(pairs)}) + b'\0'
+        address = reserve(len(data), 'start_prompt')
+        put(address, data)
+        prompt_record = dict(offset=address, length=len(data), ru=start_prompt)
+
+
+    relocated_records = []
+    text_tails = []
+    for entry in relocated:
+        from text_encoding import encode, encode_stream
+        encoder = encode_stream if entry.get('native_stream') else encode
+        data = encoder(entry['ru'], {pair:pair_code(i) for i,pair in enumerate(pairs)}) + b'\0'
+        # Share unused tails of glyph cells between immutable text records.
+        # Keep each string even-aligned, independently terminated and bounded.
+        aligned = (len(data)+1)&~1
+        for tail in text_tails:
+            if tail[1] >= aligned:
+                address = tail[0]
+                tail[0] += aligned; tail[1] -= aligned
+                break
+        else:
+            address = reserve(aligned, 'relocated_text')
+            text_tails.append([address+aligned, ((aligned+31)//32)*32-aligned])
+        put(address, data)
+        relocated_records.append(dict(**entry, storage_offset=address, storage_length=len(data)))
+
+    from battle_text import allocate as allocate_battle_text
+    battle_text=allocate_battle_text(reserve,put,{pair:pair_code(i) for i,pair in enumerate(pairs)},Code)
+    from chronicle_tables import allocate as allocate_chronicles
+    chronicle_tables=allocate_chronicles(reserve,put,{pair:pair_code(i) for i,pair in enumerate(pairs)})
+
+    # Single-cell dictionary pages go last: otherwise they fragment storage
+    # still needed by relocated strings, keyboard banks and chronicle tables.
     dictionary = bytes(v for pair in pairs for v in (alphabet.index(pair[0]), alphabet.index(pair[1])))
     pages = []
     for offset in range(0, len(dictionary), 32):
@@ -142,28 +195,6 @@ def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=()):
         directory.append(address)
     assert len(directory) <= 16
     put(root, words([rel(a) for a in directory]))
-    prompt_record = None
-    if start_prompt is not None:
-        from text_encoding import encode
-        data = encode(start_prompt, {pair:pair_code(i) for i,pair in enumerate(pairs)}) + b'\0'
-        address = reserve(len(data), 'start_prompt')
-        put(address, data)
-        prompt_record = dict(offset=address, length=len(data), ru=start_prompt)
-
-
-    relocated_records = []
-    for entry in relocated:
-        from text_encoding import encode, encode_stream
-        encoder = encode_stream if entry.get('native_stream') else encode
-        data = encoder(entry['ru'], {pair:pair_code(i) for i,pair in enumerate(pairs)}) + b'\0'
-        address = reserve(len(data), 'relocated_text')
-        put(address, data)
-        relocated_records.append(dict(**entry, storage_offset=address, storage_length=len(data)))
-
-    from battle_text import allocate as allocate_battle_text
-    battle_text=allocate_battle_text(reserve,put,{pair:pair_code(i) for i,pair in enumerate(pairs)})
-    from chronicle_tables import allocate as allocate_chronicles
-    chronicle_tables=allocate_chronicles(reserve,put,{pair:pair_code(i) for i,pair in enumerate(pairs)})
 
     # Helper input: D0 character index, A0 output, A1 font base, A2 offsets.
     # Copy upper 8 rows, skip the adjacent character, then lower 8 rows.
@@ -220,6 +251,6 @@ def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=()):
     return dict(version=1, capacity=MAX_PAIRS, pair_count=len(pairs), alphabet=alphabet,
                 character_table=font_table, character_addresses=font_addresses,
                 dictionary_root=root, hook=hook, hook_size=len(code), helper=helper,
-                helper_size=len(h), storage=used,
+                helper_size=len(h), storage=used, tactical_input=tactical_input, attack_speed=attack_speed, bottom_nameplate=bottom_nameplate, cd_music=cd_music, recruitment_text=recruitment_text,
                 patches=[dict(offset=o, before=b, after=a) for o,b,a in patches],
-                extra_stack_bytes=32, harem_options=harem_options, map_labels=map_labels, single_letters=singles, generated_names=generated_names, battle_text=battle_text, music_titles=music_titles, catalog_list=catalog_list, chronicle_tables=chronicle_tables, nameplate_draw=name_draw, nameplate_draw_size=len(draw_code), nameplate_trim=name_trim, nameplate_trim_size=len(trim_code), start_prompt=prompt_record, relocated_texts=relocated_records), {pair:pair_code(i) for i,pair in enumerate(pairs)}
+                extra_stack_bytes=32, save_summary=save_summary, dialogue_layout=dialogue_layout, harem_options=harem_options, map_labels=map_labels, single_letters=singles, generated_names=generated_names, battle_text=battle_text, music_titles=music_titles, catalog_list=catalog_list, chronicle_tables=chronicle_tables, nameplate_draw=name_draw, nameplate_draw_size=len(draw_code), nameplate_trim=name_trim, nameplate_trim_size=len(trim_code), start_prompt=prompt_record, relocated_texts=relocated_records), {pair:pair_code(i) for i,pair in enumerate(pairs)}

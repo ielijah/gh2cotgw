@@ -1,0 +1,13 @@
+{
+  "iso_sha256": "8688dade8ee81ed4619a7e36fe5c054e2feab3850fa22e9db089c11c200ecc73",
+  "checks": [
+    "8 composed settings and exact word spacing",
+    "menu icon removed and restored",
+    "4 current speeds, long-to-short replacement and confirmation",
+    "save and load slot lists, including writable empty slots",
+    "native save, overwrite and BRAM readback",
+    "saved date independent of live date",
+    "live campaign unchanged by list browsing"
+  ],
+  "scope": "Production CUE in Genesis Plus GX; native UI entry calls injected in isolated states; backup cart created for the test"
+}

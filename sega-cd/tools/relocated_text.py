@@ -4,7 +4,7 @@ import struct
 def validate(entry, source, files):
     file=entry['file'];off=int(entry['offset'],16)
     ending=entry.get('kind')=='ending_caption'
-    dialogue=entry.get('kind') in ('dialogue_fragment','xxx_dialogue','battle_dialogue')
+    dialogue=entry.get('kind') in ('dialogue_fragment','xxx_dialogue','battle_dialogue','init_dialogue')
     if entry.get('kind')=='music_title': assert len(entry['ru'].split('\n'))<=3 and all(len(line)<=12 for line in entry['ru'].split('\n'))
     elif ending: assert len(entry['ru'])<=30 and '\n' not in entry['ru']
     elif dialogue:
@@ -31,11 +31,14 @@ def validate(entry, source, files):
     elif entry.get('kind')=='catalog_confirmation':
         assert file=='INIT.PRG;1' and off in (0x14f1a,0x14f1c)
         load=0x66000;low,high=(0x2728,0x272c) if off==0x14f1a else (0x2708,0x270c)
+    elif entry.get('kind')=='init_dialogue':
+        assert file=='INIT.PRG;1' and off in (0x4d1a,0x4d0e)
+        load=0x66000;low={0x4d1a:0x10b8,0x4d0e:0x10d6}[off];high=low+4
     elif file=='INIT.PRG;1':
         assert 0x4f00<=off<0x522a
         load=0x66000;low,high=0x16cc2,0x16f22
     elif entry.get('kind') in ('interface_label','dialogue_fragment'):
-        assert file=='SMAIN.PRG;1' and (0x26f40<=off<0x2b100 or off in (0x4af4e,0x4ca46,0x4cd60))
+        assert file=='SMAIN.PRG;1' and (0x26f40<=off<0x2b100 or off in (0x4af4e,0x4ca46,0x4cd60,0x4d48c))
         load=0xc000;low,high=0x4b000,0x4da00
     elif entry.get('kind')=='season':
         assert file=='SMAIN.PRG;1' and off in (0x26522,0x26526,0x2652a,0x2652e)

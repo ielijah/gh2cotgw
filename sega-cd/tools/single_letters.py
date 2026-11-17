@@ -14,7 +14,10 @@ def code(ch):
  return bytes((0xfc,trail))
 
 def prepare(reserve):
- return {k:reserve(n,'single_'+k) for k,n in (('dispatch',96),('width',64),('draw',64),('store',128))}
+ result={k:reserve(n,'single_'+k) for k,n in (('dispatch',96),('width',64),('draw',64),('store',128))}
+ # Reserve contiguous key banks before the scattered dictionary pages.
+ result['key_banks']=[reserve(90,'keyboard_keys') for _ in range(3)]
+ return result
 
 def finish(main,reserve,put,addresses,Code,font,font_table,pair_hook,pair_render):
  load=0xc000
@@ -41,7 +44,7 @@ def finish(main,reserve,put,addresses,Code,font,font_table,pair_hook,pair_render
  # Original keyboard pointer table remains contiguous. Key strings use tiny
  # fixed slots in three banks; no 360-byte contiguous font allocation needed.
  for page in range(3):
-  a=reserve(90,'keyboard_keys')
+  a=addresses['key_banks'][page]
   for slot,ch in enumerate(KEYS[page*30:page*30+30]):
    raw=(code(ch) if ch in ALPHABET else ch.encode('ascii'))+b'\0';dest=a+slot*3;put(dest,raw)
    ptr=0x4bbe6+(page*30+slot)*4;before=main[ptr:ptr+4].hex();patches.append((ptr,before,struct.pack('>I',load+dest).hex()));records.append(dict(character=ch,offset=dest,encoded=raw.hex(),pointer=ptr,before=before))

@@ -2257,5 +2257,59 @@
     "references": [
       "033E68"
     ]
+  },
+  {
+    "source_offset": "03D6D6",
+    "source": "View Battle",
+    "ru": "Показ чужих сражений",
+    "target": "131000",
+    "references": [
+      "03699E"
+    ]
+  },
+  {
+    "source_offset": "03D6E2",
+    "source": "View Combat",
+    "ru": "Показ детальных сражений",
+    "target": "131040",
+    "references": [
+      "0369B2"
+    ]
+  },
+  {
+    "source_offset": "03D6AA",
+    "source": "OFF",
+    "ru": "Выкл",
+    "target": "131080",
+    "references": [
+      "036958"
+    ]
+  },
+  {
+    "source_offset": "03D6AE",
+    "source": "ON",
+    "ru": "Вкл",
+    "target": "1310A0",
+    "references": [
+      "036950"
+    ]
+  },
+  {
+    "source_offset": "03D6C8",
+    "source": "OFF",
+    "ru": "Выкл",
+    "target": "131080",
+    "references": [
+      "036910"
+    ]
+  },
+  {
+    "source_offset": "03D6CC",
+    "source": "ON",
+    "ru": "Вкл",
+    "target": "1310A0",
+    "references": [
+      "036908"
+    ]
   }
 ]

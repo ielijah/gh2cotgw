@@ -58,7 +58,20 @@ from chronicle_tables import patches as chronicle_patches
 from battle_text import patches as battle_patches
 from map_labels import patches as map_label_patches
 from harem_options import patches as harem_option_patches
-for file,off,old,new in map_label_patches(compositor['map_labels'])+harem_option_patches(compositor['harem_options'])+battle_patches(compositor['battle_text'])+chronicle_patches(compositor['chronicle_tables'])+music_patches(compositor['music_titles'])+catalog_list_patches(compositor['catalog_list']):
+from dialogue_layout import patches as dialogue_layout_patches
+from tactical_input import patches as tactical_input_patches
+from attack_speed import patches as attack_speed_patches
+from bottom_nameplate import patches as bottom_nameplate_patches
+from cd_music import patches as cd_music_patches
+from recruitment_text import patches as recruitment_text_patches
+from save_summary import patches as save_summary_patches
+from world_transition import patches as world_transition_patches
+for file,off,old,new in world_transition_patches()+tactical_input_patches(compositor['tactical_input'])+attack_speed_patches(compositor['attack_speed'])+bottom_nameplate_patches(compositor['bottom_nameplate'])+cd_music_patches(compositor['cd_music'])+recruitment_text_patches(compositor['recruitment_text'])+save_summary_patches(compositor['save_summary']):
+    a=next(f for f in inventory['files'] if f['path']==file)['lba']*2048+off
+    assert source[a:a+len(bytes.fromhex(old))]==bytes.fromhex(old)
+    assert image[a:a+len(bytes.fromhex(new))]==bytes.fromhex(new)
+    allowed[a:a+len(bytes.fromhex(new))]=b'\1'*len(bytes.fromhex(new))
+for file,off,old,new in dialogue_layout_patches(compositor['dialogue_layout'])+map_label_patches(compositor['map_labels'])+harem_option_patches(compositor['harem_options'])+battle_patches(compositor['battle_text'])+chronicle_patches(compositor['chronicle_tables'])+music_patches(compositor['music_titles'])+catalog_list_patches(compositor['catalog_list']):
     a=next(f['lba']*2048 for f in inventory['files'] if f['path']==file)+off
     before=bytes.fromhex(old);after=bytes.fromhex(new)
     assert source[a:a+len(before)]==before and image[a:a+len(after)]==after
@@ -119,11 +132,14 @@ for entry in compositor.get('relocated_texts',[]):
     elif entry.get('kind')=='catalog_confirmation':
         assert entry['file']=='INIT.PRG;1' and off in (0x14f1a,0x14f1c)
         load=0x66000;low,high=(0x2728,0x272c) if off==0x14f1a else (0x2708,0x270c)
+    elif entry.get('kind')=='init_dialogue':
+        assert entry['file']=='INIT.PRG;1' and off in (0x4d1a,0x4d0e)
+        load=0x66000;low={0x4d1a:0x10b8,0x4d0e:0x10d6}[off];high=low+4
     elif entry['file']=='INIT.PRG;1':
         assert 0x4f00<=off<0x522a
         load=0x66000;low,high=0x16cc2,0x16f22
     elif entry.get('kind') in ('interface_label','dialogue_fragment'):
-        assert entry['file']=='SMAIN.PRG;1' and (0x26f40<=off<0x2b100 or off in (0x4af4e,0x4ca46,0x4cd60))
+        assert entry['file']=='SMAIN.PRG;1' and (0x26f40<=off<0x2b100 or off in (0x4af4e,0x4ca46,0x4cd60,0x4d48c))
         load=0xc000;low,high=0x4b000,0x4da00
     elif entry.get('kind')=='season':
         assert entry['file']=='SMAIN.PRG;1' and off in (0x26522,0x26526,0x2652a,0x2652e)
@@ -135,19 +151,23 @@ for entry in compositor.get('relocated_texts',[]):
     assert source[origin+off:origin+off+len(old)]==old
     assert image[origin+off:origin+off+len(old)]==old
     from text_encoding import encode_stream, stream_tokens
-    if entry.get('native_stream'): assert stream_tokens(entry['ja'])==stream_tokens(entry['ru'])
+    if entry.get('native_stream'):
+        # K/H only switch the original Japanese font; the Russian compositor
+        # replaces them, while formatting and the other controls stay intact.
+        assert stream_tokens(re.sub(r'\x1b[KH]','',entry['ja']))==stream_tokens(entry['ru'])
     encoder=encode_stream if entry.get('native_stream') else encode_prompt
     encoded=encoder(entry['ru'],{k:bytes.fromhex(v) for k,v in manifest['paired_glyphs'].items()})+b'\0'
     if entry.get('kind')=='music_title':
         assert len(entry['ru'].split('\n'))<=3 and all(len(line)<=12 for line in entry['ru'].split('\n'))
     elif entry.get('kind')=='ending_caption':
         assert len(entry['ru'])<=30 and '\n' not in entry['ru']
-    elif entry.get('kind') in ('dialogue_fragment','xxx_dialogue','battle_dialogue'):
+    elif entry.get('kind') in ('dialogue_fragment','xxx_dialogue','battle_dialogue','init_dialogue'):
         assert len(entry['ru'].split('\n'))<=4 and all((len(x)+1)//2*2<=22 for x in entry['ru'].split('\n'))
     else: assert len(entry['ru'])<=10 and '\n' not in entry['ru']
     dest=entry['storage_offset']
     assert entry['storage_length']==len(encoded)
-    assert any(r['kind']=='relocated_text' and r['offset']==dest and len(encoded)<=r['length'] for r in compositor['storage'])
+    assert dest%2==0
+    assert any(r['kind']=='relocated_text' and r['offset']<=dest and dest+len(encoded)<=r['offset']+r['length'] for r in compositor['storage'])
     assert image[base+dest:base+dest+len(encoded)]==encoded
     for ref in entry['references']:
         ptr=int(ref['offset'],16)
@@ -166,6 +186,8 @@ for entry in compositor.get('relocated_texts',[]):
             target=origin+0x16dc2+manifest['catalog_index']['wives']['order'].index(old_index)*4
         assert image[target:target+4]==struct.pack('>I',0xc000+dest)
         allowed[address:address+4]=b'\1'*4
+text_spans=sorted((e['storage_offset'],e['storage_offset']+e['storage_length']) for e in compositor['relocated_texts'])
+assert all(a[1]<=b[0] for a,b in zip(text_spans,text_spans[1:])), 'Packed text records overlap'
 print(f'PASS: {len(seen_refs)} relocated name/unit pointers, original fields retained, full strings in disjoint storage')
 from catalog_graphics import FIELDS,BANKS,LOAD_BASE as CAT_LOAD,pixels as catalog_pixels
 catalog=manifest['catalog_graphics'];catalog_base=next(f['lba']*2048 for f in inventory['files'] if f['path']==catalog['file'])

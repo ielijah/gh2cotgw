@@ -68,7 +68,16 @@ if __name__=='__main__':
     if os.getenv('STATE_IN'):
         state=Path(os.environ['STATE_IN']).read_bytes(); sb=C.create_string_buffer(state)
         assert core.retro_unserialize(sb,len(state)), 'state load failed'
-    for frame in range(int(sys.argv[2])): core.retro_run()
+    trace_fields=json.loads(os.getenv('TRACE_FIELDS','{}'))
+    trace=[]
+    for frame in range(int(sys.argv[2])):
+        core.retro_run()
+        if trace_fields:
+            size=core.retro_serialize_size(); tb=C.create_string_buffer(size)
+            assert core.retro_serialize(tb,size)
+            trace.append({name:tb.raw[offset:offset+length].hex() for name,(offset,length) in trace_fields.items()})
+    if os.getenv('TRACE_OUT'):
+        Path(os.environ['TRACE_OUT']).write_text(json.dumps(trace),encoding='utf8')
     if os.getenv('STATE_OUT'):
         size=core.retro_serialize_size(); sb=C.create_string_buffer(size)
         assert core.retro_serialize(sb,size), 'state save failed'

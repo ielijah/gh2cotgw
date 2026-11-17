@@ -1,0 +1,19 @@
+{
+  "iso_sha256": "7ee47aee3dcdf1f7db1ba90328e909888e54af71549abaeccee1d9a147e69620",
+  "advice": [
+    "Смотрите ей в глаза.",
+    "Говорите нежно.",
+    "Говорите о любви.",
+    "Будьте настойчивы."
+  ],
+  "suffix": "Так будет лучше.",
+  "epilogue_text_y": 13,
+  "epilogue_frame_y": 12,
+  "epilogue_frame_height": 12,
+  "checks": [
+    "four actual native advice compositions match intended strings",
+    "all advice lines fit 22 columns",
+    "five epilogue lines fit within frame"
+  ],
+  "scope": "Prepared native rendering after cold boot of the production CUE."
+}

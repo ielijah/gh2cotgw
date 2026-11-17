@@ -1,0 +1,498 @@
+[
+  {
+    "file": "HEX.PRG;1",
+    "offset": "13B46",
+    "before": {
+      "file": "HEX.PRG;1",
+      "offset": "13B46",
+      "ja": "軍団ﾊ\n隣接国ﾆ退却ｼﾏｼﾀ",
+      "ru": "Отход\nк соседям.",
+      "kind": "dialogue",
+      "max_columns": 22,
+      "max_lines": 2
+    },
+    "after": {
+      "file": "HEX.PRG;1",
+      "offset": "13B46",
+      "ja": "軍団ﾊ\n隣接国ﾆ退却ｼﾏｼﾀ",
+      "ru": "\nОтход к соседям.",
+      "kind": "dialogue",
+      "max_columns": 22,
+      "max_lines": 2
+    }
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "14304",
+    "before": {
+      "file": "HEX.PRG;1",
+      "offset": "14304",
+      "ja": "\n自分ﾃﾞ部隊ｦ\n配置ｼﾏｽｶ",
+      "ru": "Расставите\nвойска?",
+      "kind": "dialogue",
+      "max_columns": 22,
+      "max_lines": 2
+    },
+    "after": {
+      "file": "HEX.PRG;1",
+      "offset": "14304",
+      "ja": "\n自分ﾃﾞ部隊ｦ\n配置ｼﾏｽｶ",
+      "ru": "\nРасставить войска?",
+      "kind": "dialogue",
+      "max_columns": 22,
+      "max_lines": 2
+    }
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "277A8",
+    "before": {
+      "file": "SMAIN.PRG;1",
+      "offset": "277A8",
+      "ja": "』ﾄﾊ\nﾖｲｵ名前ﾃﾞｽﾅ…",
+      "ru": " - прекрасное имя!",
+      "kind": "dialogue_fragment",
+      "max_columns": 22,
+      "max_lines": 4
+    },
+    "after": {
+      "file": "SMAIN.PRG;1",
+      "offset": "277A8",
+      "ja": "』ﾄﾊ\nﾖｲｵ名前ﾃﾞｽﾅ…",
+      "ru": "\nПрекрасное имя!",
+      "kind": "dialogue_fragment",
+      "max_columns": 22,
+      "max_lines": 4
+    }
+  },
+  {
+    "file": "INIT.PRG;1",
+    "offset": "15BE2",
+    "before": {
+      "file": "INIT.PRG;1",
+      "offset": "15BE2",
+      "ja": "\u001bKｼｷﾞ･ｸﾄｸ\u001bH",
+      "ru": "Шиги-Хутуг",
+      "kind": "person_name",
+      "max_columns": 14,
+      "max_lines": 1
+    },
+    "after": {
+      "file": "INIT.PRG;1",
+      "offset": "15BE2",
+      "ja": "\u001bKｼｷﾞ･ｸﾄｸ\u001bH",
+      "ru": "Шиги-Хутуху",
+      "kind": "person_name",
+      "max_columns": 14,
+      "max_lines": 1,
+      "md_key": "Shigi-Qutuq",
+      "md_section": "people",
+      "original_padding_bytes": 3,
+      "name_capacity": 14
+    }
+  },
+  {
+    "file": "INIT.PRG;1",
+    "offset": "167D6",
+    "before": {
+      "file": "INIT.PRG;1",
+      "offset": "167D6",
+      "ja": "\u001bKﾌﾟﾘﾄﾋﾞﾗｰｼﾞｬ\u001bH",
+      "ru": "Притхвирадж",
+      "kind": "person_name",
+      "max_columns": 14,
+      "max_lines": 1
+    },
+    "after": {
+      "file": "INIT.PRG;1",
+      "offset": "167D6",
+      "ja": "\u001bKﾌﾟﾘﾄﾋﾞﾗｰｼﾞｬ\u001bH",
+      "ru": "Притхвираджа",
+      "kind": "person_name",
+      "max_columns": 14,
+      "max_lines": 1,
+      "md_key": "Prithviraja",
+      "md_section": "people"
+    }
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "13B42",
+    "before": {
+      "file": "HEX.PRG;1",
+      "offset": "13B42",
+      "ja": "ｵﾉﾚ",
+      "ru": "!",
+      "kind": "battle_dialogue",
+      "max_columns": 22,
+      "max_lines": 4,
+      "native_stream": true
+    },
+    "after": {
+      "file": "HEX.PRG;1",
+      "offset": "13B42",
+      "ja": "ｵﾉﾚ",
+      "ru": "",
+      "kind": "battle_dialogue",
+      "max_columns": 22,
+      "max_lines": 4,
+      "native_stream": true
+    }
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "13B5C",
+    "before": {
+      "file": "HEX.PRG;1",
+      "offset": "13B5C",
+      "ja": "第",
+      "ru": " ",
+      "kind": "battle_dialogue",
+      "max_columns": 22,
+      "max_lines": 4
+    },
+    "after": {
+      "file": "HEX.PRG;1",
+      "offset": "13B5C",
+      "ja": "第",
+      "ru": " ",
+      "kind": "battle_dialogue",
+      "max_columns": 22,
+      "max_lines": 4,
+      "native_stream": true
+    }
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2D8F8",
+    "before": {
+      "file": "SMAIN.PRG;1",
+      "offset": "2D8F8",
+      "ja": "\u001bKｼｷﾞ･ｸﾄｸ\u001bH",
+      "ru": "Шиги-Хутуг",
+      "kind": "person_name",
+      "max_columns": 14,
+      "max_lines": 1,
+      "original_padding_bytes": 3,
+      "name_capacity": 14
+    },
+    "after": {
+      "file": "SMAIN.PRG;1",
+      "offset": "2D8F8",
+      "ja": "\u001bKｼｷﾞ･ｸﾄｸ\u001bH",
+      "ru": "Шиги-Хутуху",
+      "kind": "person_name",
+      "max_columns": 14,
+      "max_lines": 1,
+      "original_padding_bytes": 3,
+      "name_capacity": 14,
+      "md_key": "Shigi-Qutuq",
+      "md_section": "people"
+    }
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "33B82",
+    "before": {
+      "file": "SMAIN.PRG;1",
+      "offset": "33B82",
+      "ja": "\u001bKﾌﾟﾘﾄﾋﾞﾗｰｼﾞｬ\u001bH",
+      "ru": "Притхвирадж",
+      "kind": "person_name",
+      "max_columns": 14,
+      "max_lines": 1
+    },
+    "after": {
+      "file": "SMAIN.PRG;1",
+      "offset": "33B82",
+      "ja": "\u001bKﾌﾟﾘﾄﾋﾞﾗｰｼﾞｬ\u001bH",
+      "ru": "Притхвираджа",
+      "kind": "person_name",
+      "max_columns": 14,
+      "max_lines": 1,
+      "md_key": "Prithviraja",
+      "md_section": "people"
+    }
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "277BC",
+    "before": null,
+    "after": {
+      "file": "SMAIN.PRG;1",
+      "offset": "277BC",
+      "ja": "『",
+      "ru": "",
+      "kind": "dialogue_fragment",
+      "max_columns": 22,
+      "max_lines": 1
+    }
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2894C",
+    "before": {
+      "file": "SMAIN.PRG;1",
+      "offset": "2894C",
+      "ja": "ﾃﾞｽｶﾞ\n",
+      "ru": "\nОднако...\n",
+      "kind": "dialogue_fragment",
+      "max_columns": 22,
+      "max_lines": 4,
+      "references": [
+        {
+          "file": "SMAIN.PRG;1",
+          "offset": "1A6F4",
+          "before": "0003494c"
+        }
+      ]
+    },
+    "after": {
+      "file": "SMAIN.PRG;1",
+      "offset": "2894C",
+      "ja": "ﾃﾞｽｶﾞ\n",
+      "ru": "\n",
+      "kind": "dialogue_fragment",
+      "max_columns": 22,
+      "max_lines": 4,
+      "references": [
+        {
+          "file": "SMAIN.PRG;1",
+          "offset": "1A6F4",
+          "before": "0003494c"
+        }
+      ]
+    }
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "289F0",
+    "before": {
+      "file": "SMAIN.PRG;1",
+      "offset": "289F0",
+      "ja": "ﾃﾞｽｶﾞ\n",
+      "ru": "\nОднако...\n",
+      "kind": "dialogue_fragment",
+      "max_columns": 22,
+      "max_lines": 4,
+      "references": [
+        {
+          "file": "SMAIN.PRG;1",
+          "offset": "1AAB0",
+          "before": "000349f0"
+        }
+      ]
+    },
+    "after": {
+      "file": "SMAIN.PRG;1",
+      "offset": "289F0",
+      "ja": "ﾃﾞｽｶﾞ\n",
+      "ru": "\n",
+      "kind": "dialogue_fragment",
+      "max_columns": 22,
+      "max_lines": 4,
+      "references": [
+        {
+          "file": "SMAIN.PRG;1",
+          "offset": "1AAB0",
+          "before": "000349f0"
+        }
+      ]
+    }
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "277FC",
+    "before": {
+      "file": "SMAIN.PRG;1",
+      "offset": "277FC",
+      "ja": "ﾒﾃﾞﾀｸ",
+      "ru": "Поздравляем!\n",
+      "kind": "dialogue_fragment",
+      "max_columns": 22,
+      "max_lines": 4,
+      "references": [
+        {
+          "file": "SMAIN.PRG;1",
+          "offset": "1201C",
+          "before": "000337fc"
+        }
+      ]
+    },
+    "after": {
+      "file": "SMAIN.PRG;1",
+      "offset": "277FC",
+      "ja": "ﾒﾃﾞﾀｸ",
+      "ru": "\nПоздравляем!\n",
+      "kind": "dialogue_fragment",
+      "max_columns": 22,
+      "max_lines": 4,
+      "references": [
+        {
+          "file": "SMAIN.PRG;1",
+          "offset": "1201C",
+          "before": "000337fc"
+        }
+      ]
+    }
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "277D8",
+    "before": {
+      "file": "SMAIN.PRG;1",
+      "offset": "277D8",
+      "ja": "男",
+      "ru": "Родился сын.\n",
+      "kind": "dialogue_fragment",
+      "max_columns": 22,
+      "max_lines": 4,
+      "references": [
+        {
+          "file": "SMAIN.PRG;1",
+          "offset": "1205C",
+          "before": "000337d8"
+        }
+      ]
+    },
+    "after": {
+      "file": "SMAIN.PRG;1",
+      "offset": "277D8",
+      "ja": "男",
+      "ru": "\nРодился сын.\n",
+      "kind": "dialogue_fragment",
+      "max_columns": 22,
+      "max_lines": 4,
+      "references": [
+        {
+          "file": "SMAIN.PRG;1",
+          "offset": "1205C",
+          "before": "000337d8"
+        }
+      ]
+    }
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "277DC",
+    "before": {
+      "file": "SMAIN.PRG;1",
+      "offset": "277DC",
+      "ja": "女",
+      "ru": "Родилась дочь.\n",
+      "kind": "dialogue_fragment",
+      "max_columns": 22,
+      "max_lines": 4,
+      "references": [
+        {
+          "file": "SMAIN.PRG;1",
+          "offset": "12054",
+          "before": "000337dc"
+        }
+      ]
+    },
+    "after": {
+      "file": "SMAIN.PRG;1",
+      "offset": "277DC",
+      "ja": "女",
+      "ru": "\nРодилась дочь.\n",
+      "kind": "dialogue_fragment",
+      "max_columns": 22,
+      "max_lines": 4,
+      "references": [
+        {
+          "file": "SMAIN.PRG;1",
+          "offset": "12054",
+          "before": "000337dc"
+        }
+      ]
+    }
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "29A54",
+    "before": {
+      "file": "SMAIN.PRG;1",
+      "offset": "29A54",
+      "ja": "処刑ｽﾙ",
+      "ru": "Казнь",
+      "kind": "interface_followup",
+      "max_columns": 22,
+      "max_lines": 2
+    },
+    "after": {
+      "file": "SMAIN.PRG;1",
+      "offset": "29A54",
+      "ja": "処刑ｽﾙ",
+      "ru": "Казнить",
+      "kind": "dialogue_fragment",
+      "max_columns": 14,
+      "max_lines": 1,
+      "references": [
+        {
+          "file": "SMAIN.PRG;1",
+          "offset": "4D5F6",
+          "before": "00035a54"
+        }
+      ]
+    }
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "29A46",
+    "before": {
+      "file": "SMAIN.PRG;1",
+      "offset": "29A46",
+      "ja": "登用ｽﾙ",
+      "ru": "Нанять",
+      "kind": "interface_followup",
+      "max_columns": 22,
+      "max_lines": 2
+    },
+    "after": {
+      "file": "SMAIN.PRG;1",
+      "offset": "29A46",
+      "ja": "登用ｽﾙ",
+      "ru": "Вербовать",
+      "kind": "dialogue_fragment",
+      "max_columns": 14,
+      "max_lines": 1,
+      "references": [
+        {
+          "file": "SMAIN.PRG;1",
+          "offset": "4D5FE",
+          "before": "00035a46"
+        }
+      ]
+    }
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "13B30",
+    "before": {
+      "file": "HEX.PRG;1",
+      "offset": "13B30",
+      "ja": "…\nｺﾉ屈辱忘ﾚﾇｿﾞ!",
+      "ru": "Не прощу позор!",
+      "kind": "battle_dialogue",
+      "max_columns": 22,
+      "max_lines": 2
+    },
+    "after": {
+      "file": "HEX.PRG;1",
+      "offset": "13B30",
+      "ja": "…\nｺﾉ屈辱忘ﾚﾇｿﾞ!",
+      "ru": "\nНе прощу позора!",
+      "kind": "battle_dialogue",
+      "max_columns": 22,
+      "max_lines": 2,
+      "references": [
+        {
+          "file": "HEX.PRG;1",
+          "offset": "2302",
+          "before": "00079b30"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "rom_sha256": "771d6efbf9aea23c6955d3e7afb142fc63f85a9f648d14455f8f8776277441f5",
+  "checks": [
+    {
+      "case": "other-battles-off",
+      "text": "Показ чужих сражений: Выкл. Менять?",
+      "lines": [
+        21,
+        13
+      ],
+      "flags_before": 165,
+      "flags_after": 165
+    },
+    {
+      "case": "other-battles-off-changed",
+      "text": "Показ чужих сражений: Вкл",
+      "lines": [
+        11,
+        13
+      ],
+      "flags_before": 165,
+      "flags_after": 173
+    },
+    {
+      "case": "other-battles-on",
+      "text": "Показ чужих сражений: Вкл. Менять?",
+      "lines": [
+        21,
+        12
+      ],
+      "flags_before": 173,
+      "flags_after": 173
+    },
+    {
+      "case": "other-battles-on-changed",
+      "text": "Показ чужих сражений: Выкл",
+      "lines": [
+        11,
+        14
+      ],
+      "flags_before": 173,
+      "flags_after": 165
+    },
+    {
+      "case": "detailed-battles-off",
+      "text": "Показ детальных сражений: Выкл. Менять?",
+      "lines": [
+        15,
+        23
+      ],
+      "flags_before": 165,
+      "flags_after": 165
+    },
+    {
+      "case": "detailed-battles-off-changed",
+      "text": "Показ детальных сражений: Вкл",
+      "lines": [
+        15,
+        13
+      ],
+      "flags_before": 165,
+      "flags_after": 181
+    },
+    {
+      "case": "detailed-battles-on",
+      "text": "Показ детальных сражений: Вкл. Менять?",
+      "lines": [
+        15,
+        22
+      ],
+      "flags_before": 181,
+      "flags_after": 181
+    },
+    {
+      "case": "detailed-battles-on-changed",
+      "text": "Показ детальных сражений: Выкл",
+      "lines": [
+        15,
+        14
+      ],
+      "flags_before": 181,
+      "flags_after": 165
+    }
+  ],
+  "scope": "Native option composition and bit toggles; test-only UI hooks hold question/confirmation for screenshots"
+}

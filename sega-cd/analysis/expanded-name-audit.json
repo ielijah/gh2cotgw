@@ -1,0 +1,204 @@
+{
+  "existing_long_names": [
+    {
+      "offset": "2D32E",
+      "ru": "Тогорил-хан",
+      "columns": 12
+    },
+    {
+      "offset": "2D362",
+      "ru": "Тохтоа-беки",
+      "columns": 12
+    },
+    {
+      "offset": "2D3FE",
+      "ru": "Худуха-беки",
+      "columns": 12
+    },
+    {
+      "offset": "2D9AE",
+      "ru": "Сорхан-Шира",
+      "columns": 12
+    },
+    {
+      "offset": "2E9FC",
+      "ru": "Бильгэ-беки",
+      "columns": 12
+    },
+    {
+      "offset": "2EA30",
+      "ru": "Гори-Шимрен",
+      "columns": 12
+    },
+    {
+      "offset": "2F396",
+      "ru": "Сакьяпандит",
+      "columns": 12
+    },
+    {
+      "offset": "2F536",
+      "ru": "Махмуд Насир",
+      "columns": 12
+    },
+    {
+      "offset": "2F66E",
+      "ru": "Баллахала II",
+      "columns": 12
+    },
+    {
+      "offset": "2F6A2",
+      "ru": "Всеволод III",
+      "columns": 12
+    },
+    {
+      "offset": "309FC",
+      "ru": "Чимул-Мерик",
+      "columns": 12
+    },
+    {
+      "offset": "31502",
+      "ru": "Менгу-Тимур",
+      "columns": 12
+    },
+    {
+      "offset": "3156A",
+      "ru": "Хубилай-хан",
+      "columns": 12
+    },
+    {
+      "offset": "3173E",
+      "ru": "Наратихапате",
+      "columns": 12
+    },
+    {
+      "offset": "317DA",
+      "ru": "аль-Мунтасир",
+      "columns": 12
+    },
+    {
+      "offset": "31946",
+      "ru": "Ярослав III",
+      "columns": 12
+    },
+    {
+      "offset": "3197A",
+      "ru": "Михаил VIII",
+      "columns": 12
+    },
+    {
+      "offset": "338DE",
+      "ru": "Сакьяпандит",
+      "columns": 12
+    },
+    {
+      "offset": "33A4A",
+      "ru": "Салах ад-Дин",
+      "columns": 12
+    },
+    {
+      "offset": "33BB6",
+      "ru": "Баллахала II",
+      "columns": 12
+    },
+    {
+      "offset": "33BEA",
+      "ru": "Всеволод III",
+      "columns": 12
+    },
+    {
+      "offset": "33D22",
+      "ru": "Вильгельм II",
+      "columns": 12
+    },
+    {
+      "offset": "33DBE",
+      "ru": "Альфонс VIII",
+      "columns": 12
+    },
+    {
+      "offset": "340CA",
+      "ru": "Фогельвейде",
+      "columns": 12
+    },
+    {
+      "offset": "2CA64",
+      "ru": "Вада Ёсимори",
+      "columns": 12
+    },
+    {
+      "offset": "308AA",
+      "ru": "Вада Ёсимори",
+      "columns": 12
+    },
+    {
+      "offset": "34E40",
+      "ru": "Вада Ёсимори",
+      "columns": 12
+    },
+    {
+      "offset": "2F49A",
+      "ru": "Нарапатиситу",
+      "columns": 12
+    },
+    {
+      "offset": "339E2",
+      "ru": "Нарапатиситу",
+      "columns": 12
+    },
+    {
+      "offset": "2D8F8",
+      "ru": "Шиги-Хутуху",
+      "columns": 12
+    },
+    {
+      "offset": "2F2E0",
+      "ru": "Ваньянь Фусин",
+      "columns": 14
+    },
+    {
+      "offset": "2F876",
+      "ru": "Альфонс VIII",
+      "columns": 12
+    },
+    {
+      "offset": "2FA4A",
+      "ru": "Ибн Джубайр",
+      "columns": 12
+    },
+    {
+      "offset": "2FA64",
+      "ru": "Ибн аль-Асир",
+      "columns": 12
+    },
+    {
+      "offset": "31C6C",
+      "ru": "Вэнь Тяньсян",
+      "columns": 12
+    },
+    {
+      "offset": "31D56",
+      "ru": "Амир Хосров",
+      "columns": 12
+    },
+    {
+      "offset": "33828",
+      "ru": "Ваньянь Фусин",
+      "columns": 14
+    },
+    {
+      "offset": "33B82",
+      "ru": "Притхвираджа",
+      "columns": 12
+    },
+    {
+      "offset": "33F92",
+      "ru": "Ибн Джубайр",
+      "columns": 12
+    },
+    {
+      "offset": "33FAC",
+      "ru": "Ибн аль-Асир",
+      "columns": 12
+    }
+  ]
+}

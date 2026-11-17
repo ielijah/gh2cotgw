@@ -515,7 +515,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27468",
     "ja": "(武士)",
-    "ru": "(Самураи)",
+    "ru": "Самураи",
     "kind": "unit_name",
     "max_columns": 10,
     "max_lines": 1,
@@ -531,7 +531,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27470",
     "ja": "(騎士)",
-    "ru": "(Рыцари)",
+    "ru": "Рыцари",
     "kind": "unit_name",
     "max_columns": 10,
     "max_lines": 1,
@@ -547,7 +547,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "274B2",
     "ja": "(投石機)",
-    "ru": "(Катапул)",
+    "ru": "Катапул",
     "kind": "unit_name",
     "max_columns": 10,
     "max_lines": 1,
@@ -563,7 +563,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "274BC",
     "ja": "(象兵)",
-    "ru": "(Слоны)",
+    "ru": "Слоны",
     "kind": "unit_name",
     "max_columns": 10,
     "max_lines": 1,
@@ -579,7 +579,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "274C4",
     "ja": "(弩弓兵)",
-    "ru": "(Арбалеты)",
+    "ru": "Арбалеты",
     "kind": "unit_name",
     "max_columns": 10,
     "max_lines": 1,
@@ -595,7 +595,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "274F6",
     "ja": "(重歩兵)",
-    "ru": "(Тяж пех)",
+    "ru": "Тяж пех",
     "kind": "unit_name",
     "max_columns": 10,
     "max_lines": 1,
@@ -611,7 +611,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27500",
     "ja": "(軽歩兵)",
-    "ru": "(Лёг пех)",
+    "ru": "Лёг пехота",
     "kind": "unit_name",
     "max_columns": 10,
     "max_lines": 1,
@@ -3539,7 +3539,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2AFD4",
     "ja": "\u001bKｳｪｲﾄ\u001bHｦ",
-    "ru": "Скорость ",
+    "ru": "Скорость: ",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -3555,7 +3555,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2AFF4",
     "ja": "現在ﾉ\u001bKｳｪｲﾄ\u001bHﾊ",
-    "ru": "Текущая скорость: ",
+    "ru": "Скорость:\n",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -4131,7 +4131,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "284DA",
     "ja": "強引ﾆ口説ｸ",
-    "ru": "Добиваться упорно",
+    "ru": "Будьте настойчивы.",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -4147,7 +4147,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "284F2",
     "ja": "優ｼｸ愛ｦ語ﾙ",
-    "ru": "Говорить нежно",
+    "ru": "Говорите нежно.",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -4163,7 +4163,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2850A",
     "ja": "\nﾉｶﾞﾖﾛｼｲｶﾄ…",
-    "ru": "\nТак будет лучше",
+    "ru": "\nТак будет лучше.",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -4179,7 +4179,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "28518",
     "ja": "ｺｺﾊ",
-    "ru": "Совет: ",
+    "ru": "",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -4211,7 +4211,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2876E",
     "ja": "ﾊ1部隊ﾆﾂｷ\n金ｶﾞ",
-    "ru": "\nЦена за отряд: ",
+    "ru": "\nЦена: ",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -4339,7 +4339,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2894C",
     "ja": "ﾃﾞｽｶﾞ\n",
-    "ru": "\nОднако...\n",
+    "ru": "\n",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -4387,7 +4387,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "289F0",
     "ja": "ﾃﾞｽｶﾞ\n",
-    "ru": "\nОднако...\n",
+    "ru": "\n",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -4963,7 +4963,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "29816",
     "ja": "遠征ｦ開始ｼﾃ\n",
-    "ru": "Начать поход\n",
+    "ru": "Начать поход?",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -5283,7 +5283,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "277FC",
     "ja": "ﾒﾃﾞﾀｸ",
-    "ru": "Поздравляем!\n",
+    "ru": "\nПоздравляем!\n",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -5347,7 +5347,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "277D8",
     "ja": "男",
-    "ru": "Родился сын.\n",
+    "ru": "\nРодился сын.\n",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -5363,7 +5363,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "277DC",
     "ja": "女",
-    "ru": "Родилась дочь.\n",
+    "ru": "\nРодилась дочь.\n",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -5395,7 +5395,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2712E",
     "ja": "(絹)",
-    "ru": "(Шёлк)",
+    "ru": "шёлк                ",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -5475,7 +5475,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2AF6C",
     "ja": "ｦON",
-    "ru": "вкл",
+    "ru": " Вкл",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -5491,7 +5491,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2AF84",
     "ja": "ﾊON",
-    "ru": "вкл",
+    "ru": " Вкл",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -6274,11 +6274,10 @@
     "file": "HEX.PRG;1",
     "offset": "13CD6",
     "ja": "ｺｺ%sﾊﾃﾞｷﾏｾﾝ",
-    "ru": "%s:\nздесь нельзя",
+    "ru": "Сюда нельзя\nидти маршем.",
     "kind": "battle_dialogue",
     "max_columns": 22,
     "max_lines": 4,
-    "native_stream": true,
     "references": [
       {
         "file": "HEX.PRG;1",
@@ -6738,6 +6737,473 @@
         "file": "INIT.PRG;1",
         "offset": "2708",
         "before": "0007af1c"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "29A54",
+    "ja": "処刑ｽﾙ",
+    "ru": "Казнить",
+    "kind": "dialogue_fragment",
+    "max_columns": 14,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4D5F6",
+        "before": "00035a54"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "29A46",
+    "ja": "登用ｽﾙ",
+    "ru": "Вербовать",
+    "kind": "dialogue_fragment",
+    "max_columns": 14,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4D5FE",
+        "before": "00035a46"
+      }
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "13B30",
+    "ja": "…\nｺﾉ屈辱忘ﾚﾇｿﾞ!",
+    "ru": "\nНе прощу позора!",
+    "kind": "battle_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "references": [
+      {
+        "file": "HEX.PRG;1",
+        "offset": "2302",
+        "before": "00079b30"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "298A6",
+    "ja": "\nｺﾉ私ﾒﾆ",
+    "ru": "\nПозвольте обратиться.",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "21D72",
+        "before": "000358a6"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "28798",
+    "ja": "増ﾔｽ",
+    "ru": "Добавить",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4CE5A",
+        "before": "00034798"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "28786",
+    "ja": "減ﾗｽ",
+    "ru": "Распустить",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4CE62",
+        "before": "00034786"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF88",
+    "ja": "行軍\u001bKﾓ-ﾄﾞ\u001bH",
+    "ru": "Чужие бои:",
+    "max_columns": 22,
+    "max_lines": 1,
+    "kind": "dialogue_fragment",
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "25DDA",
+        "before": "00036f88"
+      }
+    ],
+    "native_stream": true
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF96",
+    "ja": "戦闘\u001bKﾓ-ﾄﾞ\u001bH",
+    "ru": "Битвы легионов:",
+    "max_columns": 22,
+    "max_lines": 1,
+    "kind": "dialogue_fragment",
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "25DEE",
+        "before": "00036f96"
+      }
+    ],
+    "native_stream": true
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AFA4",
+    "ja": "\u001bKｵﾙﾄﾞ\u001bH",
+    "ru": "Ордо:",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "25E02",
+        "before": "00036fa4"
+      }
+    ],
+    "native_stream": true
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF66",
+    "ja": "ｦOFF",
+    "ru": " Выкл",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "25D8A",
+        "before": "00036f66"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF7E",
+    "ja": "ﾊOFF",
+    "ru": " Выкл",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "25D4C",
+        "before": "00036f7e"
+      }
+    ]
+  },
+  {
+    "file": "INIT.PRG;1",
+    "offset": "4D1A",
+    "ja": "他国ﾉ戦争ｦ\n見ﾏｽｶ",
+    "ru": "Показывать\nчужие бои?",
+    "kind": "init_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "references": [
+      {
+        "file": "INIT.PRG;1",
+        "offset": "10B8",
+        "before": "0006ad1a"
+      }
+    ]
+  },
+  {
+    "file": "INIT.PRG;1",
+    "offset": "4D0E",
+    "ja": "戦闘ｦ\n見ﾏｽｶ",
+    "ru": "Показывать\nбои легионов?",
+    "kind": "init_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "references": [
+      {
+        "file": "INIT.PRG;1",
+        "offset": "10D6",
+        "before": "0006ad0e"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4D48C",
+    "ja": "金ｦﾄﾞﾚﾀﾞｹ\n持ﾀｾﾏｽｶﾅ",
+    "ru": "Сколько золота\nв поход?",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 2,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "21394",
+        "before": "0005948c"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "297FE",
+    "ja": "兵糧ﾉ量ｦ\nｵ決ﾒｸﾀﾞｻｲ",
+    "ru": "Сколько провизии\nв поход?",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 2,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "21426",
+        "before": "000357fe"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27134",
+    "ja": "(毛皮)",
+    "ru": "меха                ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4B73E",
+        "before": "00033134"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27126",
+    "ja": "(宝石)",
+    "ru": "драгоценности       ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4B746",
+        "before": "00033126"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2711C",
+    "ja": "(貴金属)",
+    "ru": "драгоценные металлы ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4B74A",
+        "before": "0003311c"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27112",
+    "ja": "(医薬品)",
+    "ru": "лекарства           ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4B74E",
+        "before": "00033112"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27108",
+    "ja": "(木工品)",
+    "ru": "изделия из дерева   ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4B752",
+        "before": "00033108"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "270FE",
+    "ja": "(陶磁器)",
+    "ru": "фарфор              ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4B756",
+        "before": "000330fe"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "270F2",
+    "ja": "\u001bK(ｶﾞﾗｽ)\u001bH",
+    "ru": "стекло              ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4B75A",
+        "before": "000330f2"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "270EA",
+    "ja": "(織物)",
+    "ru": "ткани               ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4B75E",
+        "before": "000330ea"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "270E2",
+    "ja": "(香料)",
+    "ru": "пряности            ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4B762",
+        "before": "000330e2"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "270DA",
+    "ja": "(食糧)",
+    "ru": "продовольствие      ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4B766",
+        "before": "000330da"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "270D2",
+    "ja": "(武具)",
+    "ru": "оружие              ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4B76A",
+        "before": "000330d2"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "297AE",
+    "ja": "ﾄﾞﾉ部隊ﾆ\nｼﾏｽｶ",
+    "ru": "Какой\nсостав?",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 2,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "2124E",
+        "before": "000357ae"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "284E6",
+    "ja": "大ﾗｶﾆ愛ｦ語ﾙ",
+    "ru": "Говорите о любви.",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4CBAE",
+        "before": "000344e6"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "284FE",
+    "ja": "ｼﾞｯﾄ目ｦ見ﾙ",
+    "ru": "Смотрите ей в глаза.",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4CBA6",
+        "before": "000344fe"
       }
     ]
   }

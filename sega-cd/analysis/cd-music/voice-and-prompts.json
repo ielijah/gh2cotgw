@@ -1,0 +1,41 @@
+{
+  "iso_sha256": "fbb89205d8045450cf712442f3492fcc4c25221c8c939396fcee4280e4ee9335",
+  "checks": {
+    "voice": {
+      "state": "00510000972c00001032110000000000",
+      "cd": "01000302010000511032170000093200",
+      "peak": 15463,
+      "tail_peak": 8111,
+      "voice_tracks": [
+        2
+      ]
+    },
+    "silent-fm": {
+      "state": "0051000095a100001301290000000000",
+      "cd": "01000302010200511301290002384700",
+      "peak": 976,
+      "tail_peak": 0,
+      "settled_peak": 0
+    },
+    "effect": {
+      "state": "0051000095a100001301290000000000",
+      "cd": "01000302010200511301290002384700",
+      "peak": 2654,
+      "tail_peak": 0,
+      "difference_from_silent_peak": 2646
+    },
+    "workers": {
+      "state": "00510000947400001256260000000000",
+      "cd": "01000302010100511256290002334700",
+      "peak": 24739,
+      "tail_peak": 22092
+    },
+    "recruit": {
+      "state": "00510000947300001256260000000000",
+      "cd": "01000302010100511256290002334700",
+      "peak": 24739,
+      "tail_peak": 22092
+    }
+  },
+  "voice_scope": "Native XXX.PRG voice handler and BGM return; not a complete harem conversation"
+}

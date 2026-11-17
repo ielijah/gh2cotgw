@@ -27,7 +27,10 @@ for female in (False,True):
   normal=b''.join(encode(es[o]['ru'],pairs) for o in (0x277fc,0x277f8 if female else 0x277f4,0x277ee))+encode(name,pairs)+encode(es[0x277e0]['ru'],pairs)
   dead=b''.join(encode(es[o]['ru'],pairs) for o in (0x277dc if female else 0x277d8,0x277ce))+encode(name,pairs)+encode(es[0x277c0]['ru'],pairs)
   for data in (normal,dead):
-   lines=decode(data).split('\n');assert len(lines)<=4 and max(map(len,lines))<=22,lines
+   # Portrait speech now pages the complete birth report in two-line chunks;
+   # include the native ruler address before the newly separated greeting.
+   lines=decode(encode('Чингисхан, ',pairs)+data).split('\n')
+   assert len(lines)<=5 and max(map(len,lines))<=22,lines
   assert ('Родилась дочь.' if female else 'Родился сын.') in decode(normal)
   assert 'Мать: '+name in decode(normal)
   assert 'Скончалась.' in decode(dead)

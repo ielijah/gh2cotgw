@@ -1,0 +1,37 @@
+{
+  "iso_sha256": "26bfcdda984d8d522ec9f10b4016b90c4442b0f1141ec2062e6e151e4607b5a4",
+  "emulator": "Genesis Plus GX",
+  "method": "Cold start, then prepared native rendering fixtures; not complete playthroughs of each event. First-page fixtures freeze the native delay after drawing.",
+  "cases": [
+    "marriage-first",
+    "marriage-question",
+    "recruit-first",
+    "recruit-question",
+    "death-first",
+    "death-last",
+    "price",
+    "birth-greeting",
+    "birth-mother",
+    "birth-next-question",
+    "name-praise",
+    "deployment",
+    "retreat",
+    "battle-reproach",
+    "prisoner-background",
+    "prisoner-first",
+    "prisoner-last",
+    "prisoner-return",
+    "prisoner-closed",
+    "leaders-with-footer",
+    "nameplates-background",
+    "nameplates-long",
+    "nameplates-restored"
+  ],
+  "pixel_checks": [
+    "prisoner down/down/up/up restores every pixel",
+    "prisoner close restores both background planes",
+    "all three expanded nameplates restore every pixel",
+    "long ruler/advisor names preserve the entire province/resources footer"
+  ],
+  "pixel_checks_passed": true
+}

@@ -1,0 +1,46 @@
+{
+  "iso_sha256": "3add969668d317a6a969d7f65d28ef38fd4c9e6853b8e2fcb00654fe28587e29",
+  "cases": [
+    {
+      "animation": "melee",
+      "routine": "0x76698",
+      "before_frames": 246,
+      "after_frames": 135,
+      "speedup": 1.822,
+      "troop_state_equal": true
+    },
+    {
+      "animation": "charge",
+      "routine": "0x76698",
+      "before_frames": 174,
+      "after_frames": 95,
+      "speedup": 1.832,
+      "troop_state_equal": true
+    },
+    {
+      "animation": "ranged-type3",
+      "routine": "0x791a0",
+      "before_frames": 187,
+      "after_frames": 95,
+      "speedup": 1.968,
+      "troop_state_equal": true
+    },
+    {
+      "animation": "ranged-type8",
+      "routine": "0x793c6",
+      "before_frames": 212,
+      "after_frames": 108,
+      "speedup": 1.963,
+      "troop_state_equal": true
+    },
+    {
+      "animation": "ranged-other",
+      "routine": "0x79596",
+      "before_frames": 129,
+      "after_frames": 66,
+      "speedup": 1.955,
+      "troop_state_equal": true
+    }
+  ],
+  "scope": "Prepared native tactical animation calls on an initialized battle; not a complete campaign replay."
+}

@@ -5,6 +5,7 @@
 /mega-drive/release/
 /sega-cd/disc/
 /sega-cd/build/
+/sega-cd/bugs/
 **/analysis/memory-*.bin
 **/analysis/screen-*.png
 **/analysis/*.state
