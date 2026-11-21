@@ -1,0 +1,1 @@
+PASS: same original test, with sega-cd/tools added to import path.

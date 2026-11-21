@@ -1,0 +1,1 @@
+PASS: all 6 personnel hints use the original shared suffix; one question mark, no inserted gap, <=22 columns

@@ -1,0 +1,701 @@
+[
+  {
+    "image": "sheets/cards-00.png",
+    "items": [
+      "cards/men-000.png",
+      "cards/men-001.png",
+      "cards/men-002.png",
+      "cards/men-003.png",
+      "cards/men-004.png",
+      "cards/men-005.png",
+      "cards/men-006.png",
+      "cards/men-007.png",
+      "cards/men-008.png",
+      "cards/men-009.png",
+      "cards/men-010.png",
+      "cards/men-011.png",
+      "cards/men-012.png",
+      "cards/men-013.png",
+      "cards/men-014.png",
+      "cards/men-015.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-01.png",
+    "items": [
+      "cards/men-016.png",
+      "cards/men-017.png",
+      "cards/men-018.png",
+      "cards/men-019.png",
+      "cards/men-020.png",
+      "cards/men-021.png",
+      "cards/men-022.png",
+      "cards/men-023.png",
+      "cards/men-024.png",
+      "cards/men-025.png",
+      "cards/men-026.png",
+      "cards/men-027.png",
+      "cards/men-028.png",
+      "cards/men-029.png",
+      "cards/men-030.png",
+      "cards/men-031.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-02.png",
+    "items": [
+      "cards/men-032.png",
+      "cards/men-033.png",
+      "cards/men-034.png",
+      "cards/men-035.png",
+      "cards/men-036.png",
+      "cards/men-037.png",
+      "cards/men-038.png",
+      "cards/men-039.png",
+      "cards/men-040.png",
+      "cards/men-041.png",
+      "cards/men-042.png",
+      "cards/men-043.png",
+      "cards/men-044.png",
+      "cards/men-045.png",
+      "cards/men-046.png",
+      "cards/men-047.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-03.png",
+    "items": [
+      "cards/men-048.png",
+      "cards/men-049.png",
+      "cards/men-050.png",
+      "cards/men-051.png",
+      "cards/men-052.png",
+      "cards/men-053.png",
+      "cards/men-054.png",
+      "cards/men-055.png",
+      "cards/men-056.png",
+      "cards/men-057.png",
+      "cards/men-058.png",
+      "cards/men-059.png",
+      "cards/men-060.png",
+      "cards/men-061.png",
+      "cards/men-062.png",
+      "cards/men-063.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-04.png",
+    "items": [
+      "cards/men-064.png",
+      "cards/men-065.png",
+      "cards/men-066.png",
+      "cards/men-067.png",
+      "cards/men-068.png",
+      "cards/men-069.png",
+      "cards/men-070.png",
+      "cards/men-071.png",
+      "cards/men-072.png",
+      "cards/men-073.png",
+      "cards/men-074.png",
+      "cards/men-075.png",
+      "cards/men-076.png",
+      "cards/men-077.png",
+      "cards/men-078.png",
+      "cards/men-079.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-05.png",
+    "items": [
+      "cards/men-080.png",
+      "cards/men-081.png",
+      "cards/men-082.png",
+      "cards/men-083.png",
+      "cards/men-084.png",
+      "cards/men-085.png",
+      "cards/men-086.png",
+      "cards/men-087.png",
+      "cards/men-088.png",
+      "cards/men-089.png",
+      "cards/men-090.png",
+      "cards/men-091.png",
+      "cards/men-092.png",
+      "cards/men-093.png",
+      "cards/men-094.png",
+      "cards/men-095.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-06.png",
+    "items": [
+      "cards/men-096.png",
+      "cards/men-097.png",
+      "cards/men-098.png",
+      "cards/men-099.png",
+      "cards/men-100.png",
+      "cards/men-101.png",
+      "cards/men-102.png",
+      "cards/men-103.png",
+      "cards/men-104.png",
+      "cards/men-105.png",
+      "cards/men-106.png",
+      "cards/men-107.png",
+      "cards/men-108.png",
+      "cards/men-109.png",
+      "cards/men-110.png",
+      "cards/men-111.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-07.png",
+    "items": [
+      "cards/men-112.png",
+      "cards/men-113.png",
+      "cards/men-114.png",
+      "cards/men-115.png",
+      "cards/men-116.png",
+      "cards/men-117.png",
+      "cards/men-118.png",
+      "cards/men-119.png",
+      "cards/men-120.png",
+      "cards/men-121.png",
+      "cards/men-122.png",
+      "cards/men-123.png",
+      "cards/men-124.png",
+      "cards/men-125.png",
+      "cards/men-126.png",
+      "cards/men-127.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-08.png",
+    "items": [
+      "cards/men-128.png",
+      "cards/men-129.png",
+      "cards/men-130.png",
+      "cards/men-131.png",
+      "cards/men-132.png",
+      "cards/men-133.png",
+      "cards/men-134.png",
+      "cards/men-135.png",
+      "cards/men-136.png",
+      "cards/men-137.png",
+      "cards/men-138.png",
+      "cards/men-139.png",
+      "cards/men-140.png",
+      "cards/men-141.png",
+      "cards/men-142.png",
+      "cards/men-143.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-09.png",
+    "items": [
+      "cards/men-144.png",
+      "cards/men-145.png",
+      "cards/men-146.png",
+      "cards/men-147.png",
+      "cards/men-148.png",
+      "cards/men-149.png",
+      "cards/men-150.png",
+      "cards/men-151.png",
+      "cards/men-152.png",
+      "cards/men-153.png",
+      "cards/men-154.png",
+      "cards/men-155.png",
+      "cards/men-156.png",
+      "cards/men-157.png",
+      "cards/men-158.png",
+      "cards/men-159.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-10.png",
+    "items": [
+      "cards/men-160.png",
+      "cards/men-161.png",
+      "cards/men-162.png",
+      "cards/men-163.png",
+      "cards/men-164.png",
+      "cards/men-165.png",
+      "cards/men-166.png",
+      "cards/men-167.png",
+      "cards/men-168.png",
+      "cards/men-169.png",
+      "cards/men-170.png",
+      "cards/men-171.png",
+      "cards/men-172.png",
+      "cards/men-173.png",
+      "cards/men-174.png",
+      "cards/men-175.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-11.png",
+    "items": [
+      "cards/men-176.png",
+      "cards/men-177.png",
+      "cards/men-178.png",
+      "cards/men-179.png",
+      "cards/men-180.png",
+      "cards/men-181.png",
+      "cards/men-182.png",
+      "cards/men-183.png",
+      "cards/men-184.png",
+      "cards/men-185.png",
+      "cards/men-186.png",
+      "cards/men-187.png",
+      "cards/men-188.png",
+      "cards/men-189.png",
+      "cards/men-190.png",
+      "cards/men-191.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-12.png",
+    "items": [
+      "cards/men-192.png",
+      "cards/men-193.png",
+      "cards/men-194.png",
+      "cards/men-195.png",
+      "cards/men-196.png",
+      "cards/men-197.png",
+      "cards/men-198.png",
+      "cards/men-199.png",
+      "cards/men-200.png",
+      "cards/men-201.png",
+      "cards/men-202.png",
+      "cards/men-203.png",
+      "cards/men-204.png",
+      "cards/men-205.png",
+      "cards/men-206.png",
+      "cards/men-207.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-13.png",
+    "items": [
+      "cards/men-208.png",
+      "cards/men-209.png",
+      "cards/men-210.png",
+      "cards/men-211.png",
+      "cards/men-212.png",
+      "cards/men-213.png",
+      "cards/men-214.png",
+      "cards/men-215.png",
+      "cards/men-216.png",
+      "cards/men-217.png",
+      "cards/men-218.png",
+      "cards/men-219.png",
+      "cards/men-220.png",
+      "cards/men-221.png",
+      "cards/men-222.png",
+      "cards/men-223.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-14.png",
+    "items": [
+      "cards/men-224.png",
+      "cards/men-225.png",
+      "cards/men-226.png",
+      "cards/men-227.png",
+      "cards/men-228.png",
+      "cards/men-229.png",
+      "cards/men-230.png",
+      "cards/men-231.png",
+      "cards/men-232.png",
+      "cards/men-233.png",
+      "cards/men-234.png",
+      "cards/men-235.png",
+      "cards/men-236.png",
+      "cards/men-237.png",
+      "cards/men-238.png",
+      "cards/men-239.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-15.png",
+    "items": [
+      "cards/men-240.png",
+      "cards/men-241.png",
+      "cards/men-242.png",
+      "cards/men-243.png",
+      "cards/men-244.png",
+      "cards/men-245.png",
+      "cards/men-246.png",
+      "cards/men-247.png",
+      "cards/men-248.png",
+      "cards/men-249.png",
+      "cards/men-250.png",
+      "cards/men-251.png",
+      "cards/men-252.png",
+      "cards/men-253.png",
+      "cards/men-254.png",
+      "cards/men-255.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-16.png",
+    "items": [
+      "cards/men-256.png",
+      "cards/men-257.png",
+      "cards/men-258.png",
+      "cards/men-259.png",
+      "cards/men-260.png",
+      "cards/men-261.png",
+      "cards/men-262.png",
+      "cards/men-263.png",
+      "cards/men-264.png",
+      "cards/men-265.png",
+      "cards/men-266.png",
+      "cards/men-267.png",
+      "cards/men-268.png",
+      "cards/men-269.png",
+      "cards/men-270.png",
+      "cards/men-271.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-17.png",
+    "items": [
+      "cards/men-272.png",
+      "cards/men-273.png",
+      "cards/men-274.png",
+      "cards/men-275.png",
+      "cards/men-276.png",
+      "cards/men-277.png",
+      "cards/men-278.png",
+      "cards/men-279.png",
+      "cards/men-280.png",
+      "cards/men-281.png",
+      "cards/men-282.png",
+      "cards/men-283.png",
+      "cards/men-284.png",
+      "cards/men-285.png",
+      "cards/men-286.png",
+      "cards/men-287.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-18.png",
+    "items": [
+      "cards/men-288.png",
+      "cards/men-289.png",
+      "cards/men-290.png",
+      "cards/men-291.png",
+      "cards/men-292.png",
+      "cards/men-293.png",
+      "cards/men-294.png",
+      "cards/men-295.png",
+      "cards/men-296.png",
+      "cards/men-297.png",
+      "cards/men-298.png",
+      "cards/men-299.png",
+      "cards/men-300.png",
+      "cards/men-301.png",
+      "cards/men-302.png",
+      "cards/men-303.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-19.png",
+    "items": [
+      "cards/men-304.png",
+      "cards/men-305.png",
+      "cards/men-306.png",
+      "cards/men-307.png",
+      "cards/men-308.png",
+      "cards/men-309.png",
+      "cards/men-310.png",
+      "cards/men-311.png",
+      "cards/men-312.png",
+      "cards/men-313.png",
+      "cards/men-314.png",
+      "cards/men-315.png",
+      "cards/men-316.png",
+      "cards/men-317.png",
+      "cards/men-318.png",
+      "cards/men-319.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-20.png",
+    "items": [
+      "cards/men-320.png",
+      "cards/men-321.png",
+      "cards/men-322.png",
+      "cards/men-323.png",
+      "cards/men-324.png",
+      "cards/men-325.png",
+      "cards/men-326.png",
+      "cards/men-327.png",
+      "cards/men-328.png",
+      "cards/men-329.png",
+      "cards/men-330.png",
+      "cards/men-331.png",
+      "cards/men-332.png",
+      "cards/men-333.png",
+      "cards/men-334.png",
+      "cards/men-335.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-21.png",
+    "items": [
+      "cards/men-336.png",
+      "cards/men-337.png",
+      "cards/men-338.png",
+      "cards/men-339.png",
+      "cards/men-340.png",
+      "cards/men-341.png",
+      "cards/children-000.png",
+      "cards/children-001.png",
+      "cards/children-002.png",
+      "cards/children-003.png",
+      "cards/children-004.png",
+      "cards/children-005.png",
+      "cards/children-006.png",
+      "cards/children-007.png",
+      "cards/children-008.png",
+      "cards/children-009.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-22.png",
+    "items": [
+      "cards/children-010.png",
+      "cards/children-011.png",
+      "cards/children-012.png",
+      "cards/children-013.png",
+      "cards/children-014.png",
+      "cards/children-015.png",
+      "cards/children-016.png",
+      "cards/children-017.png",
+      "cards/children-018.png",
+      "cards/children-019.png",
+      "cards/children-020.png",
+      "cards/children-021.png",
+      "cards/children-022.png",
+      "cards/children-023.png",
+      "cards/children-024.png",
+      "cards/children-025.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-23.png",
+    "items": [
+      "cards/children-026.png",
+      "cards/women-000.png",
+      "cards/women-001.png",
+      "cards/women-002.png",
+      "cards/women-003.png",
+      "cards/women-004.png",
+      "cards/women-005.png",
+      "cards/women-006.png",
+      "cards/women-007.png",
+      "cards/women-008.png",
+      "cards/women-009.png",
+      "cards/women-010.png",
+      "cards/women-011.png",
+      "cards/women-012.png",
+      "cards/women-013.png",
+      "cards/women-014.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-24.png",
+    "items": [
+      "cards/women-015.png",
+      "cards/women-016.png",
+      "cards/women-017.png",
+      "cards/women-018.png",
+      "cards/women-019.png",
+      "cards/women-020.png",
+      "cards/women-021.png",
+      "cards/women-022.png",
+      "cards/women-023.png",
+      "cards/women-024.png",
+      "cards/women-025.png",
+      "cards/women-026.png",
+      "cards/women-027.png",
+      "cards/women-028.png",
+      "cards/women-029.png",
+      "cards/women-030.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-25.png",
+    "items": [
+      "cards/women-031.png",
+      "cards/women-032.png",
+      "cards/women-033.png",
+      "cards/women-034.png",
+      "cards/women-035.png",
+      "cards/women-036.png",
+      "cards/women-037.png",
+      "cards/women-038.png",
+      "cards/women-039.png",
+      "cards/women-040.png",
+      "cards/women-041.png",
+      "cards/women-042.png",
+      "cards/women-043.png",
+      "cards/women-044.png",
+      "cards/women-045.png",
+      "cards/women-046.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-26.png",
+    "items": [
+      "cards/women-047.png",
+      "cards/women-048.png",
+      "cards/women-049.png",
+      "cards/women-050.png",
+      "cards/women-051.png",
+      "cards/women-052.png",
+      "cards/women-053.png",
+      "cards/women-054.png",
+      "cards/women-055.png",
+      "cards/women-056.png",
+      "cards/women-057.png",
+      "cards/women-058.png",
+      "cards/women-059.png",
+      "cards/women-060.png",
+      "cards/women-061.png",
+      "cards/women-062.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-27.png",
+    "items": [
+      "cards/women-063.png",
+      "cards/women-064.png",
+      "cards/women-065.png",
+      "cards/women-066.png",
+      "cards/women-067.png",
+      "cards/women-068.png",
+      "cards/women-069.png",
+      "cards/women-070.png",
+      "cards/women-071.png",
+      "cards/women-072.png",
+      "cards/women-073.png",
+      "cards/women-074.png",
+      "cards/women-075.png",
+      "cards/women-076.png",
+      "cards/women-077.png",
+      "cards/women-078.png"
+    ]
+  },
+  {
+    "image": "sheets/cards-28.png",
+    "items": [
+      "cards/women-079.png",
+      "cards/women-080.png",
+      "cards/women-081.png",
+      "cards/women-082.png",
+      "cards/women-083.png"
+    ]
+  },
+  {
+    "image": "sheets/ui-00.png",
+    "items": [
+      "ui/text-details/background.png",
+      "ui/text-details/love.png",
+      "ui/text-details/name.png",
+      "ui/text-details/legion-1.png",
+      "ui/text-details/legion-5.png",
+      "ui/text-details/price.png",
+      "ui/text-details/price-yes.png",
+      "ui/text-details/price-no.png",
+      "ui/text-details/hud-short.png",
+      "ui/text-details/hud-long.png",
+      "ui/text-details/hud-return.png",
+      "ui/text-details/hud-menu-hidden.png",
+      "ui/selection-layout/background.png",
+      "ui/selection-layout/review-background.png",
+      "ui/selection-layout/review.png",
+      "ui/selection-layout/review-scenario.png"
+    ]
+  },
+  {
+    "image": "sheets/ui-01.png",
+    "items": [
+      "ui/selection-layout/review-return.png",
+      "ui/selection-layout/review-confirm.png",
+      "ui/selection-layout/roster.png",
+      "ui/selection-layout/roster-long.png",
+      "ui/selection-layout/roster-return.png",
+      "ui/selection-layout/roster-next.png",
+      "ui/selection-layout/roster-last-confirm.png",
+      "ui/selection-layout/roster-cancel.png",
+      "ui/selection-layout/country-comma.png",
+      "ui/campaign-text/order.png",
+      "ui/campaign-text/expedition.png",
+      "ui/campaign-text/target.png",
+      "ui/campaign-text/supply-intro.png",
+      "ui/campaign-text/supply.png",
+      "ui/campaign-text/quantity.png",
+      "ui/campaign-text/quantity-1200.png"
+    ]
+  },
+  {
+    "image": "sheets/ui-02.png",
+    "items": [
+      "ui/campaign-text/quantity-cancel.png",
+      "ui/campaign-text/deployment.png",
+      "ui/campaign-text/deployment-yes.png",
+      "ui/campaign-text/deployment-no.png",
+      "ui/campaign-prompts/cold.png",
+      "ui/campaign-prompts/other-battles.png",
+      "ui/campaign-prompts/legion-battles.png",
+      "ui/campaign-prompts/gold.png",
+      "ui/campaign-prompts/provisions.png",
+      "ui/campaign-prompts/ok.png",
+      "ui/campaign-prompts/march.png",
+      "ui/battle-dialogs/background.png",
+      "ui/battle-dialogs/prisoner-first.png",
+      "ui/battle-dialogs/prisoner-last.png",
+      "ui/battle-dialogs/prisoner-return.png",
+      "ui/battle-dialogs/prisoner-closed.png"
+    ]
+  },
+  {
+    "image": "sheets/ui-03.png",
+    "items": [
+      "ui/battle-dialogs/composition.png",
+      "ui/battle-dialogs/retreat-failed.png",
+      "ui/battle-dialogs/deployment-question.png",
+      "ui/battle-dialogs/deployment-yes.png",
+      "ui/battle-dialogs/deployment-no.png",
+      "ui/changchun-invitation/background.png",
+      "ui/changchun-invitation/question.png",
+      "ui/changchun-invitation/yes.png",
+      "ui/changchun-invitation/no.png",
+      "ui/recruitment/unit-00.png",
+      "ui/recruitment/unit-01.png",
+      "ui/recruitment/unit-02.png",
+      "ui/recruitment/unit-03.png",
+      "ui/recruitment/unit-04.png",
+      "ui/recruitment/unit-05.png",
+      "ui/recruitment/unit-06.png"
+    ]
+  },
+  {
+    "image": "sheets/ui-04.png",
+    "items": [
+      "ui/recruitment/unit-07.png",
+      "ui/recruitment/unit-08.png",
+      "ui/recruitment/unit-09.png",
+      "ui/recruitment/unit-10.png",
+      "ui/recruitment/unit-11.png",
+      "ui/recruitment/unit-12.png",
+      "ui/recruitment/unit-13.png",
+      "ui/recruitment/unit-14.png",
+      "ui/recruitment/unit-15.png",
+      "ui/recruitment/changed-to-14.png",
+      "ui/recruitment/cancelled.png",
+      "ui/recruitment/price.png"
+    ]
+  }
+]

@@ -5,7 +5,7 @@ from unicorn import Uc,UC_ARCH_M68K,UC_MODE_BIG_ENDIAN,UC_HOOK_CODE
 from unicorn.m68k_const import *
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from text_encoding import encode
-from recruitment_text import NAMES,PROMPTS,PADDED
+from recruitment_text import NAMES,PROMPTS,PADDED,MERCHANT_PADDED
 
 r=Path(__file__).resolve().parents[1]
 m=json.loads((r/'build/manifest.json').read_text('utf8'))
@@ -30,18 +30,21 @@ u.hook_add(UC_HOOK_CODE,hook)
 regs=[UC_M68K_REG_D0,UC_M68K_REG_D1,UC_M68K_REG_D2,UC_M68K_REG_D3,UC_M68K_REG_D4,UC_M68K_REG_D5,UC_M68K_REG_D6,UC_M68K_REG_D7,UC_M68K_REG_A0,UC_M68K_REG_A1,UC_M68K_REG_A2,UC_M68K_REG_A3,UC_M68K_REG_A4,UC_M68K_REG_A5,UC_M68K_REG_A6]
 u.mem_write(state,b'\xff\xff')
 cases=0
-for unit in list(range(16))+[12,14,5,8,4,0,255]:
+for context,unit in [(context,unit) for context in ('province','merchant') for unit in list(range(16))+[12,14,5,8,4,0,255]]:
     for repeated in (False,True):
         events.clear();old=int.from_bytes(u.mem_read(state,2),'big')
-        keep={reg:0x20000+i*0x111 for i,reg in enumerate(regs)};keep[UC_M68K_REG_D3]=0xabc00000|unit
+        keep={reg:0x20000+i*0x111 for i,reg in enumerate(regs)}
+        keep[UC_M68K_REG_D3 if context=='province' else UC_M68K_REG_D2]=0xabc00000|unit
         for reg,value in keep.items():u.reg_write(reg,value)
         stack=b'ARG0ARG1ARG2STACKGUARD';u.mem_write(0x90000,stack);u.mem_write(0x8f800,b'LOWGUARD');u.reg_write(UC_M68K_REG_A7,0x90000)
-        u.emu_start(0x248d8,0x24932,count=10000)
-        assert u.reg_read(UC_M68K_REG_PC)==0x24932 and u.reg_read(UC_M68K_REG_A7)==0x9000c
+        start,stop=(0x248d8,0x24932) if context=='province' else (0x26d9e,0x26df8)
+        u.emu_start(start,stop,count=10000)
+        assert u.reg_read(UC_M68K_REG_PC)==stop and u.reg_read(UC_M68K_REG_A7)==0x9000c
         assert all(u.reg_read(reg)==value for reg,value in keep.items())
         assert bytes(u.mem_read(0x90000,len(stack)))==stack and bytes(u.mem_read(0x8f800,8))==b'LOWGUARD'
         if unit<16 and old!=unit:
-            assert events==[(0x106e2,(60,103)),(0x10562,(8,)),(0x1047c,(8,10)),(0x12e9a,encode(PADDED[unit],pairs))],events
+            texts=PADDED if context=='province' else MERCHANT_PADDED
+            assert events==[(0x106e2,(60,103)),(0x10562,(8,)),(0x1047c,(8,10)),(0x12e9a,encode(texts[unit],pairs))],events
             assert int.from_bytes(u.mem_read(state,2),'big')==unit
         else:assert not events
         cases+=1
@@ -54,4 +57,8 @@ u.mem_write(state,b'\0\x0c');u.emu_start(0x24794,0x2479c,count=1000)
 assert bytes(u.mem_read(state,2))==b'\xff\xff'
 assert u.reg_read(UC_M68K_REG_A7)==0x8ffc0 and u.reg_read(UC_M68K_REG_A6)==0x8fffc
 assert int.from_bytes(u.mem_read(0x8fffc,4),'big')==0x91111
+u.reg_write(UC_M68K_REG_A7,0x90000);u.reg_write(UC_M68K_REG_A6,0x91111)
+u.mem_write(state,b'\0\x0c');u.emu_start(0x26ca2,0x26caa,count=1000)
+assert bytes(u.mem_read(state,2))==b'\xff\xff'
+assert u.reg_read(UC_M68K_REG_A7)==0x8ffd0 and u.reg_read(UC_M68K_REG_A6)==0x8fffc
 print(f'PASS: {cases} recruitment draw/cache/invalid-ID cases; 16 full names; native entry, registers and stack')

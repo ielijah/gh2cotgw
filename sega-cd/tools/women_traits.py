@@ -29,7 +29,11 @@ def apply(image,source,files,bank,order,encode):
     for dest,old in enumerate(order):struct.pack_into('>I',image,base+table+dest*4,pointers[old])
     pos=(pos+1)&~1;helper=pos
     # Original biography call, followed by an independent glyph pool for traits.
-    code=bytes.fromhex('48e7fffe700030022f00487800024eb900068d7c508f')
+    # Trait-only entries have no lower text; skip the body printer and draw
+    # only the independent trait block, with its own glyph pool and margins.
+    body=bytes.fromhex('700030022f00487800024eb900068d7c508f')
+    code=bytes.fromhex('48e7fffe70003002e588207c0007d512207000004a10')
+    code+=bytes([0x67,len(body)])+body
     # Catalogue font base is tile A0. Body ends at 1FF; portrait uses
     # 200..237. Traits use 240..2BF, below the catalogue frame graphics.
     code+=bytes.fromhex('4878010f487800d04eb9000106e2508f')

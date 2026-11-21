@@ -1,25 +1,26 @@
 {
-  "iso_sha256": "e3b7b5c9c330338ff1eec1178a5487549f84a4d1672869425f4998c64c3d21df",
+  "iso_sha256": "fc77b8393a6182901cc710b5b4cd668183a0a824ef959f7124a37b5d47bdf89f",
   "screens": [
     "retreat-failed",
     "prisoner-first",
-    "composition"
+    "composition",
+    "deployment-question"
   ],
   "prisoner_frame": [
-    16,
-    7,
     14,
+    7,
+    16,
     8
   ],
-  "text_columns": 12,
+  "text_columns": 14,
   "checks": [
     "native failed-retreat report with defending legion 2",
     "native menu down/down/up/up restores highlight pixels",
     "native menu close restores both background planes exactly",
     "native descriptor dimensions fit all three labels",
     "relocated composition prompt through its production speech renderer",
-    "verify.py: both CUE packages PASS",
-    "test_dialogue_layout_cpu.py: native paging, stack and nameplate regressions PASS"
+    "native deployment question includes name, two full lines and exactly one question mark",
+    "native yes/no selection returns 1 and 0 with real C/Right inputs"
   ],
   "scope": "Fresh CUE boot and prepared native UI calls; battle report uses a refreshed tactical fixture."
 }

@@ -1,0 +1,3791 @@
+[
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AAD0",
+    "ja": "\u001bKﾊﾞｯｸｱｯﾌﾟﾗﾑｶ-ﾄﾘｯｼﾞ\u001bH",
+    "ru": "Картридж памяти",
+    "original_bytes": 21,
+    "translated_bytes": 16,
+    "original_direct_references": [
+      "4D89E"
+    ],
+    "current_bytes": "f046f047f048f049f04af04bf04cf04d"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AAF4",
+    "ja": "\u001bKﾊﾞｯｸｱｯﾌﾟﾗﾑｶｰﾄﾘｯｼﾞ\u001bHｶﾞ\n使用ﾃﾞｷﾏｾﾝ",
+    "ru": "Картридж\nнедоступен",
+    "original_bytes": 34,
+    "translated_bytes": 19,
+    "original_direct_references": [
+      "24630"
+    ],
+    "current_bytes": "f046f047f048f0490af04ef04ff050f051f052"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AB2E",
+    "ja": "MEGA-CDﾉ\n\u001bKｺﾝﾄﾛ-ﾙ\u001bH画面ﾆ戻ﾘﾏｽ",
+    "ru": "Возврат\nв меню приставки",
+    "original_bytes": 29,
+    "translated_bytes": 25,
+    "original_direct_references": [
+      "246B6"
+    ],
+    "current_bytes": "f053f054f055f0560af057f058f059f04af048f050f05af05b"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AB82",
+    "ja": "\u001bKｹﾞｰﾑ\u001bH中､\u001bKﾃﾞｰﾀ\u001bHﾉ\u001bKｾｰﾌﾞ\n\u001bHｵﾖﾋﾞ\u001bKﾛｰﾄﾞ\u001bHｶﾞﾃﾞｷﾏｾﾝ",
+    "ru": "Запись и чтение\nсохранений\nнедоступны",
+    "original_bytes": 49,
+    "translated_bytes": 38,
+    "original_direct_references": [
+      "2468C"
+    ],
+    "current_bytes": "f040f041f042f05cf05df05ef05ff0600af061f062f063f052f0640af04ef04ff050f051f065"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2ABB4",
+    "ja": "初期化ｼﾅｵｼﾃ\nﾖﾛｼｲﾃﾞｽｶ",
+    "ru": "Очистить\nпамять?",
+    "original_bytes": 20,
+    "translated_bytes": 17,
+    "original_direct_references": [
+      "2470C"
+    ],
+    "current_bytes": "f066f067f068f0690af06af06bf0693f20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2ABCA",
+    "ja": "\u001bKﾌｫｰﾏｯﾄ\u001bHｶﾞ\n違ｲﾏｽ",
+    "ru": "Неверный\nформат",
+    "original_bytes": 18,
+    "translated_bytes": 15,
+    "original_direct_references": [
+      "247A2"
+    ],
+    "current_bytes": "f06cf043f044f06d0af06ef06ff070"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2ABDE",
+    "ja": "\u001bKﾊﾞｯｸｱｯﾌﾟﾗﾑｶｰﾄﾘｯｼﾞｶﾞ\u001bH\n初期化ｻﾚﾃｲﾏｾﾝ",
+    "ru": "Картридж памяти\nне подготовлен",
+    "original_bytes": 37,
+    "translated_bytes": 31,
+    "original_direct_references": [
+      "24788"
+    ],
+    "current_bytes": "f046f047f048f049f04af04bf04cf04d0af04ef04af071f072f073f074f052"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AC10",
+    "ja": "ﾄﾞﾉ\u001bKﾃﾞ-ﾀ\u001bHｦ\n\u001bKﾛｰﾄﾞ\u001bHｼﾏｽｶ?",
+    "ru": "Какую запись\nзагрузить?",
+    "original_bytes": 26,
+    "translated_bytes": 23,
+    "original_direct_references": [
+      "24BFE"
+    ],
+    "current_bytes": "f046f075f076f077f041f0420af077f078f079f07af07b"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AC2C",
+    "ja": "ﾄﾞﾉ\u001bKﾃﾞ-ﾀ\u001bHﾆ\n\u001bKｾｰﾌﾞ\u001bHｼﾏｽｶ?",
+    "ru": "Куда\nсохранить?",
+    "original_bytes": 26,
+    "translated_bytes": 15,
+    "original_direct_references": [
+      "24BF6"
+    ],
+    "current_bytes": "f07cf07d0af061f062f063f07af07b"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AC48",
+    "ja": "\u001bKｾｰﾌﾞﾃﾞｰﾀ\u001bHﾊｱﾘﾏｾﾝ",
+    "ru": "Нет сохранений",
+    "original_bytes": 18,
+    "translated_bytes": 14,
+    "original_direct_references": [
+      "24BE2"
+    ],
+    "current_bytes": "f06cf056f061f062f063f052f064"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AC64",
+    "ja": "他ﾉ\u001bKﾃﾞ-ﾀ\u001bHﾓ消去ｼﾏｽｶ",
+    "ru": "Ещё\nудалить?",
+    "original_bytes": 20,
+    "translated_bytes": 13,
+    "original_direct_references": [
+      "24DDE"
+    ],
+    "current_bytes": "f07ef0800af081f082f07af07b"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AC9A",
+    "ja": "消去ｼﾃﾓﾖﾛｼｲﾃﾞｽｶ",
+    "ru": "Удалить?",
+    "original_bytes": 15,
+    "translated_bytes": 8,
+    "original_direct_references": [
+      "25286"
+    ],
+    "current_bytes": "f083f082f07af07b"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2ACAA",
+    "ja": "\u001bKﾌﾞﾛｯｸ\u001bH",
+    "ru": "Блок",
+    "original_bytes": 9,
+    "translated_bytes": 4,
+    "original_direct_references": [
+      "251BC"
+    ],
+    "current_bytes": "f084f085"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2ACBC",
+    "ja": "ﾄﾞﾉ\u001bKﾃﾞ-ﾀ\u001bHｦ\n消去ﾏｽｶ?",
+    "ru": "Что\nудалить?",
+    "original_bytes": 21,
+    "translated_bytes": 13,
+    "original_direct_references": [
+      "25194"
+    ],
+    "current_bytes": "f086f0870af081f082f07af07b"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2ACE8",
+    "ja": "\u001bKﾃﾞｰﾀ\u001bH",
+    "ru": "Запись",
+    "original_bytes": 8,
+    "translated_bytes": 6,
+    "original_direct_references": [
+      "2515C"
+    ],
+    "current_bytes": "f040f041f042"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2ACF2",
+    "ja": "\u001bKﾌﾞﾛｯｸ\u001bH必要ﾃﾞｽ",
+    "ru": "Блоков нужно",
+    "original_bytes": 16,
+    "translated_bytes": 12,
+    "original_direct_references": [
+      "25110"
+    ],
+    "current_bytes": "f084f085f088f089f08af08b"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AD04",
+    "ja": "ﾄﾞﾉ\u001bKﾃﾞ-ﾀ\u001bHｦ消去ｼﾏｽｶ?\n",
+    "ru": "Какую запись\nудалить?",
+    "original_bytes": 22,
+    "translated_bytes": 21,
+    "original_direct_references": [
+      "250F8"
+    ],
+    "current_bytes": "f046f075f076f077f041f0420af081f082f07af07b"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AD1C",
+    "ja": "\u001bKｾｰﾌﾞ\u001bHｼﾅｹﾚﾊﾞ\n\u001bKｹﾞｰﾑ\u001bHｶﾞﾃﾞｷﾏｽ",
+    "ru": "Можно играть\nбез сохранений",
+    "original_bytes": 30,
+    "translated_bytes": 27,
+    "original_direct_references": [
+      "2538A"
+    ],
+    "current_bytes": "f08cf08df087f08ef055f0690af08ff090f061f062f063f052f064"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AD3C",
+    "ja": "不要ﾅ\u001bKﾃﾞｰﾀ\u001bHｦ\n消去ｼﾃｸﾀﾞｻｲ",
+    "ru": "Удалите\nненужные записи",
+    "original_bytes": 26,
+    "translated_bytes": 25,
+    "original_direct_references": [
+      "2533E"
+    ],
+    "current_bytes": "f083f082f07af0600af04ef091f08df092f093f094f067f04d"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AD72",
+    "ja": "\u001bKﾃﾞｰﾀ\u001bHｶﾞ書ｷ込ﾒﾃｲﾏｾﾝ\u001bW",
+    "ru": "Запись не удалась",
+    "original_bytes": 23,
+    "translated_bytes": 20,
+    "original_direct_references": [
+      "2545E"
+    ],
+    "current_bytes": "f040f041f042f089f060f081f082f095f0961b57"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AD8A",
+    "ja": "\u001bKﾃﾞｰﾀ\u001bHｶﾞ書ｷ込ﾒﾃｲﾏｾﾝ\u001bW",
+    "ru": "Запись не удалась",
+    "original_bytes": 23,
+    "translated_bytes": 20,
+    "original_direct_references": [
+      "2544C"
+    ],
+    "current_bytes": "f040f041f042f089f060f081f082f095f0961b57"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2ADA2",
+    "ja": "\u001bKﾃﾞｰﾀ\u001bHｶﾞ見ﾂｶﾘﾏｾﾝ\u001bW",
+    "ru": "Запись не найдена",
+    "original_bytes": 20,
+    "translated_bytes": 20,
+    "original_direct_references": [
+      "2543C"
+    ],
+    "current_bytes": "f040f041f042f089f060f097f098f052f0991b57"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2ADB8",
+    "ja": "\u001bKﾊﾞｯｸｱｯﾌﾟﾗﾑｶｰﾄﾘｯｼﾞ\u001bH\nﾆ書ｷ込ﾒﾏｾﾝﾃﾞｼﾀ",
+    "ru": "Запись на картридж\nне удалась",
+    "original_bytes": 36,
+    "translated_bytes": 29,
+    "original_direct_references": [
+      "2555C"
+    ],
+    "current_bytes": "f040f041f042f089f099f09af047f048f0490af04ef09bf07df09cf042"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2ADDE",
+    "ja": "\u001bKﾊﾞｯｸｱｯﾌﾟﾗﾑｶｰﾄﾘｯｼﾞ\u001bH\nﾆ書ｷ込ﾒﾏｾﾝ",
+    "ru": "Нельзя записать\nна картридж",
+    "original_bytes": 32,
+    "translated_bytes": 29,
+    "original_direct_references": [
+      "25584"
+    ],
+    "current_bytes": "f06cf09df09ef093f094f067f070f0960af097f09ff0a0f0a1f0a2f0a3"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AE00",
+    "ja": "\u001bKﾃﾞｰﾀ\u001bHｦ読ﾐ込ﾒﾏｾﾝﾃﾞｼﾀ\n",
+    "ru": "Ошибка\nчтения записи",
+    "original_bytes": 23,
+    "translated_bytes": 21,
+    "original_direct_references": [
+      "255B2"
+    ],
+    "current_bytes": "f0a4f0a5f09a0af0a6f052f0a7f093f094f067f04d"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AAE6",
+    "ja": "\u001bKｾ-ﾌﾞ･ﾛ-ﾄﾞ\u001bH",
+    "ru": "Запись/чтен",
+    "original_bytes": 13,
+    "translated_bytes": 12,
+    "original_direct_references": [
+      "4D8A2"
+    ],
+    "current_bytes": "f040f041f042f0d1f05ef0ab"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AB18",
+    "ja": "\u001bKｾｰﾌﾞ･ﾛ-ﾄﾞ\u001bHﾊﾃﾞｷﾏｾﾝ",
+    "ru": "Запись\nнедоступна",
+    "original_bytes": 20,
+    "translated_bytes": 17,
+    "original_direct_references": [
+      "2465C"
+    ],
+    "current_bytes": "f040f041f0420af04ef04ff050f051f097"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AB4C",
+    "ja": "ｿﾚ以外ﾉ\n\u001bKﾎﾞﾀﾝ\u001bHｦ押ｽﾄ",
+    "ru": "Другая кнопка\nменю",
+    "original_bytes": 21,
+    "translated_bytes": 19,
+    "original_direct_references": [
+      "246A8"
+    ],
+    "current_bytes": "f0d2f0d3f0d4f09ff08bf0d5f0990af058f059"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AB62",
+    "ja": "C\u001bKﾎﾞﾀﾝ\u001bHｦ押ｽﾄ\n\u001bKｹﾞｰﾑ\u001bHﾊ始ﾏﾘﾏｽ",
+    "ru": "Кнопка C\nначать игру",
+    "original_bytes": 30,
+    "translated_bytes": 21,
+    "original_direct_references": [
+      "2469A"
+    ],
+    "current_bytes": "f0d6f0d7f09a20430af097f0d8f069f05cf078f0cd"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AC7A",
+    "ja": "\u001bKﾃﾞ-ﾀ名\u001bHｶﾞ不当ﾃﾞｽ\n消去出来ﾏｾﾝ",
+    "ru": "Неверное имя\nнельзя удалить",
+    "original_bytes": 31,
+    "translated_bytes": 27,
+    "original_direct_references": [
+      "24E36"
+    ],
+    "current_bytes": "f06cf043f044f0d9f05cf06b0af04ef09df09ef09bf07df0daf069"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2ACD2",
+    "ja": "ｶ所分ﾉ容量ｦ\n確保ｼﾏｼﾀ",
+    "ru": "Место\nготово",
+    "original_bytes": 20,
+    "translated_bytes": 13,
+    "original_direct_references": [
+      "25172"
+    ],
+    "current_bytes": "f0dbf050f0870af072f073f0dc"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AD58",
+    "ja": "\u001bKｾｰﾌﾞ\u001bHﾆ必要ﾅRAMｶﾞ\nﾀﾘﾏｾﾝ",
+    "ru": "Мало ОЗУ\nдля записи",
+    "original_bytes": 25,
+    "translated_bytes": 19,
+    "original_direct_references": [
+      "2531A"
+    ],
+    "current_bytes": "f0ddf0def0dff0e00af0e1f0d0f077f041f0e2"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AE18",
+    "ja": "\u001bKﾌﾟﾚｲ\u001bHｽﾙﾆﾊ､最低ﾃﾞ\n118\u001bKﾌﾞﾛｯｸ\u001bH必要ﾃﾞｽ",
+    "ru": "Для сохранения:\nминимум 118 блоков",
+    "kind": "memory_requirement",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 39,
+    "translated_bytes": 35,
+    "original_direct_references": [
+      "257B2"
+    ],
+    "current_bytes": "f163f0d0f061f062f063f052f0a73a200af164f05ff0c6f16531313820f166f085f088"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27802",
+    "ja": "ｺﾉﾜｼﾓﾄﾞｳﾔﾗ\n先ｶﾞ長ｸﾅｲﾖｳﾀﾞ",
+    "ru": "Мне недолго жить.",
+    "kind": "governance_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 24,
+    "translated_bytes": 18,
+    "original_direct_references": [
+      "4BFC2"
+    ],
+    "current_bytes": "f170f060f04ef04ff2e7f087f0ccf0692e20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2781C",
+    "ja": "ｱｲﾀﾀ…ﾏﾀ腰ｦ\n痛ﾒﾃｼﾏｯﾀﾜｲ",
+    "ru": "Опять болит спина",
+    "kind": "governance_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 22,
+    "translated_bytes": 18,
+    "original_direct_references": [
+      "4BFBE"
+    ],
+    "current_bytes": "f193f04cf096f16bf0daf056f16ef1c3f099"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2787C",
+    "ja": "ｿﾚﾃﾞﾊ将軍ﾉ中ｶﾗ\nｵ選ﾋﾞｸﾀﾞｻｲ",
+    "ru": "Выберите\nиз генералов.",
+    "kind": "governance_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 25,
+    "translated_bytes": 23,
+    "original_direct_references": [
+      "126A0"
+    ],
+    "current_bytes": "f0baf08ff048f05e0af0b3f259f052f2aff082f0882e20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27944",
+    "ja": "ｵ体ﾉ具合ｲｶﾞ\nﾖﾛｼｸﾅｯﾀﾖｳﾃﾞｽﾅ",
+    "ru": "Вам уже\nлучше, верно?",
+    "kind": "governance_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 25,
+    "translated_bytes": 23,
+    "original_direct_references": [
+      "12DF0"
+    ],
+    "current_bytes": "f1ebf165f08af0600af187f1f2f1cef17ef2aff08b3f20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2795E",
+    "ja": "ｵｶｹﾞ様ﾃﾞ\n体ﾉ調子ｶﾞﾖｸﾅﾘﾏｼﾀ",
+    "ru": "Спасибо.\nМне стало лучше.",
+    "kind": "governance_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 25,
+    "translated_bytes": 25,
+    "original_direct_references": [
+      "12DE8"
+    ],
+    "current_bytes": "f2e5f095f0a5f19e0af170f060f050f082f087f187f1f2f1cc"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27834",
+    "ja": "年ﾉｾｲｶ､近頃ﾊ\n体ｶﾞ思ｳﾖｳﾆ動ｶﾇ",
+    "ru": "Старею.\nТело не слушается.",
+    "kind": "governance_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 27,
+    "translated_bytes": 27,
+    "original_direct_references": [
+      "4BFBA"
+    ],
+    "current_bytes": "f29af0a0f2ed2e200af0f2f0def089f060f175f0c5f25df2eef18b"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27A6C",
+    "ja": "軍ﾉ\n維持費ｶﾞ支払ｲｷﾚﾏｾﾝﾃﾞｼﾀ",
+    "ru": "Армии не хватило\nденег",
+    "kind": "policy_and_advice_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 26,
+    "translated_bytes": 23,
+    "original_direct_references": [
+      "13B04"
+    ],
+    "current_bytes": "f2f6f164f04df04ef1f4f0cff068f0de0af174f04ef2f7"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27AAC",
+    "ja": "\n支給ｽﾙ食糧ｶﾞ足ﾘﾏｾﾝﾃﾞｼﾀ",
+    "ru": "Не хватило провизии.",
+    "kind": "policy_and_advice_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 23,
+    "translated_bytes": 20,
+    "original_direct_references": [
+      "13CF2"
+    ],
+    "current_bytes": "f06cf1f4f0cff068f0def04af0b7f173f2f8f243"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27ACE",
+    "ja": "ﾓｯﾀｲﾌﾞﾗｽﾞﾆ\n早ｸ秘薬ｦ出ｼﾃｸﾚ",
+    "ru": "Скорей давай\nлекарство!",
+    "kind": "policy_and_advice_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 25,
+    "translated_bytes": 23,
+    "original_direct_references": [
+      "4C060"
+    ],
+    "current_bytes": "f0b5f0f4f1f7f167f05af1460af26bf09af28af25ef24e"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27B12",
+    "ja": "仕方ｶﾞｱﾘﾏｾﾝﾅ\nｺﾚｶﾞｿﾉ薬ﾃﾞｽ",
+    "ru": "Что ж, вот лекарство.",
+    "kind": "policy_and_advice_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 24,
+    "translated_bytes": 22,
+    "original_direct_references": [
+      "4C068"
+    ],
+    "current_bytes": "f086f087f2f9f17ef257f183f151f0a0f050f0dc2e20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27B2C",
+    "ja": "世ﾆ養生ﾉ道ﾊｱﾘﾏｽｶﾞ\n長生ｷﾉ薬ﾊｺﾞｻﾞｲﾏｾﾝ",
+    "ru": "Лекарства\nбессмертия не бывает",
+    "kind": "policy_and_advice_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 35,
+    "translated_bytes": 31,
+    "original_direct_references": [
+      "4C064"
+    ],
+    "current_bytes": "f29ef09af28af25ef0990af08ff171f058f047f0a7f089f060f256f0cff1d3"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27B58",
+    "ja": "ﾊﾊﾊ､正直ﾅ奴ｼﾞｬ\nﾜｼﾊ気ﾆｲｯﾀｿﾞ",
+    "ru": "Ты честен\nи мне по душе!",
+    "kind": "policy_and_advice_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 26,
+    "translated_bytes": 25,
+    "original_direct_references": [
+      "4C06C"
+    ],
+    "current_bytes": "f25bf05df1f6f05ef0ab0af04df19af060f251f167f0c5f1bf"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27B74",
+    "ja": "申ｼ訳ｺﾞｻﾞｲﾏｾﾝ…\n噂ｦ信ｼﾞﾀ私ｶﾞ愚ｶﾃﾞｼﾀ",
+    "ru": "Простите! Зря я\nповерил слухам.",
+    "kind": "policy_and_advice_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 35,
+    "translated_bytes": 33,
+    "original_direct_references": [
+      "4C074"
+    ],
+    "current_bytes": "f0cbf180f068f05e2120f2faf0d0f0d00af251f043f048f0f9f175f148f04b2e20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27B98",
+    "ja": "ｵｵ､体中ﾆ\n力ｶﾞﾐﾅｷﾞﾙﾖｳｼﾞｬ",
+    "ru": "О, я полон сил!",
+    "kind": "policy_and_advice_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 23,
+    "translated_bytes": 16,
+    "original_direct_references": [
+      "4C070"
+    ],
+    "current_bytes": "f2fbf1cff04af0acf176f186f25a2120"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27868",
+    "ja": "将軍ｶﾗ選ﾌﾞﾉｦ\nﾔﾒﾏｽｶ",
+    "ru": "Отменить\nвыбор?",
+    "kind": "gameplay_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 18,
+    "translated_bytes": 15,
+    "original_direct_references": [
+      "12742"
+    ],
+    "current_bytes": "f195f058f05ff0690af194f16bf352"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27896",
+    "ja": "現地ﾉ逸材ｦ\n登用ｼﾏｽ",
+    "ru": "Назначим\nместного",
+    "kind": "gameplay_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 18,
+    "translated_bytes": 17,
+    "original_direct_references": [
+      "12838"
+    ],
+    "current_bytes": "f17df191f1dff1ef0af058f050f08bf072"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2791C",
+    "ja": "ﾜｼﾊ､自分ｦ最ﾓ愛ｼﾃ\nｸﾚﾀ人ｦ失ｯﾃｼﾏｯﾀ…",
+    "ru": "Я потерял того,\nкто любил меня",
+    "kind": "gameplay_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 33,
+    "translated_bytes": 31,
+    "original_direct_references": [
+      "12CDA"
+    ],
+    "current_bytes": "f18df251f05ef255f0f9f073f0722c200af1e4f087f1e2f199f0f9f058f1da"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "279D8",
+    "ja": "農産品ﾉ収穫ｶﾞ\n心配ｻﾚﾏｽ",
+    "ru": "Боюсь за\nурожай",
+    "kind": "gameplay_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 22,
+    "translated_bytes": 15,
+    "original_direct_references": [
+      "130C0"
+    ],
+    "current_bytes": "f0adf249f096f0770af157f1a9f146"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2B00A",
+    "ja": "大変ﾃﾞｽ\n\u001bKﾃﾞｰﾀ\u001bHｶﾞ\u001bKｾｰﾌﾞ\u001bHﾃﾞｷﾏｾﾝ",
+    "ru": "Не удалось\nсохранить игру!",
+    "kind": "gameplay_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 32,
+    "translated_bytes": 27,
+    "original_direct_references": [
+      "261BC"
+    ],
+    "current_bytes": "f06cf09bf07df0def0420af061f062f063f07af096f08ef2612120"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2B044",
+    "ja": "現在ﾉ\u001bKﾃﾞｰﾀ\u001bHｦ\u001bKｾｰﾌﾞ\u001bHｼﾏｽ\n\u001bKｾｰﾌﾞ\u001bHｼﾃﾓﾖﾛｼｲﾃﾞｽﾅ?",
+    "ru": "Сохранить\nтекущую игру?",
+    "kind": "gameplay_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 46,
+    "translated_bytes": 25,
+    "original_direct_references": [
+      "260C0"
+    ],
+    "current_bytes": "f0c1f062f063f07af0960af05ef075f35df076f08ef2613f20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27776",
+    "ja": "\u001bKｵｺﾞﾀｲ\u001bH",
+    "ru": "Угэдэй",
+    "kind": "interface_followup",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 9,
+    "translated_bytes": 6,
+    "original_direct_references": [
+      "4BF68"
+    ],
+    "current_bytes": "f382f383f0ec"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27780",
+    "ja": "\u001bKﾁｬｶﾞﾀｲ\u001bH",
+    "ru": "Чагатай",
+    "kind": "interface_followup",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 10,
+    "translated_bytes": 8,
+    "original_direct_references": [
+      "4BF64"
+    ],
+    "current_bytes": "f267f27bf0f1f0ae"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF00",
+    "ja": "%2d番  \u001bKﾃﾞｰﾀ\u001bHﾅｼ",
+    "ru": "%1d пусто",
+    "kind": "numbered_interface",
+    "native_decimal_format": true,
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 17,
+    "translated_bytes": 9,
+    "original_direct_references": [
+      "25A18"
+    ],
+    "current_bytes": "253164f04af24bf073"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF12",
+    "ja": "%2d番 \u001bKｾｰﾌﾞﾃﾞｰﾀ\u001bH",
+    "ru": "%1d запись",
+    "kind": "numbered_interface",
+    "native_decimal_format": true,
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 18,
+    "translated_bytes": 11,
+    "original_direct_references": [
+      "259F0"
+    ],
+    "current_bytes": "253164f093f094f067f096"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF34",
+    "ja": "%2d番  \u001bKﾃﾞｰﾀ\u001bHﾅｼ",
+    "ru": "%1d пусто",
+    "kind": "numbered_interface",
+    "native_decimal_format": true,
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 17,
+    "translated_bytes": 9,
+    "original_direct_references": [
+      "25972"
+    ],
+    "current_bytes": "253164f04af24bf073"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF46",
+    "ja": "%2d番 \u001bKｾｰﾌﾞﾃﾞｰﾀ\u001bH",
+    "ru": "%1d запись",
+    "kind": "numbered_interface",
+    "native_decimal_format": true,
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 18,
+    "translated_bytes": 11,
+    "original_direct_references": [
+      "25920"
+    ],
+    "current_bytes": "253164f093f094f067f096"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27AE8",
+    "ja": "ｿﾅﾀｶﾞ長春ｶ､ｲｯﾀｲﾄﾞﾝﾅ\n長生ﾉ秘薬ｦ知ｯﾃｲﾙﾉﾀﾞ?",
+    "ru": "Чанчунь, ты знаешь\nсекрет долголетия?",
+    "kind": "gameplay_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 40,
+    "translated_bytes": 37,
+    "original_direct_references": [
+      "4C05C"
+    ],
+    "current_bytes": "f267f38af38df277f1cbf1c4f191f25df1a60af2b7f197f1d3f167f0acf072f26bf068f342"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27BCA",
+    "ja": "ｼﾂｺｸ尋ﾈﾙ\n潔ｸｱｷﾗﾒﾙ",
+    "ru": "Настаять\nСдаться",
+    "kind": "gameplay_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 17,
+    "translated_bytes": 17,
+    "original_direct_references": [
+      "148A0"
+    ],
+    "current_bytes": "f17df050f0d4f0690af2b2f070f2d5f0d0"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27BDC",
+    "ja": "\n長春真人ｶﾞ到着ｼﾏｼﾀｿﾞ",
+    "ru": "\nПрибыл Чанчунь!",
+    "kind": "gameplay_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 21,
+    "translated_bytes": 17,
+    "original_direct_references": [
+      "14814"
+    ],
+    "current_bytes": "0af0cbf0a5f38ef38ff063f0f5f0e92120"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27BF2",
+    "ja": "ｿﾉ必要ﾊ\nﾅｲ",
+    "ru": "Не нужно",
+    "kind": "gameplay_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 10,
+    "translated_bytes": 8,
+    "original_direct_references": [
+      "147E4"
+    ],
+    "current_bytes": "f06cf089f08af08b"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27C02",
+    "ja": "長春真人ｦｺﾉ地ﾆ招ｲﾃ\n秘薬ｦ求ﾒﾃﾊｲｶｶﾞﾃﾞｼｮｳｶ",
+    "ru": "Позовём Чанчуня\nза зельем долголетия?",
+    "kind": "gameplay_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 39,
+    "translated_bytes": 39,
+    "original_direct_references": [
+      "147A6"
+    ],
+    "current_bytes": "f0e3f1eef241f165f267f38af38df0d00af077f093f1aaf385f165f04ff2e7f0acf1d3f0a73f20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27C2A",
+    "ja": "不老長寿ﾉ\n法ﾆ通ｼﾞﾙ長春ﾅﾙ者ｶﾞｲﾙｿｳﾃﾞｽ",
+    "ru": "Чанчунь знает\nсекрет долголетия",
+    "kind": "gameplay_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 35,
+    "translated_bytes": 33,
+    "original_direct_references": [
+      "14786"
+    ],
+    "current_bytes": "f267f38af38df096f191f25df0560af2b7f197f1d3f167f0acf072f26bf068f0d0"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27C4E",
+    "ja": "長春真人",
+    "ru": "Чанчунь",
+    "kind": "person_name",
+    "max_columns": 22,
+    "max_lines": 2,
+    "md_section": "people",
+    "md_key": "Zhang-chun",
+    "original_bytes": 8,
+    "translated_bytes": 8,
+    "original_direct_references": [
+      "1470A"
+    ],
+    "current_bytes": "f267f38af38df096"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27A58",
+    "ja": " 疫  病 ",
+    "ru": "Эпидемия",
+    "kind": "interface_label",
+    "max_columns": 12,
+    "max_lines": 1,
+    "original_bytes": 8,
+    "translated_bytes": 8,
+    "original_direct_references": [
+      "13836"
+    ],
+    "current_bytes": "f0e6f0a2f1f5f0a7"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27A62",
+    "ja": " 疫  病 ",
+    "ru": "Эпидемия",
+    "kind": "interface_label",
+    "max_columns": 12,
+    "max_lines": 1,
+    "original_bytes": 8,
+    "translated_bytes": 8,
+    "original_direct_references": [
+      "13908"
+    ],
+    "current_bytes": "f0e6f0a2f1f5f0a7"
+  },
+  {
+    "file": "INIT.PRG;1",
+    "offset": "4BBA",
+    "ja": "ﾊ\n諸制度ｦ整ｴ武士ﾆﾖﾙ支配体制ｦ\n確立､新ﾀﾅ野望ｦ実現ｽﾙﾀﾒ\n広大ﾅ世界ﾍ乗ﾘ出ｼﾀ",
+    "ru": "\nУкрепил власть\nсамураев. Теперь\nего цель - весь мир.",
+    "kind": "narrative",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 69,
+    "translated_bytes": 53,
+    "original_direct_references": [
+      "806"
+    ],
+    "current_bytes": "0af3a8f0bcf041f0f9f074f095f0690af3c3f0c6f055f3992e20f0f2f18ef18f0af1a4f087f2c9f09d202df17ef1f6f096f164f1b8"
+  },
+  {
+    "file": "INIT.PRG;1",
+    "offset": "4C00",
+    "ja": "ﾊ\n諸制度ｦ整ｴ\u001bKﾓﾝｺﾞﾙ高原\u001bHｦ統一国家\nﾄｼﾃ完成､新ﾀﾅ野望ｦ実現ｽﾙﾀﾒ\n広大ﾅ世界ﾍ乗ﾘ出ｼﾀ",
+    "ru": "\nОбъединил Монголию,\nукрепил державу.\nТеперь его цель - мир.",
+    "kind": "narrative",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 78,
+    "translated_bytes": 61,
+    "original_direct_references": [
+      "7FE"
+    ],
+    "current_bytes": "0af289f4f8f0b0f05ff0f9f08cf0a9f0acf4822c200af15cf0bcf041f0f9f174f1f9f05af1ed0af0f2f18ef18ff279f072f5e7f1aaf0962d20f164f1b8"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27C58",
+    "ja": " ｼｶｼ､日本ﾊ統一ｻﾚﾙﾉｶﾞ余ﾘﾆﾓ\n遅ｽｷﾞﾀ…\n 強大ﾅ力ｦ蓄ｴﾀ諸外国ｦ前ﾆ､\nｺﾉ極東ﾉ小国ﾊ属国ﾄｼﾃ生ｷﾙ\nﾎｶ選ﾌﾞ道ﾊ､ﾅｶｯﾀﾉﾃﾞｱﾙ",
+    "ru": "Но Япония слишком\nпоздно объединилась.\nСильные соседи\nоставили ей лишь\nучасть вассала.",
+    "max_columns": 22,
+    "max_lines": 5,
+    "original_bytes": 103,
+    "translated_bytes": 88,
+    "original_direct_references": [
+      "153A2"
+    ],
+    "current_bytes": "f0cef49df251f05ff0d0f175f275f0b8f1650af251f26df08bf16af5fcf2aaf1c3f25af095f16f0af1a3f09df065f060f061f2b7f0b00af180f0f1f173f0daf279f0aef0daf1a60af27df095f069f17ef095f3c3f09c2e20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27CC0",
+    "ja": " ｼｶｼ､\u001bKﾓﾝｺﾞﾙ高原\u001bHﾉ統一ﾊ余ﾘﾆﾓ\n遅ｽｷﾞﾀ…\n 強大ﾅ力ｦ蓄ｴﾀ諸外国ｦ前ﾆｼ､\nｺﾉ新興国家ﾊ属国ﾄｼﾃ生ｷ残ﾙ\n道ｦ選ﾌﾞﾎｶﾊ､ﾅｶｯﾀﾉﾃﾞｱﾙ",
+    "ru": "Но Монголия слишком\nпоздно объединилась.\nПеред мощью соседей\nновой державе осталось\nстать их вассалом.",
+    "max_columns": 22,
+    "max_lines": 5,
+    "original_bytes": 110,
+    "translated_bytes": 104,
+    "original_direct_references": [
+      "1539A"
+    ],
+    "current_bytes": "f0cef3a7f176f072f0daf0d0f175f275f0b8f1650af251f26df08bf16af5fcf2aaf1c3f25af095f16f0af1e6f0bcf1e7f17cf640f076f061f2b7f174f0ae0af08bf0dcf0aef174f1f9f05af060f180f0f1f0def0420af050f070f096f350f17ef095f3c3f0def1d7"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27D3E",
+    "ja": " 全\u001bKﾓﾝｺﾞﾙ\u001bHｦ統治ｽﾙ\u001bKﾊ-ﾝ(大汗)\u001bHﾆ\n推戴ｻﾚﾀ\u001bKﾃﾑｼﾞﾝ\u001bHﾆ､\u001bK｢ﾁﾝｷﾞｽ･ﾊ-ﾝ｣\u001bHﾉ\n称号ｶﾞ奉ｼﾞﾗﾚﾀ",
+    "ru": "Темучина избрали\nвеликим ханом всех\nмонголов и нарекли\nЧингисханом.",
+    "max_columns": 22,
+    "max_lines": 5,
+    "original_bytes": 82,
+    "translated_bytes": 67,
+    "original_direct_references": [
+      "1541A"
+    ],
+    "current_bytes": "f0f2f0c6f0f3f097f05cf564f055f0da0af043f0daf05bf165f0aaf08bf165f0eff1e30af17cf0a9f0acf088f05cf089f0a0f151f0da0af0a8f0a9f067f0aaf08bf1d7"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2753E",
+    "ja": "ｶﾞ\nｵ亡ｸﾅﾘﾆﾅﾘﾏｼﾀ",
+    "ru": "\nСкончался.",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 15,
+    "translated_bytes": 11,
+    "original_direct_references": [
+      "10AD6"
+    ],
+    "current_bytes": "0af0b5f176f0d8f4baf18b"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "277C0",
+    "ja": "様ｶﾞｵ亡ｸﾅﾘﾆ…",
+    "ru": "\nСкончалась.",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 13,
+    "translated_bytes": 13,
+    "original_direct_references": [
+      "12074"
+    ],
+    "current_bytes": "0af0b5f176f0d8f09cf0422e20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "277E0",
+    "ja": "様ｶﾞ出産ｻﾚﾏｼﾀ",
+    "ru": "",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 13,
+    "translated_bytes": 0,
+    "original_direct_references": [
+      "12048"
+    ],
+    "current_bytes": ""
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "278C4",
+    "ja": "様ｶﾞ亡ｸﾅﾗﾚﾏｼﾀ",
+    "ru": "\nСкончался.",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 13,
+    "translated_bytes": 11,
+    "original_direct_references": [
+      "12A94"
+    ],
+    "current_bytes": "0af0b5f176f0d8f4baf18b"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27902",
+    "ja": "様ｶﾞ\nｵ亡ｸﾅﾘﾆﾅﾗﾚﾀ…",
+    "ru": "\nСкончался...",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 18,
+    "translated_bytes": 13,
+    "original_direct_references": [
+      "1298E"
+    ],
+    "current_bytes": "0af0b5f176f0d8f4baf18b2e2e"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27978",
+    "ja": "ﾉ病ｶﾞ治ﾗﾚﾏｼﾀ",
+    "ru": "\nЗдоров.",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 12,
+    "translated_bytes": 9,
+    "original_direct_references": [
+      "12DDA"
+    ],
+    "current_bytes": "0af2dff0f4f0882e20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27A36",
+    "ja": "病ﾆ倒ﾗﾚﾏｼﾀ",
+    "ru": " заболел.",
+    "kind": "interface",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 10,
+    "translated_bytes": 10,
+    "original_direct_references": [
+      "4BFFE"
+    ],
+    "current_bytes": "f093f1c9f0acf1aa2e20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "279A6",
+    "ja": " 疫  病 ",
+    "ru": "Эпидемия",
+    "kind": "interface",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 8,
+    "translated_bytes": 8,
+    "original_direct_references": [
+      "4BFFA"
+    ],
+    "current_bytes": "f0e6f0a2f1f5f0a7"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "279B0",
+    "ja": " 干  ﾊﾞﾂ ",
+    "ru": "Засуха",
+    "kind": "interface",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 9,
+    "translated_bytes": 6,
+    "original_direct_references": [
+      "4BFF6"
+    ],
+    "current_bytes": "f040f153f0aa"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "279BA",
+    "ja": " 台  風 ",
+    "ru": "Тайфун",
+    "kind": "interface",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 8,
+    "translated_bytes": 6,
+    "original_direct_references": [
+      "4BFF2"
+    ],
+    "current_bytes": "f143f641f38d"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "279C4",
+    "ja": " 寒  波 ",
+    "ru": "Морозы",
+    "kind": "interface",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 8,
+    "translated_bytes": 6,
+    "original_direct_references": [
+      "4BFEE"
+    ],
+    "current_bytes": "f08cf0b7f0c7"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "279CE",
+    "ja": " 砂  嵐 ",
+    "ru": "Пес буря",
+    "kind": "interface",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 8,
+    "translated_bytes": 8,
+    "original_direct_references": [
+      "4BFEA"
+    ],
+    "current_bytes": "f1e6f1ecf14df255"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27AC4",
+    "ja": " 豊  作 ",
+    "ru": "Урожай",
+    "kind": "interface",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 8,
+    "translated_bytes": 6,
+    "original_direct_references": [
+      "14248"
+    ],
+    "current_bytes": "f39af1a9f146"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "28CD4",
+    "ja": "ﾊ\n我ﾗｶﾞ傘下ﾆ下ﾘﾏｼﾀ",
+    "ru": "\nПодчинились нам",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 18,
+    "translated_bytes": 17,
+    "original_direct_references": [
+      "1CDD8"
+    ],
+    "current_bytes": "0af0e3f549f1c3f25af067f096f097f165"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "28D12",
+    "ja": "ﾊ我ﾗﾉ脅迫ｦ\n全ｸ無視ｼﾏｼﾀ",
+    "ru": "\nУгрозы отвергнуты",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 22,
+    "translated_bytes": 19,
+    "original_direct_references": [
+      "1CD20"
+    ],
+    "current_bytes": "0af382f0b7f0c7f16af25ef2aff3f9f145f1c4"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "28D46",
+    "ja": "ﾊ貢物ﾉ要求ｦ\n全ｸ無視ｼﾏｼﾀ",
+    "ru": "\nОтказ платить дань",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 23,
+    "translated_bytes": 19,
+    "original_direct_references": [
+      "1CE2A"
+    ],
+    "current_bytes": "0af195f09af090f2def070f07af096f07df0e9"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "28D5E",
+    "ja": "ﾊ\n同盟ﾉ延長ｦﾊﾈﾂｹﾏｼﾀ",
+    "ru": "\nСоюз не продлён",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 19,
+    "translated_bytes": 17,
+    "original_direct_references": [
+      "4D1F8"
+    ],
+    "current_bytes": "0af0c1f2d4f089f060f19cf071f5d7f0ab"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "28D72",
+    "ja": "ﾄﾉ\n同盟期間ｶﾞ延長ｻﾚﾏｼﾀ",
+    "ru": "\nСоюз продлён",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 22,
+    "translated_bytes": 13,
+    "original_direct_references": [
+      "4D1F4"
+    ],
+    "current_bytes": "0af0c1f2d4f04af0b7f0e1f1a2"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "28D8A",
+    "ja": "ﾄﾉ\n同盟ｶﾞ締結ｻﾚﾏｼﾀ",
+    "ru": "\nСоюз заключён",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 18,
+    "translated_bytes": 15,
+    "original_direct_references": [
+      "4D1F0"
+    ],
+    "current_bytes": "0af0c1f2d4f093f142f1e2f598f0ab"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "28D9E",
+    "ja": "ﾊ\n同盟ﾉ要求ｦﾊﾈﾂｹﾏｼﾀ",
+    "ru": "\nОтказ от союза",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 19,
+    "translated_bytes": 15,
+    "original_direct_references": [
+      "4D1EC"
+    ],
+    "current_bytes": "0af195f09af090f257f186f2c2f077"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "29840",
+    "ja": "ﾃﾞ\n内乱ｶﾞ発生ｼﾏｼﾀ",
+    "ru": "\nНачался мятеж!",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 17,
+    "translated_bytes": 15,
+    "original_direct_references": [
+      "1BF06",
+      "21F40"
+    ],
+    "current_bytes": "0af17df0d8f4baf0d0f06bf05ef643"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2986E",
+    "ja": "ｶﾞ攻ﾒ込ﾝﾃﾞｷﾏｼﾀ",
+    "ru": "\nВторжение!",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 14,
+    "translated_bytes": 11,
+    "original_direct_references": [
+      "21E94"
+    ],
+    "current_bytes": "0af644f0f4f18af05ff1bf"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "29926",
+    "ja": "ｶﾞ\n勝利ｼﾏｼﾀ",
+    "ru": "\nПобеда!",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 11,
+    "translated_bytes": 9,
+    "original_direct_references": [
+      "4D5BC"
+    ],
+    "current_bytes": "0af0e3f08ff07d2120"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4CA7A",
+    "ja": "様ﾊ\nﾏﾀﾞﾏﾀﾞｵ若過ｷﾞﾏｽｿﾞ",
+    "ru": "\nЕщё слишком молод",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 21,
+    "translated_bytes": 19,
+    "original_direct_references": [
+      "17B16"
+    ],
+    "current_bytes": "0af07ef080f175f275f0b8f165f17cf0def1e7"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4CAE2",
+    "ja": "様ﾊ\nﾏﾀﾞﾏﾀﾞ幼ｽｷﾞﾏｽ",
+    "ru": "\nЕщё слишком юна",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 17,
+    "translated_bytes": 17,
+    "original_direct_references": [
+      "17C9E"
+    ],
+    "current_bytes": "0af07ef080f175f275f0b8f165f3a5f099"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "278F0",
+    "ja": "ｶﾞ死ﾝﾀﾞﾓﾖｳﾃﾞｽ",
+    "ru": "\nВидимо, умер",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 13,
+    "translated_bytes": 13,
+    "original_direct_references": [
+      "129C0"
+    ],
+    "current_bytes": "0af498f0b0f17c2c20f1c1f2af"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "298AE",
+    "ja": "ﾊ\n戦死ｼﾏｼﾀ",
+    "ru": "\nПогиб.",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 10,
+    "translated_bytes": 7,
+    "original_direct_references": [
+      "22556"
+    ],
+    "current_bytes": "0af0e3f188f570"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "298BA",
+    "ja": "ﾉ軍ﾊ\n全滅ｼﾏｼﾀ",
+    "ru": "\nРазгромлены",
+    "kind": "composite_event",
+    "max_columns": 22,
+    "max_lines": 2,
+    "original_bytes": 13,
+    "translated_bytes": 13,
+    "original_direct_references": [
+      "22546"
+    ],
+    "current_bytes": "0af2dbf1d4f0b7f2bff052f1c4"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "277A8",
+    "ja": "』ﾄﾊ\nﾖｲｵ名前ﾃﾞｽﾅ…",
+    "ru": "\nПрекрасное имя!",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 18,
+    "translated_bytes": 17,
+    "original_direct_references": [
+      "12104"
+    ],
+    "current_bytes": "0af0cbf151f055f364f0d9f05cf06b2120"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "278E6",
+    "ja": "政治顧問ﾉ",
+    "ru": "Советник\n",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 9,
+    "translated_bytes": 9,
+    "original_direct_references": [
+      "12A00"
+    ],
+    "current_bytes": "f0c1f043f0c2f0c30a"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27BB0",
+    "ja": "様\n人望ｦﾏｽﾏｽ高ﾒﾏｼﾀﾅ",
+    "ru": "\nВаша слава растёт!",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 19,
+    "translated_bytes": 19,
+    "original_direct_references": [
+      "14946"
+    ],
+    "current_bytes": "0af1ebf2c3f186f09cf0cff1a0f095f2a1f366"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27D30",
+    "ja": "\u001bKﾁﾝｷﾞｽ･ﾊ-ﾝ\u001bH",
+    "ru": "Чингисхан",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 13,
+    "translated_bytes": 10,
+    "original_direct_references": [
+      "15430"
+    ],
+    "current_bytes": "f0a8f0a9f067f0aaf0ab"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AFDE",
+    "ja": "ﾃﾞｽ\nﾄﾞｳ変更ｼﾏｽｶ      ",
+    "ru": "",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 21,
+    "translated_bytes": 0,
+    "original_direct_references": [
+      "25E48"
+    ],
+    "current_bytes": ""
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2B02C",
+    "ja": "ﾉ\u001bKﾃﾞｰﾀ\u001bHｦ\u001bKｾｰﾌﾞ\u001bHｼﾏｼﾀ",
+    "ru": "\nИгра сохранена",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 22,
+    "translated_bytes": 15,
+    "original_direct_references": [
+      "2618C"
+    ],
+    "current_bytes": "0af0b2f055f186f0e7f055f04ef097"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27DB0",
+    "ja": "神ﾊ､彼ｦ見捨ﾃﾀﾉｶ…､",
+    "ru": "Бог покинул его?..",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 18,
+    "translated_bytes": 18,
+    "original_direct_references": [
+      "4C3EE"
+    ],
+    "current_bytes": "f0adf2f7f251f05bf091f0f9f1a4f0452e2e"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27E62",
+    "ja": "ﾓﾏﾀ､時代ﾉ流ﾚｦ",
+    "ru": " не смог",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 13,
+    "translated_bytes": 8,
+    "original_direct_references": [
+      "15852"
+    ],
+    "current_bytes": "f089f060f2b0f0c9"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27E82",
+    "ja": "時代ﾊ､",
+    "ru": "Герой ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 6,
+    "translated_bytes": 6,
+    "original_direct_references": [
+      "157F6"
+    ],
+    "current_bytes": "f0bff0b7f0ae"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "279F0",
+    "ja": "\u001bCFﾉ被害ｶﾞ出ﾃｲﾏｽ",
+    "ru": "\u001bCF\nЕсть ущерб",
+    "kind": "event",
+    "native_stream": true,
+    "max_lines": 3,
+    "original_bytes": 16,
+    "translated_bytes": 14,
+    "original_direct_references": [
+      "1309A"
+    ],
+    "current_bytes": "1b43460af182f069f09bf2e8f44b"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27A02",
+    "ja": "大変ﾃﾞｽ\n我ｶﾞ国ﾆ\u001bC1",
+    "ru": "Беда!\nВ стране:\u001bC1",
+    "kind": "event",
+    "native_stream": true,
+    "max_lines": 3,
+    "original_bytes": 18,
+    "translated_bytes": 18,
+    "original_direct_references": [
+      "13080"
+    ],
+    "current_bytes": "f0f0f07d210af190f050f055f04e3a1b4331"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27A16",
+    "ja": "我ｶﾞ国ﾆ\n\u001bC2",
+    "ru": "У нас\n\u001bC2",
+    "kind": "event",
+    "native_stream": true,
+    "max_lines": 3,
+    "original_bytes": 11,
+    "translated_bytes": 10,
+    "original_direct_references": [
+      "13078"
+    ],
+    "current_bytes": "f272f097f1ec0a1b4332"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27A88",
+    "ja": "ｵ喜ﾋﾞ下ｻｲ\n今季ﾊ\u001bC2大豊作\u001bCFﾆｺﾞｻﾞｲﾏｽ",
+    "ru": "Нынче\n\u001bC2богатый урожай\u001bCF!",
+    "kind": "event",
+    "native_stream": true,
+    "max_lines": 3,
+    "original_bytes": 35,
+    "translated_bytes": 28,
+    "original_direct_references": [
+      "13BE4"
+    ],
+    "current_bytes": "f653f38af0600a1b4332f16bf27bf1e9f0aef157f1a9f1461b434621"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "278BC",
+    "ja": "ﾉ",
+    "ru": "\n",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 1,
+    "translated_bytes": 1,
+    "original_direct_references": [
+      "127D6"
+    ],
+    "current_bytes": "0a"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "278D4",
+    "ja": "ﾉ",
+    "ru": "\n",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 1,
+    "translated_bytes": 1,
+    "original_direct_references": [
+      "12A6E"
+    ],
+    "current_bytes": "0a"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "278FE",
+    "ja": "ﾉ\n",
+    "ru": "\n",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 2,
+    "translated_bytes": 1,
+    "original_direct_references": [
+      "129B0"
+    ],
+    "current_bytes": "0a"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27A42",
+    "ja": "ﾜｼ",
+    "ru": "Я",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 2,
+    "translated_bytes": 2,
+    "original_direct_references": [
+      "4C012"
+    ],
+    "current_bytes": "f18d"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27A46",
+    "ja": "私",
+    "ru": "Я",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 2,
+    "translated_bytes": 2,
+    "original_direct_references": [
+      "4C00E"
+    ],
+    "current_bytes": "f18d"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27A4A",
+    "ja": "様",
+    "ru": "",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 2,
+    "translated_bytes": 0,
+    "original_direct_references": [
+      "4C00A"
+    ],
+    "current_bytes": ""
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27BFE",
+    "ja": "ｳﾑ",
+    "ru": "Да",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 2,
+    "translated_bytes": 2,
+    "original_direct_references": [
+      "147DC"
+    ],
+    "current_bytes": "f0fa"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27E92",
+    "ja": "年",
+    "ru": "г ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 2,
+    "translated_bytes": 2,
+    "original_direct_references": [
+      "15700"
+    ],
+    "current_bytes": "f2f7"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AC06",
+    "ja": "年",
+    "ru": "г ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 2,
+    "translated_bytes": 2,
+    "original_direct_references": [
+      "2482A"
+    ],
+    "current_bytes": "f2f7"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AC0C",
+    "ja": "年",
+    "ru": "г ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 2,
+    "translated_bytes": 2,
+    "original_direct_references": [
+      "24A14"
+    ],
+    "current_bytes": "f2f7"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2B006",
+    "ja": "年",
+    "ru": "г ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "original_bytes": 2,
+    "translated_bytes": 2,
+    "original_direct_references": [
+      "25F50"
+    ],
+    "current_bytes": "f2f7"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4C260",
+    "ja": "\u001bCE\u001bB0%4d[%s%sﾉ%sﾊ\n\u001bKﾓﾝｺﾞﾙ高原\u001bHﾆ割拠ｼﾃｲﾀ諸部族ｦ\nｺｺﾆ統一､\u001bKｵﾉﾝ河\u001bHﾉ上流ﾆ\u001bKｸﾘﾙﾀｲ\n(大集会)\u001bHｦ召集ｼﾀ",
+    "ru": "\u001bCE\u001bB0%4d г %s\n%s\n%s объединил\nплемена Монголии\nи созвал курултай\nв верховьях Онона.",
+    "kind": "unification_chronicle",
+    "native_stream": true,
+    "max_lines": 6,
+    "original_bytes": 97,
+    "translated_bytes": 85,
+    "original_direct_references": [
+      "1557A"
+    ],
+    "current_bytes": "1b43451b4230253464f2592025730a25730a2573f16af5fcf2aaf1c3f25a0af2def1f5f052f099f08cf0a9f0acf1790af04df061f054f082f09ff157f2a9f0f1f0ae0af057f043f56af088f3f8f2a4f2d0f176f1c6"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4C2C2",
+    "ja": "   \u001bCE\u001bB0%4d[%s､%sﾊ\n日本各地ﾆ割拠ｼﾃｲﾀ諸勢力ｦ\nｺｺﾆ統一､征夷大将軍ﾆ任命ｻﾚ\n%s幕府ｦ開ｲﾀ",
+    "ru": "\u001bCE\u001bB0%4d г %s\n%s объединил\nЯпонию и основал\nсёгунат %s.",
+    "kind": "unification_chronicle",
+    "native_stream": true,
+    "max_lines": 6,
+    "original_bytes": 82,
+    "translated_bytes": 56,
+    "original_direct_references": [
+      "155E4"
+    ],
+    "current_bytes": "1b43451b4230253464f2592025730a2573f16af5fcf2aaf1c3f25a0af57df176f482f05cf16af364f088f0820af1a8f0f6f097f05625732e"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "277BC",
+    "ja": "『",
+    "ru": "",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "original_bytes": 2,
+    "translated_bytes": 0,
+    "original_direct_references": [
+      "120F2"
+    ],
+    "current_bytes": ""
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27988",
+    "ja": "疫病",
+    "ru": "Эпидемия",
+    "kind": "interface_label",
+    "max_columns": 10,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4BFE6",
+        "before": "00033988"
+      }
+    ],
+    "storage_offset": 253702,
+    "storage_length": 9,
+    "original_direct_references": [
+      "4BFE6"
+    ],
+    "current_bytes": "f0e6f0a2f1f5f0a7"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2798E",
+    "ja": "干ﾊﾞﾂ",
+    "ru": "Засуха",
+    "kind": "interface_label",
+    "max_columns": 10,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4BFE2",
+        "before": "0003398e"
+      }
+    ],
+    "storage_offset": 253712,
+    "storage_length": 7,
+    "original_direct_references": [
+      "4BFE2"
+    ],
+    "current_bytes": "f040f153f0aa"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27994",
+    "ja": "台風",
+    "ru": "Тайфун",
+    "kind": "interface_label",
+    "max_columns": 10,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4BFDE",
+        "before": "00033994"
+      }
+    ],
+    "storage_offset": 253720,
+    "storage_length": 7,
+    "original_direct_references": [
+      "4BFDE"
+    ],
+    "current_bytes": "f143f641f38d"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2799A",
+    "ja": "寒波",
+    "ru": "Морозы",
+    "kind": "interface_label",
+    "max_columns": 10,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4BFDA",
+        "before": "0003399a"
+      }
+    ],
+    "storage_offset": 253728,
+    "storage_length": 7,
+    "original_direct_references": [
+      "4BFDA"
+    ],
+    "current_bytes": "f08cf0b7f0c7"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "279A0",
+    "ja": "砂嵐",
+    "ru": "Песч буря",
+    "kind": "interface_label",
+    "max_columns": 10,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4BFD6",
+        "before": "000339a0"
+      }
+    ],
+    "storage_offset": 253744,
+    "storage_length": 11,
+    "original_direct_references": [
+      "4BFD6"
+    ],
+    "current_bytes": "f1e6f591f1d8f157f0d0"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AFB2",
+    "ja": "普通",
+    "ru": "Обычно",
+    "kind": "interface_label",
+    "max_columns": 10,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4D8EA",
+        "before": "00036fb2"
+      }
+    ],
+    "storage_offset": 253924,
+    "storage_length": 7,
+    "original_direct_references": [
+      "4D8EA"
+    ],
+    "current_bytes": "f289f65df08b"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AFBC",
+    "ja": "最速",
+    "ru": "Мгновенно",
+    "kind": "interface_label",
+    "max_columns": 10,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4D8E2",
+        "before": "00036fbc"
+      }
+    ],
+    "storage_offset": 253936,
+    "storage_length": 11,
+    "original_direct_references": [
+      "4D8E2"
+    ],
+    "current_bytes": "f65ef08bf043f17af087"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AFAE",
+    "ja": "遅ｲ",
+    "ru": "Медленно",
+    "kind": "interface_label",
+    "max_columns": 10,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4D8EE",
+        "before": "00036fae"
+      }
+    ],
+    "storage_offset": 260260,
+    "storage_length": 9,
+    "original_direct_references": [
+      "4D8EE"
+    ],
+    "current_bytes": "f0dbf0e1f052f08b"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AFB8",
+    "ja": "速ｲ",
+    "ru": "Быстро",
+    "kind": "interface_label",
+    "max_columns": 10,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4D8E6",
+        "before": "00036fb8"
+      }
+    ],
+    "storage_offset": 260272,
+    "storage_length": 7,
+    "original_direct_references": [
+      "4D8E6"
+    ],
+    "current_bytes": "f379f050f0b7"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2778C",
+    "ja": "』ﾄ決ﾒﾏｼﾀ",
+    "ru": " - таково имя",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "1214C",
+        "before": "0003378c"
+      }
+    ],
+    "storage_offset": 264176,
+    "storage_length": 15,
+    "original_direct_references": [
+      "1214C"
+    ],
+    "current_bytes": "202df1cbf142f088f087f1eff0d0"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27796",
+    "ja": "ｵ名前ﾊ占ｲ師ｶﾞ\n『",
+    "ru": "Предсказатель\nвыбрал имя: ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "1213A",
+        "before": "00033796"
+      }
+    ],
+    "storage_offset": 264208,
+    "storage_length": 28,
+    "original_direct_references": [
+      "1213A"
+    ],
+    "current_bytes": "f0cbf2aaf246f2b5f070f1aaf0960af194f2c7f082f05cf06b3a20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27850",
+    "ja": "ｶﾞ伝ｴﾃｷﾏｼﾀ",
+    "ru": "",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "1242C",
+        "before": "00033850"
+      }
+    ],
+    "storage_offset": 275980,
+    "storage_length": 1,
+    "original_direct_references": [
+      "1242C"
+    ],
+    "current_bytes": ""
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2785C",
+    "ja": "同盟終了ｦ\n",
+    "ru": "Союз расторгнут\n",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "12414",
+        "before": "0003385c"
+      }
+    ],
+    "storage_offset": 264240,
+    "storage_length": 18,
+    "original_direct_references": [
+      "12414"
+    ],
+    "current_bytes": "f0c1f2d4f1a0f095f073f144f091f0560a"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "278AA",
+    "ja": "ﾉ\n後任ｦｵ決ﾒﾆﾅﾘﾏｽｶ",
+    "ru": "\nВыбрать преемника?",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "127F0",
+        "before": "000338aa"
+      }
+    ],
+    "storage_offset": 264272,
+    "storage_length": 20,
+    "original_direct_references": [
+      "127F0"
+    ],
+    "current_bytes": "0af0baf2c7f070f096f19cf2e9f19af0c3f340"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "278BE",
+    "ja": "将軍ﾉ",
+    "ru": "Полководец\n",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "12B18",
+        "before": "000338be"
+      }
+    ],
+    "storage_offset": 260354,
+    "storage_length": 12,
+    "original_direct_references": [
+      "12B18"
+    ],
+    "current_bytes": "f0e3f358f088f071f2bb0a"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "278D6",
+    "ja": "ｶﾞ\n死ﾝﾃﾞｼﾏｯﾀ…",
+    "ru": "\nБольше нет в живых...",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "12A1A",
+        "before": "000338d6"
+      }
+    ],
+    "storage_offset": 264304,
+    "storage_length": 24,
+    "original_direct_references": [
+      "12A1A"
+    ],
+    "current_bytes": "0af0adf09df19bf089f1d3f17ef280f2d3f49f2e2e2e20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27916",
+    "ja": "ｵ子ﾉ",
+    "ru": "Ваш ребёнок\n",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "12C08",
+        "before": "00033916"
+      }
+    ],
+    "storage_offset": 260386,
+    "storage_length": 14,
+    "original_direct_references": [
+      "12C08"
+    ],
+    "current_bytes": "f1ebf299f0bcf295f08bf18c0a"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2793E",
+    "ja": "ｵ后ﾉ",
+    "ru": "Ваша супруга\n",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "12CA6",
+        "before": "0003393e"
+      }
+    ],
+    "storage_offset": 264192,
+    "storage_length": 14,
+    "original_direct_references": [
+      "12CA6"
+    ],
+    "current_bytes": "f1ebf2c3f186f051f261f27b0a"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27A22",
+    "ja": "ﾔﾗﾚﾀﾖｳﾀﾞ",
+    "ru": "Похоже, это диверсия",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4C006",
+        "before": "00033a22"
+      }
+    ],
+    "storage_offset": 264336,
+    "storage_length": 21,
+    "original_direct_references": [
+      "4C006"
+    ],
+    "current_bytes": "f0e3f1f0f18a2c20f1baf087f0b0f043f28af0a7"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27A2C",
+    "ja": "ﾔﾗﾚﾀﾖｳﾃﾞｽ",
+    "ru": "Похоже, это диверсия",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4C002",
+        "before": "00033a2c"
+      }
+    ],
+    "storage_offset": 265904,
+    "storage_length": 21,
+    "original_direct_references": [
+      "4C002"
+    ],
+    "current_bytes": "f0e3f1f0f18a2c20f1baf087f0b0f043f28af0a7"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27A52",
+    "ja": "ﾄﾞｳﾔﾗ",
+    "ru": "Видимо, ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "1344A",
+        "before": "00033a52"
+      }
+    ],
+    "storage_offset": 260294,
+    "storage_length": 9,
+    "original_direct_references": [
+      "1344A"
+    ],
+    "current_bytes": "f498f0b0f17c2c20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27BC4",
+    "ja": "ｻｽｶﾞﾊ",
+    "ru": "Достойно! ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "14932",
+        "before": "00033bc4"
+      }
+    ],
+    "storage_offset": 260420,
+    "storage_length": 11,
+    "original_direct_references": [
+      "14932"
+    ],
+    "current_bytes": "f2fcf050f189f08b2120"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF5A",
+    "ja": "ﾆ\n変更ｼﾏｼﾀ",
+    "ru": "\nРежим изменён",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "25D94",
+        "before": "00036f5a"
+      }
+    ],
+    "storage_offset": 270768,
+    "storage_length": 16,
+    "original_direct_references": [
+      "25D94"
+    ],
+    "current_bytes": "0af34df0ccf165f0b3f058f4c0f0ab"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF70",
+    "ja": "ﾃﾞｽ\n変更ｼﾏｽｶ",
+    "ru": "\nИзменить режим?",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "25D56",
+        "before": "00036f70"
+      }
+    ],
+    "storage_offset": 270800,
+    "storage_length": 18,
+    "original_direct_references": [
+      "25D56"
+    ],
+    "current_bytes": "0af341f058f05ff069f1a0f34bf1ef3f20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AFC2",
+    "ja": "ﾆ変更ｼﾏｽ\nﾖﾛｼｲﾃﾞｽｶ",
+    "ru": "\nИзменить скорость?",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "25E9C",
+        "before": "00036fc2"
+      }
+    ],
+    "storage_offset": 270832,
+    "storage_length": 20,
+    "original_direct_references": [
+      "25E9C"
+    ],
+    "current_bytes": "0af341f058f05ff069f186f0b8f0b7f050f07b"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AFD4",
+    "ja": "\u001bKｳｪｲﾄ\u001bHｦ",
+    "ru": "Скорость: ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "25E7E",
+        "before": "00036fd4"
+      }
+    ],
+    "storage_offset": 267492,
+    "storage_length": 11,
+    "original_direct_references": [
+      "25E7E"
+    ],
+    "current_bytes": "f0b5f0f4f180f0693a20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AFF4",
+    "ja": "現在ﾉ\u001bKｳｪｲﾄ\u001bHﾊ",
+    "ru": "Скорость:\n",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "25E2A",
+        "before": "00036ff4"
+      }
+    ],
+    "storage_offset": 270784,
+    "storage_length": 12,
+    "original_direct_references": [
+      "25E2A"
+    ],
+    "current_bytes": "f0b5f0f4f180f0693a200a"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5CF2",
+    "ja": "狼ﾀﾁﾉ凱歌ﾊ今ﾔ",
+    "ru": "Победная песнь серых волков",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "5E72",
+        "before": "0006bcf2"
+      }
+    ],
+    "storage_offset": 272848,
+    "storage_length": 29,
+    "original_direct_references": [
+      "5E72"
+    ],
+    "current_bytes": "f0e3f08ff19df0d4f04af1f6f0e9f186f2aff49ff17ef0acf0b8f057"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5CE2",
+    "ja": " 世界中ﾆ響ｷﾜﾀｯﾀ",
+    "ru": "разнеслась по всему миру.",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "5E76",
+        "before": "0006bce2"
+      }
+    ],
+    "storage_offset": 272820,
+    "storage_length": 27,
+    "original_direct_references": [
+      "5E76"
+    ],
+    "current_bytes": "f055f191f1f6f09cf042f04af087f0eff1f5f0cdf164f2612e20"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5CD2",
+    "ja": "ｶﾂﾃ誰ﾓ成ｼ得ﾅｶｯﾀ",
+    "ru": "Никому ещё не удавалось",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "5E7A",
+        "before": "0006bcd2"
+      }
+    ],
+    "storage_offset": 272880,
+    "storage_length": 25,
+    "original_direct_references": [
+      "5E7A"
+    ],
+    "current_bytes": "f196f0b8f0c6f279f27af089f060f081f05af082f180f096"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5CC2",
+    "ja": "世界統一ﾉ覇業ｶﾞ",
+    "ru": "объединить весь мир.",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "5E7E",
+        "before": "0006bcc2"
+      }
+    ],
+    "storage_offset": 272912,
+    "storage_length": 21,
+    "original_direct_references": [
+      "5E7E"
+    ],
+    "current_bytes": "f168f4f8f0b0f05ff069f17ef1f6f096f164f1b8"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5CBA",
+    "ja": "ﾉ手ﾆﾖｯﾃ",
+    "ru": " сумел",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "5E82",
+        "before": "0006bcba"
+      }
+    ],
+    "storage_offset": 265992,
+    "storage_length": 7,
+    "original_direct_references": [
+      "5E82"
+    ],
+    "current_bytes": "f186f1c1f1aa"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5CAC",
+    "ja": "達成ｻﾚﾀﾉﾃﾞｱﾙ",
+    "ru": "свершить это.",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "5E86",
+        "before": "0006bcac"
+      }
+    ],
+    "storage_offset": 274896,
+    "storage_length": 15,
+    "original_direct_references": [
+      "5E86"
+    ],
+    "current_bytes": "f1f1f2aff185f069f258f0732e20"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5D46",
+    "ja": "偉大ﾅﾙ英雄伝説ｶﾞ",
+    "ru": "Так родилась ещё одна",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "6412",
+        "before": "0006bd46"
+      }
+    ],
+    "storage_offset": 274928,
+    "storage_length": 23,
+    "original_direct_references": [
+      "6412"
+    ],
+    "current_bytes": "f143f18cf0b7f0b0f09cf042f279f27af16af19df099"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5D36",
+    "ja": "ﾏﾀﾋﾄﾂ ｺｺﾆ誕生ｼﾀ",
+    "ru": "легенда о великом герое.",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "6416",
+        "before": "0006bd36"
+      }
+    ],
+    "storage_offset": 274960,
+    "storage_length": 25,
+    "original_direct_references": [
+      "6416"
+    ],
+    "current_bytes": "f26bf2eff178f099f087f043f0daf0b8f165f2eff0b7f1cc"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5D26",
+    "ja": "ｶﾂﾃ誰ﾓ成ｼ得ﾅｶｯﾀ",
+    "ru": "Никому ещё не удавалось",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "641A",
+        "before": "0006bd26"
+      }
+    ],
+    "storage_offset": 274992,
+    "storage_length": 25,
+    "original_direct_references": [
+      "641A"
+    ],
+    "current_bytes": "f196f0b8f0c6f279f27af089f060f081f05af082f180f096"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5D16",
+    "ja": "世界統一ﾉ覇業ｶﾞ",
+    "ru": "объединить весь мир.",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "641E",
+        "before": "0006bd16"
+      }
+    ],
+    "storage_offset": 275024,
+    "storage_length": 21,
+    "original_direct_references": [
+      "641E"
+    ],
+    "current_bytes": "f168f4f8f0b0f05ff069f17ef1f6f096f164f1b8"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5D0E",
+    "ja": "ﾉ手ﾆﾖｯﾃ",
+    "ru": " сумел",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "6422",
+        "before": "0006bd0e"
+      }
+    ],
+    "storage_offset": 266024,
+    "storage_length": 7,
+    "original_direct_references": [
+      "6422"
+    ],
+    "current_bytes": "f186f1c1f1aa"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5D00",
+    "ja": "達成ｻﾚﾀﾉﾃﾞｱﾙ",
+    "ru": "свершить это.",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "6426",
+        "before": "0006bd00"
+      }
+    ],
+    "storage_offset": 274912,
+    "storage_length": 15,
+    "original_direct_references": [
+      "6426"
+    ],
+    "current_bytes": "f1f1f2aff185f069f258f0732e20"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5DA2",
+    "ja": "兵ﾓ市民ﾓ ﾄﾞﾚﾎﾄﾞ",
+    "ru": "Воины и мирные жители",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "6934",
+        "before": "0006bda2"
+      }
+    ],
+    "storage_offset": 275056,
+    "storage_length": 23,
+    "original_direct_references": [
+      "6934"
+    ],
+    "current_bytes": "f053f1c3f1c4f04df164f044f092f280f07af1aaf04d"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5D8E",
+    "ja": "ｺﾉ日ｦ待ﾁ望ﾝﾀﾞｺﾄﾀﾞﾛｳ",
+    "ru": "так долго ждали этого дня!",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "6938",
+        "before": "0006bd8e"
+      }
+    ],
+    "storage_offset": 281808,
+    "storage_length": 27,
+    "original_direct_references": [
+      "6938"
+    ],
+    "current_bytes": "f0f1f18cf04ff2e7f087f0bdf082f04df1baf0c9f087f19df2bc"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5D7E",
+    "ja": "ｶﾂﾃ誰ﾓ成ｼ得ﾅｶｯﾀ",
+    "ru": "Никому ещё не удавалось",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "693C",
+        "before": "0006bd7e"
+      }
+    ],
+    "storage_offset": 281840,
+    "storage_length": 25,
+    "original_direct_references": [
+      "693C"
+    ],
+    "current_bytes": "f196f0b8f0c6f279f27af089f060f081f05af082f180f096"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5D6E",
+    "ja": "世界統一ﾉ覇業ｶﾞ",
+    "ru": "объединить весь мир.",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "6940",
+        "before": "0006bd6e"
+      }
+    ],
+    "storage_offset": 281872,
+    "storage_length": 21,
+    "original_direct_references": [
+      "6940"
+    ],
+    "current_bytes": "f168f4f8f0b0f05ff069f17ef1f6f096f164f1b8"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5D66",
+    "ja": "ﾉ手ﾆﾖｯﾃ",
+    "ru": " сумел",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "6944",
+        "before": "0006bd66"
+      }
+    ],
+    "storage_offset": 266054,
+    "storage_length": 7,
+    "original_direct_references": [
+      "6944"
+    ],
+    "current_bytes": "f186f1c1f1aa"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5D58",
+    "ja": "達成ｻﾚﾀﾉﾃﾞｱﾙ",
+    "ru": "свершить это.",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "6948",
+        "before": "0006bd58"
+      }
+    ],
+    "storage_offset": 281904,
+    "storage_length": 15,
+    "original_direct_references": [
+      "6948"
+    ],
+    "current_bytes": "f1f1f2aff185f069f258f0732e20"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5E00",
+    "ja": "ｿﾉ日､世界中ﾉ民ｶﾞ",
+    "ru": "В тот день народы всего мира",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "7046",
+        "before": "0006be00"
+      }
+    ],
+    "storage_offset": 281936,
+    "storage_length": 29,
+    "original_direct_references": [
+      "7046"
+    ],
+    "current_bytes": "f190f073f056f174f0e9f089f0a0f071f1c4f0eff1a4f087f164f055"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5DE8",
+    "ja": "\u001bKｱｯﾗｰ\u001bHﾉ神ﾉ前ﾆﾋｻﾞﾏｽﾞｲﾀ",
+    "ru": "преклонились перед Аллахом.",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "704A",
+        "before": "0006bde8"
+      }
+    ],
+    "storage_offset": 281968,
+    "storage_length": 29,
+    "original_direct_references": [
+      "704A"
+    ],
+    "current_bytes": "f19cf151f0def05ff0daf042f04af2aff2aaf4a2f55ef14bf2532e20"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5DD8",
+    "ja": "ｶﾂﾃ誰ﾓ成ｼ得ﾅｶｯﾀ",
+    "ru": "Никому ещё не удавалось",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "704E",
+        "before": "0006bdd8"
+      }
+    ],
+    "storage_offset": 284144,
+    "storage_length": 25,
+    "original_direct_references": [
+      "704E"
+    ],
+    "current_bytes": "f196f0b8f0c6f279f27af089f060f081f05af082f180f096"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5DC8",
+    "ja": "世界統一ﾉ覇業ｶﾞ",
+    "ru": "объединить весь мир.",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "7052",
+        "before": "0006bdc8"
+      }
+    ],
+    "storage_offset": 284176,
+    "storage_length": 21,
+    "original_direct_references": [
+      "7052"
+    ],
+    "current_bytes": "f168f4f8f0b0f05ff069f17ef1f6f096f164f1b8"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5DC0",
+    "ja": "ﾉ手ﾆﾖｯﾃ",
+    "ru": " сумел",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "7056",
+        "before": "0006bdc0"
+      }
+    ],
+    "storage_offset": 266470,
+    "storage_length": 7,
+    "original_direct_references": [
+      "7056"
+    ],
+    "current_bytes": "f186f1c1f1aa"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5DB2",
+    "ja": "達成ｻﾚﾀﾉﾃﾞｱﾙ",
+    "ru": "свершить это.",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "705A",
+        "before": "0006bdb2"
+      }
+    ],
+    "storage_offset": 281920,
+    "storage_length": 15,
+    "original_direct_references": [
+      "705A"
+    ],
+    "current_bytes": "f1f1f2aff185f069f258f0732e20"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5E5E",
+    "ja": "ﾊｼﾞﾒﾊ極東ﾉ小ｻｸ名ﾓﾅｲ",
+    "ru": "Всё началось с малой державы",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "7522",
+        "before": "0006be5e"
+      }
+    ],
+    "storage_offset": 284208,
+    "storage_length": 29,
+    "original_direct_references": [
+      "7522"
+    ],
+    "current_bytes": "f0b4f080f097f0d8f0def042f186f0e4f082f189f167f2aff244f194"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5E48",
+    "ja": "島国ﾉ勢力ﾆｽｷﾞﾅｶｯﾀ･･･",
+    "ru": "на далёких восточных островах.",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "7526",
+        "before": "0006be48"
+      }
+    ],
+    "storage_offset": 284240,
+    "storage_length": 31,
+    "original_direct_references": [
+      "7526"
+    ],
+    "current_bytes": "f097f167f082f5c5f350f17ef180f073f1e5f49ff16af050f0b7f0cff4ce"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5E38",
+    "ja": "ｶﾂﾃ誰ﾓ成ｼ得ﾅｶｯﾀ",
+    "ru": "Никому ещё не удавалось",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "752A",
+        "before": "0006be38"
+      }
+    ],
+    "storage_offset": 284272,
+    "storage_length": 25,
+    "original_direct_references": [
+      "752A"
+    ],
+    "current_bytes": "f196f0b8f0c6f279f27af089f060f081f05af082f180f096"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5E28",
+    "ja": "世界統一ﾉ覇業ｶﾞ",
+    "ru": "объединить весь мир.",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "752E",
+        "before": "0006be28"
+      }
+    ],
+    "storage_offset": 284304,
+    "storage_length": 21,
+    "original_direct_references": [
+      "752E"
+    ],
+    "current_bytes": "f168f4f8f0b0f05ff069f17ef1f6f096f164f1b8"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5E20",
+    "ja": "ﾉ手ﾆﾖｯﾃ",
+    "ru": " сумел",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "7532",
+        "before": "0006be20"
+      }
+    ],
+    "storage_offset": 267528,
+    "storage_length": 7,
+    "original_direct_references": [
+      "7532"
+    ],
+    "current_bytes": "f186f1c1f1aa"
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5E12",
+    "ja": "達成ｻﾚﾀﾉﾃﾞｱﾙ",
+    "ru": "свершить это.",
+    "kind": "ending_caption",
+    "max_columns": 30,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "ENDING.PRG;1",
+        "offset": "7536",
+        "before": "0006be12"
+      }
+    ],
+    "storage_offset": 285936,
+    "storage_length": 15,
+    "original_direct_references": [
+      "7536"
+    ],
+    "current_bytes": "f1f1f2aff185f069f258f0732e20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2ACB4",
+    "ja": "\n(空ｷ ",
+    "ru": "\nСвободно: ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "251AA",
+        "before": "00036cb4"
+      }
+    ],
+    "storage_offset": 291876,
+    "storage_length": 12,
+    "original_direct_references": [
+      "251AA"
+    ],
+    "current_bytes": "0af37af168f071f08b3a20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27D92",
+    "ja": "天下ｦ夢見ﾀ男ｶﾞ､ﾏﾀ一人､消ｴﾀ…｡",
+    "ru": "Пал ещё один герой,\nмечтавший о власти.",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4C3F2",
+        "before": "00033d92"
+      }
+    ],
+    "storage_offset": 273232,
+    "storage_length": 42,
+    "original_direct_references": [
+      "4C3F2"
+    ],
+    "current_bytes": "f4a5f0f9f25ff080f071f1c3f259f2aff1892c200af058f0a6f05af185f0aef087f074f095f0682e20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27DC4",
+    "ja": "歴史ﾉ奔流ﾉ前ﾆｱｴﾅｸ散ｯﾀﾉﾃﾞｱﾙ｡",
+    "ru": "Он погиб в бурном\nпотоке истории.",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4C3EA",
+        "before": "00033dc4"
+      }
+    ],
+    "storage_offset": 274416,
+    "storage_length": 36,
+    "original_direct_references": [
+      "4C3EA"
+    ],
+    "current_bytes": "f2d0f04af0c9f0a5f17ef1d8f157f08bf1650af251f073f181f05cf050f0f4f1792e20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27DE0",
+    "ja": "乱世ｦ憂ｲ､立ﾁｱｶﾞｯﾀ英雄ﾓ､",
+    "ru": "Герой восстал\nпротив смуты, но...",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4C3E6",
+        "before": "00033de0"
+      }
+    ],
+    "storage_offset": 274480,
+    "storage_length": 36,
+    "original_direct_references": [
+      "4C3E6"
+    ],
+    "current_bytes": "f0bff0b7f0aef0dcf171f0f1f0f90af19cf257f2d3f186f0c6f1e92c20f08b2e2e2e20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27DF8",
+    "ja": "一人ﾉ男ﾉ生涯ﾊ幕ｦ閉ｼﾞﾀ｡",
+    "ru": "Жизнь человека\nподошла к концу.",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4C3E2",
+        "before": "00033df8"
+      }
+    ],
+    "storage_offset": 273296,
+    "storage_length": 32,
+    "original_direct_references": [
+      "4C3E2"
+    ],
+    "current_bytes": "f348f191f096f140f0def043f09a0af251f04ff349f099f18cf0b8f3a2f1ed"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27E10",
+    "ja": "己ﾚﾉ信ｽﾞﾙ道ｦ行ｷ､燃ｴ尽ｷﾀ",
+    "ru": "Он верил в свой путь\nи сгорел без остатка.",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4C3DE",
+        "before": "00033e10"
+      }
+    ],
+    "storage_offset": 274544,
+    "storage_length": 44,
+    "original_direct_references": [
+      "4C3DE"
+    ],
+    "current_bytes": "f2d0f17ef2aff25af17ef186f0dcf0aef192f0690af04df666f0f4f1aaf1d8f274f16af050f070f09a2e20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27E28",
+    "ja": "次代ﾍﾉ礎ﾄﾅｯﾀﾉﾃﾞｱﾙ…｡",
+    "ru": "стала залогом\nгрядущих свершений.",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4C3DA",
+        "before": "00033e28"
+      }
+    ],
+    "storage_offset": 274608,
+    "storage_length": 36,
+    "original_direct_references": [
+      "4C3DA"
+    ],
+    "current_bytes": "f050f082f099f077f0def072f1650af078f298f559f350f186f043f361f052f0642e20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27E3E",
+    "ja": "ﾀﾞｶﾞ､彼ﾉ流ｼﾀ血ﾊ､",
+    "ru": "Но пролитая им кровь",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4C3D6",
+        "before": "00033e3e"
+      }
+    ],
+    "storage_offset": 273274,
+    "storage_length": 21,
+    "original_direct_references": [
+      "4C3D6"
+    ],
+    "current_bytes": "f0cef04af0b7f0daf0f1f0d0f1eff09ff0b7f1b4"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27E50",
+    "ja": "変ｴﾙｺﾄﾊﾃﾞｷﾅｶｯﾀ…｡",
+    "ru": "изменить ход времён.",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "15890",
+        "before": "00033e50"
+      }
+    ],
+    "storage_offset": 274452,
+    "storage_length": 21,
+    "original_direct_references": [
+      "15890"
+    ],
+    "current_bytes": "f0b3f058f05ff069f1f4f071f17ef0bcf5d0f2a6"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27E70",
+    "ja": "ｦ必要ﾄｼﾅｶｯﾀﾉﾃﾞｱﾙ｡",
+    "ru": "\nне был нужен эпохе.",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "1583C",
+        "before": "00033e70"
+      }
+    ],
+    "storage_offset": 274516,
+    "storage_length": 22,
+    "original_direct_references": [
+      "1583C"
+    ],
+    "current_bytes": "0af04ef1d8f38ef089f08af052f258f251f6672e20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27E8A",
+    "ja": "死ｽ｡",
+    "ru": "\nУмер.",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "1573A",
+        "before": "00033e8a"
+      }
+    ],
+    "storage_offset": 274952,
+    "storage_length": 8,
+    "original_direct_references": [
+      "1573A"
+    ],
+    "current_bytes": "0af2e1f2af2e20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "277FC",
+    "ja": "ﾒﾃﾞﾀｸ",
+    "ru": "\nПоздравляем!\n",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "1201C",
+        "before": "000337fc"
+      }
+    ],
+    "storage_offset": 273216,
+    "storage_length": 15,
+    "original_direct_references": [
+      "1201C"
+    ],
+    "current_bytes": "0af0e3f26df055f074f661f3720a"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "277F4",
+    "ja": "男",
+    "ru": "Родился сын.",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "12030",
+        "before": "000337f4"
+      }
+    ],
+    "storage_offset": 269090,
+    "storage_length": 13,
+    "original_direct_references": [
+      "12030"
+    ],
+    "current_bytes": "f37df0b0f4baf0d0f1b2f2a6"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "277F8",
+    "ja": "女",
+    "ru": "Родилась дочь.",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "12028",
+        "before": "000337f8"
+      }
+    ],
+    "storage_offset": 274588,
+    "storage_length": 15,
+    "original_direct_references": [
+      "12028"
+    ],
+    "current_bytes": "f37df0b0f09cf042f167f1e8f16f"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "277EE",
+    "ja": "子ｦ\n",
+    "ru": "\nМать: ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "12038",
+        "before": "000337ee"
+      }
+    ],
+    "storage_offset": 275080,
+    "storage_length": 8,
+    "original_direct_references": [
+      "12038"
+    ],
+    "current_bytes": "0af0ddf0693a20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "277D8",
+    "ja": "男",
+    "ru": "\nРодился сын.\n",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "1205C",
+        "before": "000337d8"
+      }
+    ],
+    "storage_offset": 274644,
+    "storage_length": 15,
+    "original_direct_references": [
+      "1205C"
+    ],
+    "current_bytes": "0af37df0b0f4baf0d0f1b2f2a60a"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "277DC",
+    "ja": "女",
+    "ru": "\nРодилась дочь.\n",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "12054",
+        "before": "000337dc"
+      }
+    ],
+    "storage_offset": 277040,
+    "storage_length": 17,
+    "original_direct_references": [
+      "12054"
+    ],
+    "current_bytes": "0af37df0b0f09cf042f167f1e8f16f0a"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "277CE",
+    "ja": "子出産後\n",
+    "ru": "После родов\n",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "12064",
+        "before": "000337ce"
+      }
+    ],
+    "storage_offset": 277058,
+    "storage_length": 14,
+    "original_direct_references": [
+      "12064"
+    ],
+    "current_bytes": "f0e3f175f060f0b7f04ff0570a"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27A4E",
+    "ja": "ﾓ\n",
+    "ru": " тоже\n",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "1346E",
+        "before": "00033a4e"
+      }
+    ],
+    "storage_offset": 291908,
+    "storage_length": 8,
+    "original_direct_references": [
+      "1346E"
+    ],
+    "current_bytes": "f1cbf1a9f0600a"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27E90",
+    "ja": "､",
+    "ru": ", ",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "15726",
+        "before": "00033e90"
+      }
+    ],
+    "storage_offset": 278348,
+    "storage_length": 3,
+    "original_direct_references": [
+      "15726"
+    ],
+    "current_bytes": "2c20"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF6C",
+    "ja": "ｦON",
+    "ru": " Вкл",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "25D82",
+        "before": "00036f6c"
+      }
+    ],
+    "storage_offset": 266602,
+    "storage_length": 5,
+    "original_direct_references": [
+      "25D82"
+    ],
+    "current_bytes": "f2ddf2ce"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF84",
+    "ja": "ﾊON",
+    "ru": " Вкл",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "25D44",
+        "before": "00036f84"
+      }
+    ],
+    "storage_offset": 272906,
+    "storage_length": 5,
+    "original_direct_references": [
+      "25D44"
+    ],
+    "current_bytes": "f2ddf2ce"
+  },
+  {
+    "file": "XXX.PRG;1",
+    "offset": "443C",
+    "ja": "ﾖ…\n我ｶﾞ",
+    "ru": "...\nМоя ",
+    "kind": "xxx_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "references": [
+      {
+        "file": "XXX.PRG;1",
+        "offset": "E8A",
+        "before": "0006a43c"
+      }
+    ],
+    "storage_offset": 273126,
+    "storage_length": 10,
+    "original_direct_references": [
+      "E8A"
+    ],
+    "current_bytes": "2e2e2e200af08cf0d0"
+  },
+  {
+    "file": "XXX.PRG;1",
+    "offset": "444A",
+    "ja": "麗ｼﾉ",
+    "ru": "красавица",
+    "kind": "xxx_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "references": [
+      {
+        "file": "XXX.PRG;1",
+        "offset": "47F6",
+        "before": "0006a44a"
+      }
+    ],
+    "storage_offset": 277762,
+    "storage_length": 11,
+    "original_direct_references": [
+      "47F6"
+    ],
+    "current_bytes": "f197f095f05af17bf099"
+  },
+  {
+    "file": "XXX.PRG;1",
+    "offset": "4450",
+    "ja": "切ﾚ者",
+    "ru": "умница",
+    "kind": "xxx_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "references": [
+      {
+        "file": "XXX.PRG;1",
+        "offset": "47F2",
+        "before": "0006a450"
+      }
+    ],
+    "storage_offset": 273096,
+    "storage_length": 7,
+    "original_direct_references": [
+      "47F2"
+    ],
+    "current_bytes": "f1c1f05ff2f5"
+  },
+  {
+    "file": "XXX.PRG;1",
+    "offset": "4456",
+    "ja": "腕白",
+    "ru": "шалунья",
+    "kind": "xxx_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "references": [
+      {
+        "file": "XXX.PRG;1",
+        "offset": "47EE",
+        "before": "0006a456"
+      }
+    ],
+    "storage_offset": 277094,
+    "storage_length": 9,
+    "original_direct_references": [
+      "47EE"
+    ],
+    "current_bytes": "f2c3f187f0e9f0d0"
+  },
+  {
+    "file": "XXX.PRG;1",
+    "offset": "445C",
+    "ja": "物知ﾘ",
+    "ru": "всезнайка",
+    "kind": "xxx_dialogue",
+    "max_columns": 22,
+    "max_lines": 2,
+    "references": [
+      {
+        "file": "XXX.PRG;1",
+        "offset": "47EA",
+        "before": "0006a45c"
+      }
+    ],
+    "storage_offset": 277824,
+    "storage_length": 11,
+    "original_direct_references": [
+      "47EA"
+    ],
+    "current_bytes": "f0eff274f097f291f099"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF88",
+    "ja": "行軍\u001bKﾓ-ﾄﾞ\u001bH",
+    "ru": "Чужие бои:",
+    "max_columns": 22,
+    "max_lines": 1,
+    "kind": "dialogue_fragment",
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "25DDA",
+        "before": "00036f88"
+      }
+    ],
+    "native_stream": true,
+    "storage_offset": 245424,
+    "storage_length": 11,
+    "original_direct_references": [
+      "25DDA"
+    ],
+    "current_bytes": "f66af0ccf060f16bf4b3"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF96",
+    "ja": "戦闘\u001bKﾓ-ﾄﾞ\u001bH",
+    "ru": "Битвы легионов:",
+    "max_columns": 22,
+    "max_lines": 1,
+    "kind": "dialogue_fragment",
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "25DEE",
+        "before": "00036f96"
+      }
+    ],
+    "native_stream": true,
+    "storage_offset": 245436,
+    "storage_length": 16,
+    "original_direct_references": [
+      "25DEE"
+    ],
+    "current_bytes": "f0c8f25ef1c4f26bf188f176f0883a"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AFA4",
+    "ja": "\u001bKｵﾙﾄﾞ\u001bH",
+    "ru": "Ордо:",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "25E02",
+        "before": "00036fa4"
+      }
+    ],
+    "native_stream": true,
+    "storage_offset": 277290,
+    "storage_length": 6,
+    "original_direct_references": [
+      "25E02"
+    ],
+    "current_bytes": "f45ef04f3a"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF66",
+    "ja": "ｦOFF",
+    "ru": " Выкл",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "25D8A",
+        "before": "00036f66"
+      }
+    ],
+    "storage_offset": 288680,
+    "storage_length": 7,
+    "original_direct_references": [
+      "25D8A"
+    ],
+    "current_bytes": "f2ddf5c1f0f9"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF7E",
+    "ja": "ﾊOFF",
+    "ru": " Выкл",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "25D4C",
+        "before": "00036f7e"
+      }
+    ],
+    "storage_offset": 245416,
+    "storage_length": 7,
+    "original_direct_references": [
+      "25D4C"
+    ],
+    "current_bytes": "f2ddf5c1f0f9"
+  }
+]

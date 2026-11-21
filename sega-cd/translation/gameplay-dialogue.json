@@ -234,7 +234,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2862A",
     "ja": "ﾄﾞﾉ国ﾆ\n遠征ﾅｻﾙﾉﾃﾞｽｶ",
-    "ru": "Куда\nидти походом?",
+    "ru": "Куда напасть?",
     "kind": "gameplay_dialogue"
   },
   {
@@ -985,15 +985,6 @@
   },
   {
     "file": "SMAIN.PRG;1",
-    "offset": "29A1A",
-    "ja": "……\nｱﾅﾀﾉｺﾄｦ愛ｾﾙｶｼﾗ",
-    "ru": " Вас полюбить?",
-    "kind": "captives_dialogue",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
     "offset": "29A5C",
     "ja": "捕虜ﾆﾅﾙﾄﾊ\nﾄﾎﾎ…",
     "ru": "Я попал в плен",
@@ -1527,7 +1518,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27F00",
     "ja": "ﾖｿﾉ国ﾆﾊ､ﾄﾞﾉﾖｳﾆ\nｱﾀﾗｾﾏｽｶﾅ       ",
-    "ru": "Как вести\nвнешнюю политику?",
+    "ru": "Внешняя политика\n",
     "kind": "policy_and_advice_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1536,7 +1527,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27F20",
     "ja": "軍備ﾉ重点ｦ決定ｼﾃ\nｸﾀﾞｻｲ",
-    "ru": "Что важнее для войск?",
+    "ru": "Приоритет войск \n",
     "kind": "policy_and_advice_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1545,7 +1536,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27F4A",
     "ja": "政策ﾉ方針ｦ決定ｼﾃ\nｸﾀﾞｻｲ",
-    "ru": "Выберите курс.",
+    "ru": "Курс развития   \n",
     "kind": "policy_and_advice_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1554,7 +1545,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27F62",
     "ja": "外交方針ｦｲｶﾖｳﾆ\n変更ｼﾏｽｶ       ",
-    "ru": "Изменить\nвнешнюю политику?",
+    "ru": "Внешняя политика\n",
     "kind": "policy_and_advice_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1563,7 +1554,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27F82",
     "ja": "軍備ﾉ重点ｦ何ﾆ変ｴ\nﾙﾉﾃﾞｽｶ",
-    "ru": "Что важнее для войск?",
+    "ru": "Приоритет войск \n",
     "kind": "policy_and_advice_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1572,7 +1563,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27F9A",
     "ja": "投資ﾉ目的ｦ何ﾆ変ｴ\nﾙﾉﾃﾞｽｶ",
-    "ru": "Новая цель\nвложений?",
+    "ru": "Цель вложений   \n",
     "kind": "policy_and_advice_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1581,7 +1572,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27FB2",
     "ja": "政策ｦｲｶﾖｳﾆ変更\nﾅｻﾙﾉﾃﾞｽｶ         ",
-    "ru": "Как изменить\nполитику?",
+    "ru": "Курс развития   \n",
     "kind": "policy_and_advice_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1752,7 +1743,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "28A3E",
     "ja": "ﾄﾞﾉ部隊ｦｵ雇ｲﾆ\nﾅﾗﾚﾏｽｶ          ",
-    "ru": "Каких воинов\nнанять?",
+    "ru": "Нанимать              ",
     "kind": "gameplay_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -2645,7 +2636,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27240",
     "ja": "(同盟)",
-    "ru": "Союз",
+    "ru": "Союзы",
     "kind": "interface_followup",
     "max_columns": 22,
     "max_lines": 2
@@ -2672,7 +2663,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27264",
     "ja": "(国力)",
-    "ru": "Силы",
+    "ru": "Сводка",
     "kind": "interface_followup",
     "max_columns": 22,
     "max_lines": 2
@@ -2681,7 +2672,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2726C",
     "ja": "(同盟)",
-    "ru": "Союз",
+    "ru": "Союзы",
     "kind": "interface_followup",
     "max_columns": 22,
     "max_lines": 2
@@ -2708,7 +2699,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27290",
     "ja": "(国力)",
-    "ru": "Силы",
+    "ru": "Сводка",
     "kind": "interface_followup",
     "max_columns": 22,
     "max_lines": 2
@@ -2861,7 +2852,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "297BC",
     "ja": "軍団ｦ\n編成ｼﾃｸﾀﾞｻｲ",
-    "ru": "Соберите легион",
+    "ru": "",
     "kind": "interface_followup",
     "max_columns": 22,
     "max_lines": 2
@@ -2871,15 +2862,6 @@
     "offset": "297D2",
     "ja": "軍資金",
     "ru": "Казна",
-    "kind": "interface_followup",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "297DA",
-    "ja": "兵糧",
-    "ru": "Еда",
     "kind": "interface_followup",
     "max_columns": 22,
     "max_lines": 2
@@ -3022,7 +3004,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2AF00",
     "ja": "%2d番  \u001bKﾃﾞｰﾀ\u001bHﾅｼ",
-    "ru": "%2d: пусто",
+    "ru": "%1d пусто",
     "kind": "numbered_interface",
     "native_decimal_format": true,
     "max_columns": 22,
@@ -3032,17 +3014,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2AF12",
     "ja": "%2d番 \u001bKｾｰﾌﾞﾃﾞｰﾀ\u001bH",
-    "ru": "%2d: запись",
-    "kind": "numbered_interface",
-    "native_decimal_format": true,
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "2AF26",
-    "ja": "%2d番   不可",
-    "ru": "%2d: нельзя",
+    "ru": "%1d запись",
     "kind": "numbered_interface",
     "native_decimal_format": true,
     "max_columns": 22,
@@ -3052,7 +3024,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2AF34",
     "ja": "%2d番  \u001bKﾃﾞｰﾀ\u001bHﾅｼ",
-    "ru": "%2d: пусто",
+    "ru": "%1d пусто",
     "kind": "numbered_interface",
     "native_decimal_format": true,
     "max_columns": 22,
@@ -3062,7 +3034,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2AF46",
     "ja": "%2d番 \u001bKｾｰﾌﾞﾃﾞｰﾀ\u001bH",
-    "ru": "%2d: запись",
+    "ru": "%1d запись",
     "kind": "numbered_interface",
     "native_decimal_format": true,
     "max_columns": 22,
@@ -3217,15 +3189,6 @@
     "offset": "27BF2",
     "ja": "ｿﾉ必要ﾊ\nﾅｲ",
     "ru": "Не нужно",
-    "kind": "gameplay_dialogue",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "27C02",
-    "ja": "長春真人ｦｺﾉ地ﾆ招ｲﾃ\n秘薬ｦ求ﾒﾃﾊｲｶｶﾞﾃﾞｼｮｳｶ",
-    "ru": "Позовём Чанчуня\nза зельем долголетия?",
     "kind": "gameplay_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -4821,7 +4784,7 @@
     "file": "INIT.PRG;1",
     "offset": "1319C",
     "ja": "政治力･指揮力ﾉ高ｲ子ｦ産ﾑ｡\n口説ｷ落ﾄｽﾆﾊ､骨ｶﾞ折ﾚｿｳﾀﾞ｡",
-    "ru": "Дети: политики,\nполководцы.\nСоблазнить трудно.",
+    "ru": "Соблазнить трудно.",
     "kind": "biography",
     "max_columns": 22,
     "max_lines": 3
@@ -4848,7 +4811,7 @@
     "file": "INIT.PRG;1",
     "offset": "13524",
     "ja": "\u001bKﾌﾟﾚｲ\u001bH開始時ﾉ\u001bKｺﾞｰﾘｰ\u001bHﾉ后｡\n戦闘力･魅力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Жена Гури в начале\nигры. Дети сильны\nв бою и харизме.",
+    "ru": "Жена Гури в начале\nигры.",
     "kind": "biography",
     "max_columns": 22,
     "max_lines": 3
@@ -4857,7 +4820,7 @@
     "file": "INIT.PRG;1",
     "offset": "1335C",
     "ja": "\u001bKﾌﾟﾚｲ\u001bH開始時ﾉ\u001bKﾊﾞｲﾊﾞﾙｽ\u001bHﾉ后｡\n戦闘力･指揮力ﾉ高ｲ子ｦ産ﾑ｡",
-    "ru": "Жена Бейбарса\nв начале игры.\nДети: воины и лидеры.",
+    "ru": "Жена Бейбарса\nв начале игры.",
     "kind": "biography",
     "max_columns": 22,
     "max_lines": 3
@@ -4866,7 +4829,7 @@
     "file": "INIT.PRG;1",
     "offset": "12D38",
     "ja": "\u001bKﾌﾟﾚｲ\u001bH開始時ﾉ\u001bKｼﾞｬﾑｶ\u001bHﾉ后｡\n戦闘力･魅力ﾉ高ｲ子ｦ産ﾑ｡",
-    "ru": "Жена Джамухи\nв начале игры.\nДети: бойцы, харизма.",
+    "ru": "Жена Джамухи\nв начале игры.",
     "kind": "biography",
     "max_columns": 22,
     "max_lines": 3
@@ -7597,7 +7560,7 @@
     "file": "INIT.PRG;1",
     "offset": "12636",
     "ja": "\u001bKﾌﾟﾚｲ\u001bH開始時ﾉ\u001bKﾀﾞﾔﾝ･ﾊｰﾝ\u001bHﾉ后｡\n政治力･戦闘力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Жена Таян-хана\nв начале игры.\nДети: политики, бойцы.",
+    "ru": "Жена Таян-хана\nв начале игры.",
     "kind": "biography",
     "max_columns": 22,
     "max_lines": 4
@@ -7606,7 +7569,7 @@
     "file": "INIT.PRG;1",
     "offset": "1306A",
     "ja": "\u001bKﾌﾟﾚｲ\u001bH開始時ﾉ\u001bKﾑﾊﾝﾏﾄﾞ\u001bHﾉ后｡\n指揮力･魅力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Жена Мухаммада\nсо старта игры.\nДети: лидеры, харизма.",
+    "ru": "Жена Мухаммада\nсо старта игры.",
     "kind": "biography",
     "max_columns": 22,
     "max_lines": 4
@@ -7615,7 +7578,7 @@
     "file": "INIT.PRG;1",
     "offset": "140B8",
     "ja": "\u001bKﾌﾟﾚｲ\u001bH開始時ﾉ\u001bKﾄｵﾘﾙ･ﾊｰﾝ\u001bHﾉ后｡\n戦闘力･指揮力ﾉ高ｲ子ｦ産ﾑ｡",
-    "ru": "Жена Тогорил-хана\nв начале игры.\nДети: воины и лидеры.",
+    "ru": "Жена Тогорил-хана\nв начале игры.",
     "kind": "biography",
     "max_columns": 22,
     "max_lines": 4
@@ -8885,19 +8848,21 @@
     "file": "INIT.PRG;1",
     "offset": "124E8",
     "ja": "魅力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Дети с харизмой.",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
     "offset": "124FC",
     "ja": "指揮力･魅力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Дети: лидеры,\nхаризма.",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 2
+    "max_lines": 2,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
@@ -8912,10 +8877,11 @@
     "file": "INIT.PRG;1",
     "offset": "1261C",
     "ja": "政治力･戦闘力ﾉ高ｲ子ｦ産ﾑ｡",
-    "ru": "Дети: политики,\nбойцы.",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 2
+    "max_lines": 2,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
@@ -8966,10 +8932,11 @@
     "file": "INIT.PRG;1",
     "offset": "12B1A",
     "ja": "指揮力ﾉ高ｲ子ｦ産ﾑ｡",
-    "ru": "Дети - лидеры.",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
@@ -9002,19 +8969,21 @@
     "file": "INIT.PRG;1",
     "offset": "130A4",
     "ja": "戦闘力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Дети сильны в бою.",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
     "offset": "13186",
     "ja": "指揮力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Дети - лидеры.",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
@@ -9038,37 +9007,41 @@
     "file": "INIT.PRG;1",
     "offset": "134F8",
     "ja": "戦闘力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Дети сильны в бою.",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
     "offset": "1350E",
     "ja": "戦闘力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Дети сильны в бою.",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
     "offset": "1355C",
     "ja": "戦闘力･魅力ﾉ高ｲ子ｦ産ﾑ｡",
-    "ru": "Дети: бойцы, харизма",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
     "offset": "13574",
     "ja": "魅力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Дети с харизмой.",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
@@ -9083,7 +9056,7 @@
     "file": "INIT.PRG;1",
     "offset": "135D0",
     "ja": "\u001bKﾌﾟﾚｲ\u001bH開始時ﾉ\u001bKｻﾗﾃﾞｨﾝ\u001bHﾉ后｡\n政治力･指揮力･魅力ﾉ高ｲ子ｦ\n産ﾑ女性｡",
-    "ru": "Жена Салах ад-Дина\nсо старта. Дети:\nполитики, лидеры\nс харизмой",
+    "ru": "Жена Салах ад-Дина\nсо старта.",
     "kind": "biography",
     "max_columns": 22,
     "max_lines": 4
@@ -9101,19 +9074,21 @@
     "file": "INIT.PRG;1",
     "offset": "138DA",
     "ja": "戦闘力･魅力ﾉ高ｲ子ｦ産ﾑ｡",
-    "ru": "Дети: бойцы, харизма",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
     "offset": "13950",
     "ja": "戦闘力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Дети сильны в бою.",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
@@ -9137,19 +9112,21 @@
     "file": "INIT.PRG;1",
     "offset": "13B06",
     "ja": "政治力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Дети - политики.",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
     "offset": "13BC2",
     "ja": "指揮力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Дети - лидеры.",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
@@ -9182,28 +9159,31 @@
     "file": "INIT.PRG;1",
     "offset": "13D3A",
     "ja": "指揮力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Дети - лидеры.",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
     "offset": "13D82",
     "ja": "指揮力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Дети - лидеры.",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
     "offset": "13D98",
     "ja": "戦闘力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Дети сильны в бою.",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
@@ -9227,19 +9207,21 @@
     "file": "INIT.PRG;1",
     "offset": "140A4",
     "ja": "魅力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Дети с харизмой.",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
     "offset": "140F2",
     "ja": "魅力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Дети с харизмой.",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
@@ -12425,10 +12407,11 @@
     "file": "INIT.PRG;1",
     "offset": "1316E",
     "ja": "政治力･魅力ﾉ高ｲ子ｦ産ﾑ｡",
-    "ru": "Дети: Полит, Хариз",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
@@ -12461,19 +12444,21 @@
     "file": "INIT.PRG;1",
     "offset": "1408C",
     "ja": "政治力･魅力ﾉ高ｲ子ｦ産ﾑ｡",
-    "ru": "Дети: Полит, Хариз",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
     "offset": "14106",
     "ja": "政治力･指揮力ﾉ高ｲ子ｦ産ﾑ｡",
-    "ru": "Дети: Полит, Лидер",
+    "ru": "",
     "kind": "biography",
     "max_columns": 22,
-    "max_lines": 1
+    "max_lines": 1,
+    "traits_only": true
   },
   {
     "file": "INIT.PRG;1",
@@ -14864,15 +14849,6 @@
   },
   {
     "file": "SMAIN.PRG;1",
-    "offset": "27F38",
-    "ja": "主ﾆ何ﾆ投資ｻｾﾏｽｶ ",
-    "ru": "Во что вложить?",
-    "kind": "dialogue",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
     "offset": "264F4",
     "ja": "ﾖﾛｼｲﾃﾞｽｶ",
     "ru": "Верно?",
@@ -15377,15 +15353,6 @@
   },
   {
     "file": "SMAIN.PRG;1",
-    "offset": "28C24",
-    "ja": "他国ﾉ様子",
-    "ru": "О землях",
-    "kind": "dialogue",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
     "offset": "2752E",
     "ja": "\n悲ｼｲｵ知ﾗｾﾃﾞｽ…",
     "ru": "Дурная весть",
@@ -15415,7 +15382,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "297E0",
     "ja": "ﾃﾞ､軍ﾉ\n補給率ﾊ最大ﾆﾅﾘﾏｽ",
-    "ru": "\nСнабжение полное.",
+    "ru": " продовольствия.",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -15452,15 +15419,6 @@
     "offset": "13F6C",
     "ja": "降伏勧告ｦｼﾏｽｶ",
     "ru": "Сдавайтесь?",
-    "kind": "dialogue",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "HEX.PRG;1",
-    "offset": "14304",
-    "ja": "\n自分ﾃﾞ部隊ｦ\n配置ｼﾏｽｶ",
-    "ru": "\nРасставить войска?",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -18667,7 +18625,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "49D3A",
     "ja": "内\u001bKﾓﾝｺﾞﾙ高原\u001bH",
-    "ru": "Внутр.Монголия",
+    "ru": "Вн. Монголия",
     "kind": "province",
     "max_columns": 14,
     "max_lines": 1
@@ -18676,7 +18634,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "49D4A",
     "ja": "\u001bKﾔﾌﾞﾛﾉｲ山麓\u001bH",
-    "ru": "Горы Баргучин",
+    "ru": "Баргузин",
     "kind": "province",
     "max_columns": 14,
     "max_lines": 1
@@ -19367,7 +19325,8 @@
     "ru": "Имя: ",
     "kind": "dialogue_fragment",
     "max_columns": 22,
-    "max_lines": 4
+    "max_lines": 4,
+    "native_stream": true
   },
   {
     "file": "SMAIN.PRG;1",
@@ -19952,63 +19911,9 @@
   },
   {
     "file": "SMAIN.PRG;1",
-    "offset": "27156",
-    "ja": "(従順)",
-    "ru": "(Пок)",
-    "kind": "dialogue_fragment",
-    "max_columns": 22,
-    "max_lines": 4
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "2715E",
-    "ja": "(対等)",
-    "ru": "(Равн)",
-    "kind": "dialogue_fragment",
-    "max_columns": 22,
-    "max_lines": 4
-  },
-  {
-    "file": "SMAIN.PRG;1",
     "offset": "27166",
     "ja": "(脅迫)",
-    "ru": "(Угр)",
-    "kind": "dialogue_fragment",
-    "max_columns": 22,
-    "max_lines": 4
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "2716E",
-    "ja": "(侵略)",
-    "ru": "(Войн)",
-    "kind": "dialogue_fragment",
-    "max_columns": 22,
-    "max_lines": 4
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "27238",
-    "ja": "(将軍)",
-    "ru": "(Воен)",
-    "kind": "dialogue_fragment",
-    "max_columns": 22,
-    "max_lines": 4
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "2725C",
-    "ja": "(領主)",
-    "ru": "(Нам)",
-    "kind": "dialogue_fragment",
-    "max_columns": 22,
-    "max_lines": 4
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "27288",
-    "ja": "(領主)",
-    "ru": "(Нам)",
+    "ru": "Угрозы",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4
@@ -20026,7 +19931,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "28078",
     "ja": "ﾉ輸送ｦ\nﾄﾞﾚﾀﾞｹｵ望ﾐﾃﾞｽｶﾅ",
-    "ru": "\nСколько отправить?",
+    "ru": "\nСколько?",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4
@@ -20287,7 +20192,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "28954",
     "ja": "金",
-    "ru": "Зл",
+    "ru": "",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4
@@ -20296,7 +20201,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "289F8",
     "ja": "金",
-    "ru": "Зл",
+    "ru": "",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4
@@ -20325,15 +20230,6 @@
     "offset": "2975C",
     "ja": "ﾄ",
     "ru": "\n",
-    "kind": "dialogue_fragment",
-    "max_columns": 22,
-    "max_lines": 4
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "297CE",
-    "ja": "第",
-    "ru": "",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4
@@ -20519,15 +20415,6 @@
   },
   {
     "file": "SMAIN.PRG;1",
-    "offset": "4C7D8",
-    "ja": "輸送ﾉ指示ﾊ\nｺﾚﾃﾞ",
-    "ru": "Посылка:\nготово",
-    "kind": "descriptor_fragment",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
     "offset": "4C83C",
     "ja": "外交ﾉ指示ﾊ\nｺﾚﾃﾞ",
     "ru": "Диплом:\nготово",
@@ -20665,7 +20552,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27176",
     "ja": "(任意)    ",
-    "ru": "(Выбор)",
+    "ru": "Любое",
     "max_columns": 22,
     "max_lines": 4,
     "kind": "dialogue_fragment"
@@ -20674,7 +20561,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "271A6",
     "ja": "(任意)    ",
-    "ru": "(Выбор)",
+    "ru": "Любое",
     "max_columns": 22,
     "max_lines": 4,
     "kind": "dialogue_fragment"
@@ -21652,7 +21539,7 @@
     "file": "INIT.PRG;1",
     "offset": "14F1E",
     "ja": "(Y/N)?",
-    "ru": " (Д/Н)",
+    "ru": " Д/Н",
     "kind": "gameplay_dialogue",
     "max_columns": 6,
     "max_lines": 1

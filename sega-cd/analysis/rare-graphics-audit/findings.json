@@ -1,0 +1,61 @@
+{
+  "iso_sha256": "74ae917ea057bb51a5e85241f86d3ca946ce3cc1a208b23358f3ea5f6a57d884",
+  "active_untranslated_dialogue_found": [],
+  "unused_graphic_labels": [
+    {
+      "ja": "気丈",
+      "meaning_ru": "Стойкость",
+      "file": "GH2GRP.DAT;1",
+      "offset": "3093BA",
+      "catalog_index": 5
+    },
+    {
+      "ja": "利発",
+      "meaning_ru": "Сообразительность",
+      "file": "GH2GRP.DAT;1",
+      "offset": "30944E",
+      "catalog_index": 6
+    },
+    {
+      "ja": "見識",
+      "meaning_ru": "Кругозор",
+      "file": "GH2GRP.DAT;1",
+      "offset": "3094E8",
+      "catalog_index": 7
+    }
+  ],
+  "unused_graphic_evidence": "Current INIT.PRG guard at 278C and caller loop at 28D0 limit the sort graphics to indices 0..4. Executed indices 0..7; 5..7 never reach the decompressor.",
+  "decorative_graphics": [
+    {
+      "file": "GH2GRP.DAT;1",
+      "sector": 201,
+      "image": "scene-7-detail.png",
+      "note_ru": "Декоративный иероглиф в интерьере: не подпись меню; точное чтение не подтверждено"
+    },
+    {
+      "file": "GH2GRP.DAT;1",
+      "sector": 183,
+      "image": "scene-4-detail.png",
+      "note_ru": "Орнаментальный знак на фоне: не подтверждён как текст"
+    }
+  ],
+  "retained_latin": [
+    "START (название кнопки)",
+    "KOEI/SEGA (логотипы и авторские обозначения)",
+    "A, B, Cfa, Cfb, Cw, Cs, Df, Dw (коды климата)"
+  ],
+  "checks": {
+    "rare_system_ending_fields": 217,
+    "native_rendered_message_fixtures": 22,
+    "common_graphics": 255,
+    "catalog_translated_graphics": 8,
+    "catalog_unused_graphics": 3,
+    "ending_caption_lines": 30,
+    "ending_variants": 5,
+    "interior_backgrounds": 4,
+    "interior_images": 9,
+    "generated_name_cases": 5500,
+    "outer_country_generator_cases": 120
+  },
+  "limitations_ru": "Редкие сообщения проверены по текущим байтам образа и подготовленными вызовами штатного вывода текста. Это не полное прохождение всех случайных событий. Декоративные знаки не распознаны достоверно. Исходный образ не изменялся."
+}

@@ -1,0 +1,26 @@
+{
+  "iso_sha256": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31",
+  "screens": [
+    "retreat-failed",
+    "prisoner-first",
+    "composition",
+    "deployment-question"
+  ],
+  "prisoner_frame": [
+    14,
+    7,
+    16,
+    8
+  ],
+  "text_columns": 14,
+  "checks": [
+    "native failed-retreat report with defending legion 2",
+    "native menu down/down/up/up restores highlight pixels",
+    "native menu close restores both background planes exactly",
+    "native descriptor dimensions fit all three labels",
+    "relocated composition prompt through its production speech renderer",
+    "native deployment question includes name, two full lines and exactly one question mark",
+    "native yes/no selection returns 1 and 0 with real C/Right inputs"
+  ],
+  "scope": "Fresh CUE boot and prepared native UI calls; battle report uses a refreshed tactical fixture."
+}

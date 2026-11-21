@@ -1,0 +1,2 @@
+PASS: 72 native battle formats, numeric/name substitutions, legion reports, destination questions, end-turn confirmation and surrender bridge; stack guards intact
+PASS: march/tactical glyph budgets and province/defence column bounds

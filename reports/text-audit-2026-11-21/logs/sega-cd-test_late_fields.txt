@@ -1,0 +1,8 @@
+
+Traceback (most recent call last):
+  File "C:\Users\ielij\Documents\ChatGPT\Genghis Khan II_ Clan of the Gray Wolf\sega-cd\tools\test_late_fields.py", line 31, in <module>
+    u.emu_start(0x259c4,0x259f0,count=10000)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ielij\Documents\ChatGPT\Genghis Khan II_ Clan of the Gray Wolf\.runtime\python\unicorn\unicorn_py3\unicorn.py", line 766, in emu_start
+    raise UcError(status)
+unicorn.unicorn_py3.unicorn.UcError: Invalid memory read (UC_ERR_READ_UNMAPPED)

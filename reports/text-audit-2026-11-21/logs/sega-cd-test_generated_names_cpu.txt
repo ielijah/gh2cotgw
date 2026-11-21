@@ -1,0 +1,2 @@
+PASS: 5500 native/dictionary cases; 24 culture/sex/country contexts; no Japanese tokens, buffer overruns, or stack imbalance
+PASS: all 341 original generator components covered; 120 outer country calls preserve scenario-specific readings

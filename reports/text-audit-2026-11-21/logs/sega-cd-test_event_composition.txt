@@ -1,0 +1,2 @@
+PASS: five policy prompts and seven country outcomes compose in two lines; original call sites and pointer table verified
+PASS: training and alliance/renewal composites fit two lines including names and numbers

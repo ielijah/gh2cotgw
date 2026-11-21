@@ -3,7 +3,9 @@ import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 WIDE=(0xed,0xee)
+AUDIT_CAPTIONS=(0xdc,0xdd,0xde,0xdf,0xe0,0xe1,0xf0,0x04,0x05,0x06)
 def address(index,resource):
+    if resource in AUDIT_CAPTIONS: return 0x132000+AUDIT_CAPTIONS.index(resource)*0x200
     if resource in WIDE: return 0x110000+WIDE.index(resource)*0x400
     return 0x108000+index*0x200 if index<32 else 0x111000+(index-32)*0x200
 

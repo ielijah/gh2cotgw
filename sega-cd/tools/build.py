@@ -54,6 +54,31 @@ for name in files:
     if name=='SMAIN.PRG;1':
         part[0x36490:TABLE+COUNT*2]=bytes(TABLE+COUNT*2-0x36490)
     search_parts.append(part)
+# Relocated strings are dead only when every aligned absolute reference,
+# including references into their suffixes, is in the reviewed redirect list.
+# Reclaim their Japanese glyphs too; long-lived child data needs resident RAM.
+from collections import defaultdict
+relocated = json.loads((ROOT/'translation/relocated-text.json').read_text('utf8'))
+address_refs=defaultdict(set)
+for name in files:
+    if not name.endswith('.PRG;1'):continue
+    part=payload(name)
+    for off in range(0,len(part)-3,2):
+        # Font pixels and glyph codes are not address references. Exclude
+        # the same native font span as the glyph-usage scan above.
+        if name=='SMAIN.PRG;1' and 0x36490<=off<TABLE+COUNT*2: continue
+        address_refs[int.from_bytes(part[off:off+4],'big')].add((name,off))
+reclaimed_text=[]
+for entry in relocated:
+    load=0xc000 if entry['file']=='SMAIN.PRG;1' else 0x66000
+    off=int(entry['offset'],16);size=len(entry['ja'].encode('shift_jis'))+1
+    known={(ref['file'],int(ref['offset'],16)) for ref in entry['references']}
+    actual={ref for value in range(load+off,load+off+size-1)
+            for ref in address_refs.get(value,()) if load==0xc000 or ref[0]==entry['file']}
+    if actual<=known:reclaimed_text.append((entry['file'],off,size))
+for name,part in zip((n for n in files if n.endswith('.PRG;1')),search_parts):
+    for owner,off,size in reclaimed_text:
+        if owner==name:part[off:off+size]=bytes(size)
 search=b''.join(search_parts)
 unused=[code for code in codes if code>=0x889f and code.to_bytes(2,'big') not in search]
 assert len(unused)>=len(alphabet)
@@ -69,6 +94,8 @@ for ch in ',?!.:;()0123456789/CIVX-':
     delta = 0xc0 if 0x21<=value<=0x27 else 0xd9 if 0x28<=value<=0x2b else 0xbc if ch==',' else 0xaf if 0x3a<=value<=0x3f else 0xd1 if ch in 'CIVX' else 0xd8
     index = (value+delta)&255
     letter_rows[ch] = bytes(main[0x36490+index*16:0x36490+(index+1)*16])
+from font_symbols import ROWS as SYMBOL_ROWS
+letter_rows.update(SYMBOL_ROWS)
 # Digits, slash and spaces already have the same native half-width pixels.
 # Two native bytes occupy the same 16px as a paired glyph, without consuming
 # another Japanese font slot. Keep Cyrillic pairs on the imported font.
@@ -84,12 +111,17 @@ from women_traits import texts as women_trait_texts, apply as apply_women_traits
 from harem_options import TEXTS as HAREM_OPTIONS_TEXTS, apply as apply_harem_options
 from recruitment_text import TEXTS as RECRUITMENT_TEXTS, apply as apply_recruitment_text
 from save_summary import TEXTS as SAVE_SUMMARY_TEXTS, apply as apply_save_summary
-for entry in translations + [prompt] + relocated + CHRONICLE_TEXTS + BATTLE_TEXTS + DIALOGUE_LAYOUT_TEXTS + HAREM_OPTIONS_TEXTS + RECRUITMENT_TEXTS + SAVE_SUMMARY_TEXTS + [{'ru':t} for t in women_trait_texts()]:
+from children_limit import TEXTS as CHILDREN_TEXTS, apply as apply_children_limit
+from campaign_text import TEXTS as CAMPAIGN_TEXTS, apply as apply_campaign_text
+for entry in translations + [prompt] + relocated + CHRONICLE_TEXTS + BATTLE_TEXTS + DIALOGUE_LAYOUT_TEXTS + HAREM_OPTIONS_TEXTS + RECRUITMENT_TEXTS + SAVE_SUMMARY_TEXTS + CHILDREN_TEXTS + CAMPAIGN_TEXTS + [{'ru':t} for t in women_trait_texts()]:
     formatted=entry.get('native_decimal_format',False)
     if entry.get('native_stream'):
         oldstream=re.sub(r'\x1b[KH]','',entry['ja'])
         assert stream_tokens(oldstream)==stream_tokens(entry['ru']),entry
-    elif formatted: assert decimal_tokens(entry['ja'])==decimal_tokens(entry['ru']),entry
+    elif formatted:
+        # Decimal field widths are layout, not arguments. Keep the exact
+        # number/type of substitutions while allowing compact slot numbers.
+        assert len(decimal_tokens(entry['ja']))==len(decimal_tokens(entry['ru'])),entry
     else: assert '%' not in entry['ru']
     if 'max_lines' in entry:
         assert len(entry['ru'].split('\n'))<=entry['max_lines'], entry
@@ -104,6 +136,8 @@ for pair in required_pairs():
     if not native_pair(pair) and pair not in pairs:pairs.append(pair)
 from text_compositor import install
 compositor, pair_codes = install(main, codes, unused, pairs, letter_rows, prompt['ru'], relocated)
+from battle_overlay import prepare as prepare_battle_overlay, apply as apply_battle_overlay
+battle_overlay = prepare_battle_overlay(compositor)
 replaced = []
 
 def encode_text(text, formatted=False):
@@ -161,6 +195,8 @@ for entry in translations:
     if not is_bio:
         image[address:address+len(old)+1] = new+bytes(len(old)+1-len(new))
     applied.append(dict(**entry, original_bytes=len(old), translated_bytes=len(new)))
+from relocated_text import copy_overlay_text
+copy_overlay_text(image,files,compositor['relocated_texts'],applied)
 biography_bank=apply_biographies(image,source,files,applied,encode_text)
 from catalog_index import apply as apply_catalog_index
 catalog_index=apply_catalog_index(image,source,files,applied,compositor['relocated_texts'])
@@ -196,14 +232,21 @@ from attack_speed import apply as apply_attack_speed
 apply_attack_speed(image,source,files,compositor['attack_speed'])
 from cd_music import apply as apply_cd_music
 apply_cd_music(image,source,files,compositor['cd_music'])
+from portrait_cache import apply as apply_portrait_cache
+apply_portrait_cache(image,source,files,compositor['portrait_cache'])
 apply_recruitment_text(image,source,files,compositor['recruitment_text'])
 apply_save_summary(image,source,files,compositor['save_summary'])
+apply_children_limit(image,source,files,compositor['children_limit'])
+apply_campaign_text(image,source,files,compositor['campaign_text'])
+from selection_layout import apply as apply_selection_layout
+apply_selection_layout(image,source,files,compositor['selection_layout'])
+apply_battle_overlay(image,source,files,compositor,battle_overlay)
 
 apply_harem_options(image,source,files,compositor['harem_options'])
 from map_labels import apply as apply_map_labels
 apply_map_labels(image,source,files,compositor['map_labels'])
 from harem_cards import apply as apply_harem_success
-harem_success=apply_harem_success(image,source,files)
+harem_success=apply_harem_success(image,source,files,resized_files={battle_overlay['file']:battle_overlay['size']})
 
 patch = bytearray(b'PATCH')
 pos = 0
@@ -221,7 +264,7 @@ assert replayed==image
 stem='genchou-hishi-ru-experimental'
 (OUT/(stem+'.iso')).write_bytes(image)
 (OUT/(stem+'.ips')).write_bytes(patch)
-report=dict(harem_success=harem_success,version='0.0.5-experimental', source_sha256=inventory['sha256'],
+report=dict(battle_overlay=battle_overlay,harem_success=harem_success,version='0.0.5-experimental', source_sha256=inventory['sha256'],
             iso_sha256=hashlib.sha256(image).hexdigest(), ips_sha256=hashlib.sha256(patch).hexdigest(),
             iso_size=len(image), audio_tracks_modified=0, applied=applied, glyph_replacements=replaced,
             translated_field_count=len(applied)+len(relocated),

@@ -1,0 +1,3626 @@
+[
+  {
+    "group": "men",
+    "index": 0,
+    "image": "cards/men-000.png",
+    "bio_ptr": 439654,
+    "field_id": "CD-1184",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 1,
+    "image": "cards/men-001.png",
+    "bio_ptr": 439121,
+    "field_id": "CD-1187",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 2,
+    "image": "cards/men-002.png",
+    "bio_ptr": 439264,
+    "field_id": "CD-0588",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 3,
+    "image": "cards/men-003.png",
+    "bio_ptr": 441039,
+    "field_id": "CD-1189",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 4,
+    "image": "cards/men-004.png",
+    "bio_ptr": 464738,
+    "field_id": "CD-1344",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 5,
+    "image": "cards/men-005.png",
+    "bio_ptr": 440075,
+    "field_id": "CD-1181",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 6,
+    "image": "cards/men-006.png",
+    "bio_ptr": 442325,
+    "field_id": "CD-1243",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 7,
+    "image": "cards/men-007.png",
+    "bio_ptr": 442445,
+    "field_id": "CD-1242",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 8,
+    "image": "cards/men-008.png",
+    "bio_ptr": 440260,
+    "field_id": "CD-1180",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 9,
+    "image": "cards/men-009.png",
+    "bio_ptr": 441819,
+    "field_id": "CD-1247",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 10,
+    "image": "cards/men-010.png",
+    "bio_ptr": 440403,
+    "field_id": "CD-1179",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 11,
+    "image": "cards/men-011.png",
+    "bio_ptr": 440689,
+    "field_id": "CD-1190",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 12,
+    "image": "cards/men-012.png",
+    "bio_ptr": 440809,
+    "field_id": "CD-1100",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 13,
+    "image": "cards/men-013.png",
+    "bio_ptr": 441288,
+    "field_id": "CD-1175",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 14,
+    "image": "cards/men-014.png",
+    "bio_ptr": 440892,
+    "field_id": "CD-1177",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 15,
+    "image": "cards/men-015.png",
+    "bio_ptr": 441409,
+    "field_id": "CD-1174",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 16,
+    "image": "cards/men-016.png",
+    "bio_ptr": 475926,
+    "field_id": "CD-1428",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 17,
+    "image": "cards/men-017.png",
+    "bio_ptr": 439595,
+    "field_id": "CD-1249",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 18,
+    "image": "cards/men-018.png",
+    "bio_ptr": 442200,
+    "field_id": "CD-1244",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 19,
+    "image": "cards/men-019.png",
+    "bio_ptr": 441948,
+    "field_id": "CD-1246",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 20,
+    "image": "cards/men-020.png",
+    "bio_ptr": 442067,
+    "field_id": "CD-1245",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 21,
+    "image": "cards/men-021.png",
+    "bio_ptr": 439948,
+    "field_id": "CD-1182",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 22,
+    "image": "cards/men-022.png",
+    "bio_ptr": 441141,
+    "field_id": "CD-1176",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 23,
+    "image": "cards/men-023.png",
+    "bio_ptr": 444918,
+    "field_id": "CD-1224",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 24,
+    "image": "cards/men-024.png",
+    "bio_ptr": 442570,
+    "field_id": "CD-1099",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 25,
+    "image": "cards/men-025.png",
+    "bio_ptr": 441552,
+    "field_id": "CD-1173",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 26,
+    "image": "cards/men-026.png",
+    "bio_ptr": 440220,
+    "field_id": "CD-0587",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 27,
+    "image": "cards/men-027.png",
+    "bio_ptr": 438826,
+    "field_id": "CD-1250",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 28,
+    "image": "cards/men-028.png",
+    "bio_ptr": 441689,
+    "field_id": "CD-1248",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 29,
+    "image": "cards/men-029.png",
+    "bio_ptr": 439801,
+    "field_id": "CD-1183",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 30,
+    "image": "cards/men-030.png",
+    "bio_ptr": 457133,
+    "field_id": "CD-1320",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 31,
+    "image": "cards/men-031.png",
+    "bio_ptr": 439456,
+    "field_id": "CD-1185",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 32,
+    "image": "cards/men-032.png",
+    "bio_ptr": 467273,
+    "field_id": "CD-1410",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 33,
+    "image": "cards/men-033.png",
+    "bio_ptr": 468031,
+    "field_id": "CD-1405",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 34,
+    "image": "cards/men-034.png",
+    "bio_ptr": 468164,
+    "field_id": "CD-1404",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 35,
+    "image": "cards/men-035.png",
+    "bio_ptr": 466555,
+    "field_id": "CD-1416",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 36,
+    "image": "cards/men-036.png",
+    "bio_ptr": 472747,
+    "field_id": "CD-1454",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 37,
+    "image": "cards/men-037.png",
+    "bio_ptr": 467710,
+    "field_id": "CD-0749",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 38,
+    "image": "cards/men-038.png",
+    "bio_ptr": 467903,
+    "field_id": "CD-1406",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 39,
+    "image": "cards/men-039.png",
+    "bio_ptr": 467042,
+    "field_id": "CD-1412",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 40,
+    "image": "cards/men-040.png",
+    "bio_ptr": 467573,
+    "field_id": "CD-1408",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 41,
+    "image": "cards/men-041.png",
+    "bio_ptr": 466766,
+    "field_id": "CD-1414",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 42,
+    "image": "cards/men-042.png",
+    "bio_ptr": 471582,
+    "field_id": "CD-1463",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 43,
+    "image": "cards/men-043.png",
+    "bio_ptr": 468613,
+    "field_id": "CD-1400",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 44,
+    "image": "cards/men-044.png",
+    "bio_ptr": 468541,
+    "field_id": "CD-1401",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 45,
+    "image": "cards/men-045.png",
+    "bio_ptr": 472876,
+    "field_id": "CD-1453",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 46,
+    "image": "cards/men-046.png",
+    "bio_ptr": 472622,
+    "field_id": "CD-1455",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 47,
+    "image": "cards/men-047.png",
+    "bio_ptr": 473011,
+    "field_id": "CD-1452",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 48,
+    "image": "cards/men-048.png",
+    "bio_ptr": 471199,
+    "field_id": "CD-1466",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 49,
+    "image": "cards/men-049.png",
+    "bio_ptr": 470798,
+    "field_id": "CD-1469",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 50,
+    "image": "cards/men-050.png",
+    "bio_ptr": 468724,
+    "field_id": "CD-1399",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 51,
+    "image": "cards/men-051.png",
+    "bio_ptr": 471850,
+    "field_id": "CD-1461",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 52,
+    "image": "cards/men-052.png",
+    "bio_ptr": 475630,
+    "field_id": "CD-1431",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 53,
+    "image": "cards/men-053.png",
+    "bio_ptr": 479044,
+    "field_id": "CD-1474",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 54,
+    "image": "cards/men-054.png",
+    "bio_ptr": 466690,
+    "field_id": "CD-1415",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 55,
+    "image": "cards/men-055.png",
+    "bio_ptr": 479172,
+    "field_id": "CD-1473",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 56,
+    "image": "cards/men-056.png",
+    "bio_ptr": 447833,
+    "field_id": "CD-1205",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 57,
+    "image": "cards/men-057.png",
+    "bio_ptr": 450073,
+    "field_id": "CD-1294",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 58,
+    "image": "cards/men-058.png",
+    "bio_ptr": 470538,
+    "field_id": "CD-1471",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 59,
+    "image": "cards/men-059.png",
+    "bio_ptr": 470261,
+    "field_id": "CD-1386",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 60,
+    "image": "cards/men-060.png",
+    "bio_ptr": 444667,
+    "field_id": "CD-1226",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 61,
+    "image": "cards/men-061.png",
+    "bio_ptr": 471447,
+    "field_id": "CD-1464",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 62,
+    "image": "cards/men-062.png",
+    "bio_ptr": 446636,
+    "field_id": "CD-1254",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 63,
+    "image": "cards/men-063.png",
+    "bio_ptr": 450460,
+    "field_id": "CD-1291",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 64,
+    "image": "cards/men-064.png",
+    "bio_ptr": 450022,
+    "field_id": "CD-1295",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 65,
+    "image": "cards/men-065.png",
+    "bio_ptr": 442671,
+    "field_id": "CD-1241",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 66,
+    "image": "cards/men-066.png",
+    "bio_ptr": 471977,
+    "field_id": "CD-1460",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 67,
+    "image": "cards/men-067.png",
+    "bio_ptr": 466907,
+    "field_id": "CD-1413",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 68,
+    "image": "cards/men-068.png",
+    "bio_ptr": 449725,
+    "field_id": "CD-1094",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 69,
+    "image": "cards/men-069.png",
+    "bio_ptr": 447738,
+    "field_id": "CD-1252",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 70,
+    "image": "cards/men-070.png",
+    "bio_ptr": 445837,
+    "field_id": "CD-1217",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 71,
+    "image": "cards/men-071.png",
+    "bio_ptr": 448396,
+    "field_id": "CD-1201",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 72,
+    "image": "cards/men-072.png",
+    "bio_ptr": 451266,
+    "field_id": "CD-1284",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 73,
+    "image": "cards/men-073.png",
+    "bio_ptr": 451182,
+    "field_id": "CD-1285",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 74,
+    "image": "cards/men-074.png",
+    "bio_ptr": 450206,
+    "field_id": "CD-1293",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 75,
+    "image": "cards/men-075.png",
+    "bio_ptr": 459212,
+    "field_id": "CD-1304",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 76,
+    "image": "cards/men-076.png",
+    "bio_ptr": 462600,
+    "field_id": "CD-1363",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 77,
+    "image": "cards/men-077.png",
+    "bio_ptr": 456889,
+    "field_id": "CD-1322",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 78,
+    "image": "cards/men-078.png",
+    "bio_ptr": 460619,
+    "field_id": "CD-1380",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 79,
+    "image": "cards/men-079.png",
+    "bio_ptr": 460058,
+    "field_id": "CD-0593",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 80,
+    "image": "cards/men-080.png",
+    "bio_ptr": 460379,
+    "field_id": "CD-1382",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 81,
+    "image": "cards/men-081.png",
+    "bio_ptr": 462718,
+    "field_id": "CD-1362",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 82,
+    "image": "cards/men-082.png",
+    "bio_ptr": 453880,
+    "field_id": "CD-1262",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 83,
+    "image": "cards/men-083.png",
+    "bio_ptr": 454081,
+    "field_id": "CD-1260",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 84,
+    "image": "cards/men-084.png",
+    "bio_ptr": 453958,
+    "field_id": "CD-1261",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 85,
+    "image": "cards/men-085.png",
+    "bio_ptr": 454216,
+    "field_id": "CD-1259",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 86,
+    "image": "cards/men-086.png",
+    "bio_ptr": 455694,
+    "field_id": "CD-1331",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 87,
+    "image": "cards/men-087.png",
+    "bio_ptr": 455071,
+    "field_id": "CD-1336",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 88,
+    "image": "cards/men-088.png",
+    "bio_ptr": 454946,
+    "field_id": "CD-1337",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 89,
+    "image": "cards/men-089.png",
+    "bio_ptr": 453001,
+    "field_id": "CD-1269",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 90,
+    "image": "cards/men-090.png",
+    "bio_ptr": 453136,
+    "field_id": "CD-1268",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 91,
+    "image": "cards/men-091.png",
+    "bio_ptr": 446922,
+    "field_id": "CD-1211",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 92,
+    "image": "cards/men-092.png",
+    "bio_ptr": 464875,
+    "field_id": "CD-1343",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 93,
+    "image": "cards/men-093.png",
+    "bio_ptr": 465003,
+    "field_id": "CD-1342",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 94,
+    "image": "cards/men-094.png",
+    "bio_ptr": 464423,
+    "field_id": "CD-1347",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 95,
+    "image": "cards/men-095.png",
+    "bio_ptr": 463854,
+    "field_id": "CD-1353",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 96,
+    "image": "cards/men-096.png",
+    "bio_ptr": 463580,
+    "field_id": "CD-1355",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 97,
+    "image": "cards/men-097.png",
+    "bio_ptr": 465347,
+    "field_id": "CD-1426",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 98,
+    "image": "cards/men-098.png",
+    "bio_ptr": 476915,
+    "field_id": "CD-1490",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 99,
+    "image": "cards/men-099.png",
+    "bio_ptr": 477044,
+    "field_id": "CD-1489",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 100,
+    "image": "cards/men-100.png",
+    "bio_ptr": 475124,
+    "field_id": "CD-1435",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 101,
+    "image": "cards/men-101.png",
+    "bio_ptr": 459075,
+    "field_id": "CD-1305",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 102,
+    "image": "cards/men-102.png",
+    "bio_ptr": 474996,
+    "field_id": "CD-1436",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 103,
+    "image": "cards/men-103.png",
+    "bio_ptr": 458950,
+    "field_id": "CD-1306",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 104,
+    "image": "cards/men-104.png",
+    "bio_ptr": 468269,
+    "field_id": "CD-1403",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 105,
+    "image": "cards/men-105.png",
+    "bio_ptr": 438986,
+    "field_id": "CD-1191",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 106,
+    "image": "cards/men-106.png",
+    "bio_ptr": 443174,
+    "field_id": "CD-1237",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 107,
+    "image": "cards/men-107.png",
+    "bio_ptr": 447456,
+    "field_id": "CD-1207",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 108,
+    "image": "cards/men-108.png",
+    "bio_ptr": 466091,
+    "field_id": "CD-1420",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 109,
+    "image": "cards/men-109.png",
+    "bio_ptr": 472494,
+    "field_id": "CD-1456",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 110,
+    "image": "cards/men-110.png",
+    "bio_ptr": 453502,
+    "field_id": "CD-1265",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 111,
+    "image": "cards/men-111.png",
+    "bio_ptr": 474863,
+    "field_id": "CD-1437",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 112,
+    "image": "cards/men-112.png",
+    "bio_ptr": 476637,
+    "field_id": "CD-1491",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 113,
+    "image": "cards/men-113.png",
+    "bio_ptr": 440546,
+    "field_id": "CD-1178",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 114,
+    "image": "cards/men-114.png",
+    "bio_ptr": 443592,
+    "field_id": "CD-1233",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 115,
+    "image": "cards/men-115.png",
+    "bio_ptr": 454807,
+    "field_id": "CD-1338",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 116,
+    "image": "cards/men-116.png",
+    "bio_ptr": 457003,
+    "field_id": "CD-1321",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 117,
+    "image": "cards/men-117.png",
+    "bio_ptr": 444186,
+    "field_id": "CD-1257",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 118,
+    "image": "cards/men-118.png",
+    "bio_ptr": 442790,
+    "field_id": "CD-1240",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 119,
+    "image": "cards/men-119.png",
+    "bio_ptr": 443290,
+    "field_id": "CD-1236",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 120,
+    "image": "cards/men-120.png",
+    "bio_ptr": 443952,
+    "field_id": "CD-1230",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 121,
+    "image": "cards/men-121.png",
+    "bio_ptr": 444060,
+    "field_id": "CD-1229",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 122,
+    "image": "cards/men-122.png",
+    "bio_ptr": 443826,
+    "field_id": "CD-1231",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 123,
+    "image": "cards/men-123.png",
+    "bio_ptr": 443370,
+    "field_id": "CD-1235",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 124,
+    "image": "cards/men-124.png",
+    "bio_ptr": 443459,
+    "field_id": "CD-1234",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 125,
+    "image": "cards/men-125.png",
+    "bio_ptr": 455829,
+    "field_id": "CD-1330",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 126,
+    "image": "cards/men-126.png",
+    "bio_ptr": 442906,
+    "field_id": "CD-1239",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 127,
+    "image": "cards/men-127.png",
+    "bio_ptr": 443039,
+    "field_id": "CD-1238",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 128,
+    "image": "cards/men-128.png",
+    "bio_ptr": 469503,
+    "field_id": "CD-1392",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 129,
+    "image": "cards/men-129.png",
+    "bio_ptr": 451878,
+    "field_id": "CD-1279",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 130,
+    "image": "cards/men-130.png",
+    "bio_ptr": 473478,
+    "field_id": "CD-1448",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 131,
+    "image": "cards/men-131.png",
+    "bio_ptr": 446316,
+    "field_id": "CD-1214",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 132,
+    "image": "cards/men-132.png",
+    "bio_ptr": 446246,
+    "field_id": "CD-1255",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 133,
+    "image": "cards/men-133.png",
+    "bio_ptr": 460246,
+    "field_id": "CD-1383",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 134,
+    "image": "cards/men-134.png",
+    "bio_ptr": 446783,
+    "field_id": "CD-1212",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 135,
+    "image": "cards/men-135.png",
+    "bio_ptr": 468406,
+    "field_id": "CD-1402",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 136,
+    "image": "cards/men-136.png",
+    "bio_ptr": 445196,
+    "field_id": "CD-1222",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 137,
+    "image": "cards/men-137.png",
+    "bio_ptr": 443712,
+    "field_id": "CD-1232",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 138,
+    "image": "cards/men-138.png",
+    "bio_ptr": 456339,
+    "field_id": "CD-1326",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 139,
+    "image": "cards/men-139.png",
+    "bio_ptr": 454357,
+    "field_id": "CD-1258",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 140,
+    "image": "cards/men-140.png",
+    "bio_ptr": 449576,
+    "field_id": "CD-0751",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 141,
+    "image": "cards/men-141.png",
+    "bio_ptr": 449657,
+    "field_id": "CD-1096",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 142,
+    "image": "cards/men-142.png",
+    "bio_ptr": 457376,
+    "field_id": "CD-1318",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 143,
+    "image": "cards/men-143.png",
+    "bio_ptr": 457264,
+    "field_id": "CD-1319",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 144,
+    "image": "cards/men-144.png",
+    "bio_ptr": 448088,
+    "field_id": "CD-1251",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 145,
+    "image": "cards/men-145.png",
+    "bio_ptr": 444395,
+    "field_id": "CD-1228",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 146,
+    "image": "cards/men-146.png",
+    "bio_ptr": 447597,
+    "field_id": "CD-1206",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 147,
+    "image": "cards/men-147.png",
+    "bio_ptr": 447280,
+    "field_id": "CD-1208",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 148,
+    "image": "cards/men-148.png",
+    "bio_ptr": 449435,
+    "field_id": "CD-1193",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 149,
+    "image": "cards/men-149.png",
+    "bio_ptr": 449767,
+    "field_id": "CD-1297",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 150,
+    "image": "cards/men-150.png",
+    "bio_ptr": 451389,
+    "field_id": "CD-0592",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 151,
+    "image": "cards/men-151.png",
+    "bio_ptr": 450329,
+    "field_id": "CD-1292",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 152,
+    "image": "cards/men-152.png",
+    "bio_ptr": 457511,
+    "field_id": "CD-1317",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 153,
+    "image": "cards/men-153.png",
+    "bio_ptr": 451049,
+    "field_id": "CD-1286",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 154,
+    "image": "cards/men-154.png",
+    "bio_ptr": 446701,
+    "field_id": "CD-1253",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 155,
+    "image": "cards/men-155.png",
+    "bio_ptr": 469617,
+    "field_id": "CD-1391",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 156,
+    "image": "cards/men-156.png",
+    "bio_ptr": 438843,
+    "field_id": "CD-1192",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 157,
+    "image": "cards/men-157.png",
+    "bio_ptr": 449046,
+    "field_id": "CD-1196",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 158,
+    "image": "cards/men-158.png",
+    "bio_ptr": 448776,
+    "field_id": "CD-1198",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 159,
+    "image": "cards/men-159.png",
+    "bio_ptr": 448653,
+    "field_id": "CD-1199",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 160,
+    "image": "cards/men-160.png",
+    "bio_ptr": 449898,
+    "field_id": "CD-1296",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 161,
+    "image": "cards/men-161.png",
+    "bio_ptr": 478369,
+    "field_id": "CD-1479",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 162,
+    "image": "cards/men-162.png",
+    "bio_ptr": 478506,
+    "field_id": "CD-1478",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 163,
+    "image": "cards/men-163.png",
+    "bio_ptr": 477653,
+    "field_id": "CD-1485",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 164,
+    "image": "cards/men-164.png",
+    "bio_ptr": 478913,
+    "field_id": "CD-1475",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 165,
+    "image": "cards/men-165.png",
+    "bio_ptr": 477881,
+    "field_id": "CD-1483",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 166,
+    "image": "cards/men-166.png",
+    "bio_ptr": 477527,
+    "field_id": "CD-1486",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 167,
+    "image": "cards/men-167.png",
+    "bio_ptr": 478114,
+    "field_id": "CD-1481",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 168,
+    "image": "cards/men-168.png",
+    "bio_ptr": 473245,
+    "field_id": "CD-1450",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 169,
+    "image": "cards/men-169.png",
+    "bio_ptr": 473895,
+    "field_id": "CD-1445",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 170,
+    "image": "cards/men-170.png",
+    "bio_ptr": 473754,
+    "field_id": "CD-1446",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 171,
+    "image": "cards/men-171.png",
+    "bio_ptr": 473613,
+    "field_id": "CD-1447",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 172,
+    "image": "cards/men-172.png",
+    "bio_ptr": 473144,
+    "field_id": "CD-1451",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 173,
+    "image": "cards/men-173.png",
+    "bio_ptr": 473346,
+    "field_id": "CD-1449",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 174,
+    "image": "cards/men-174.png",
+    "bio_ptr": 476247,
+    "field_id": "CD-1145",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 175,
+    "image": "cards/men-175.png",
+    "bio_ptr": 473969,
+    "field_id": "CD-1444",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 176,
+    "image": "cards/men-176.png",
+    "bio_ptr": 476150,
+    "field_id": "CD-1146",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 177,
+    "image": "cards/men-177.png",
+    "bio_ptr": 475257,
+    "field_id": "CD-1434",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 178,
+    "image": "cards/men-178.png",
+    "bio_ptr": 475384,
+    "field_id": "CD-1433",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 179,
+    "image": "cards/men-179.png",
+    "bio_ptr": 450794,
+    "field_id": "CD-1288",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 180,
+    "image": "cards/men-180.png",
+    "bio_ptr": 458693,
+    "field_id": "CD-1308",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 181,
+    "image": "cards/men-181.png",
+    "bio_ptr": 450916,
+    "field_id": "CD-1287",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 182,
+    "image": "cards/men-182.png",
+    "bio_ptr": 474093,
+    "field_id": "CD-1443",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 183,
+    "image": "cards/men-183.png",
+    "bio_ptr": 474222,
+    "field_id": "CD-1442",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 184,
+    "image": "cards/men-184.png",
+    "bio_ptr": 476361,
+    "field_id": "CD-1492",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 185,
+    "image": "cards/men-185.png",
+    "bio_ptr": 452391,
+    "field_id": "CD-1275",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 186,
+    "image": "cards/men-186.png",
+    "bio_ptr": 476011,
+    "field_id": "CD-1147",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 187,
+    "image": "cards/men-187.png",
+    "bio_ptr": 472370,
+    "field_id": "CD-1457",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 188,
+    "image": "cards/men-188.png",
+    "bio_ptr": 458807,
+    "field_id": "CD-1307",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 189,
+    "image": "cards/men-189.png",
+    "bio_ptr": 475509,
+    "field_id": "CD-1432",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 190,
+    "image": "cards/men-190.png",
+    "bio_ptr": 475806,
+    "field_id": "CD-1429",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 191,
+    "image": "cards/men-191.png",
+    "bio_ptr": 475740,
+    "field_id": "CD-1430",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 192,
+    "image": "cards/men-192.png",
+    "bio_ptr": 454546,
+    "field_id": "CD-1340",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 193,
+    "image": "cards/men-193.png",
+    "bio_ptr": 465223,
+    "field_id": "CD-1427",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 194,
+    "image": "cards/men-194.png",
+    "bio_ptr": 448278,
+    "field_id": "CD-1202",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 195,
+    "image": "cards/men-195.png",
+    "bio_ptr": 474488,
+    "field_id": "CD-1440",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 196,
+    "image": "cards/men-196.png",
+    "bio_ptr": 449302,
+    "field_id": "CD-1194",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 197,
+    "image": "cards/men-197.png",
+    "bio_ptr": 465849,
+    "field_id": "CD-1422",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 198,
+    "image": "cards/men-198.png",
+    "bio_ptr": 465752,
+    "field_id": "CD-1423",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 199,
+    "image": "cards/men-199.png",
+    "bio_ptr": 465484,
+    "field_id": "CD-1425",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 200,
+    "image": "cards/men-200.png",
+    "bio_ptr": 465625,
+    "field_id": "CD-1424",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 201,
+    "image": "cards/men-201.png",
+    "bio_ptr": 465973,
+    "field_id": "CD-1421",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 202,
+    "image": "cards/men-202.png",
+    "bio_ptr": 466205,
+    "field_id": "CD-1419",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 203,
+    "image": "cards/men-203.png",
+    "bio_ptr": 459556,
+    "field_id": "CD-1301",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 204,
+    "image": "cards/men-204.png",
+    "bio_ptr": 466420,
+    "field_id": "CD-1417",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 205,
+    "image": "cards/men-205.png",
+    "bio_ptr": 474591,
+    "field_id": "CD-1439",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 206,
+    "image": "cards/men-206.png",
+    "bio_ptr": 458564,
+    "field_id": "CD-1309",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 207,
+    "image": "cards/men-207.png",
+    "bio_ptr": 458432,
+    "field_id": "CD-1310",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 208,
+    "image": "cards/men-208.png",
+    "bio_ptr": 445577,
+    "field_id": "CD-1219",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 209,
+    "image": "cards/men-209.png",
+    "bio_ptr": 445329,
+    "field_id": "CD-1221",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 210,
+    "image": "cards/men-210.png",
+    "bio_ptr": 445449,
+    "field_id": "CD-1220",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 211,
+    "image": "cards/men-211.png",
+    "bio_ptr": 467148,
+    "field_id": "CD-1411",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 212,
+    "image": "cards/men-212.png",
+    "bio_ptr": 471717,
+    "field_id": "CD-1462",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 213,
+    "image": "cards/men-213.png",
+    "bio_ptr": 471318,
+    "field_id": "CD-1465",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 214,
+    "image": "cards/men-214.png",
+    "bio_ptr": 477345,
+    "field_id": "CD-1097",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 215,
+    "image": "cards/men-215.png",
+    "bio_ptr": 477396,
+    "field_id": "CD-1487",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 216,
+    "image": "cards/men-216.png",
+    "bio_ptr": 478010,
+    "field_id": "CD-1482",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 217,
+    "image": "cards/men-217.png",
+    "bio_ptr": 477742,
+    "field_id": "CD-1484",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 218,
+    "image": "cards/men-218.png",
+    "bio_ptr": 478774,
+    "field_id": "CD-1476",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 219,
+    "image": "cards/men-219.png",
+    "bio_ptr": 478639,
+    "field_id": "CD-1477",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 220,
+    "image": "cards/men-220.png",
+    "bio_ptr": 478247,
+    "field_id": "CD-1480",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 221,
+    "image": "cards/men-221.png",
+    "bio_ptr": 451558,
+    "field_id": "CD-1282",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 222,
+    "image": "cards/men-222.png",
+    "bio_ptr": 457637,
+    "field_id": "CD-1316",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 223,
+    "image": "cards/men-223.png",
+    "bio_ptr": 452013,
+    "field_id": "CD-1278",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 224,
+    "image": "cards/men-224.png",
+    "bio_ptr": 452530,
+    "field_id": "CD-1273",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 225,
+    "image": "cards/men-225.png",
+    "bio_ptr": 452649,
+    "field_id": "CD-1272",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 226,
+    "image": "cards/men-226.png",
+    "bio_ptr": 452778,
+    "field_id": "CD-1271",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 227,
+    "image": "cards/men-227.png",
+    "bio_ptr": 452871,
+    "field_id": "CD-1270",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 228,
+    "image": "cards/men-228.png",
+    "bio_ptr": 451754,
+    "field_id": "CD-1280",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 229,
+    "image": "cards/men-229.png",
+    "bio_ptr": 474349,
+    "field_id": "CD-1441",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 230,
+    "image": "cards/men-230.png",
+    "bio_ptr": 464616,
+    "field_id": "CD-1345",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 231,
+    "image": "cards/men-231.png",
+    "bio_ptr": 452271,
+    "field_id": "CD-1276",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 232,
+    "image": "cards/men-232.png",
+    "bio_ptr": 455563,
+    "field_id": "CD-1332",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 233,
+    "image": "cards/men-233.png",
+    "bio_ptr": 447405,
+    "field_id": "CD-0589",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 234,
+    "image": "cards/men-234.png",
+    "bio_ptr": 453383,
+    "field_id": "CD-1266",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 235,
+    "image": "cards/men-235.png",
+    "bio_ptr": 455959,
+    "field_id": "CD-0594",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 236,
+    "image": "cards/men-236.png",
+    "bio_ptr": 456461,
+    "field_id": "CD-1095",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 237,
+    "image": "cards/men-237.png",
+    "bio_ptr": 456510,
+    "field_id": "CD-1325",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 238,
+    "image": "cards/men-238.png",
+    "bio_ptr": 452511,
+    "field_id": "CD-1274",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 239,
+    "image": "cards/men-239.png",
+    "bio_ptr": 456143,
+    "field_id": "CD-1328",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 240,
+    "image": "cards/men-240.png",
+    "bio_ptr": 457759,
+    "field_id": "CD-1315",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 241,
+    "image": "cards/men-241.png",
+    "bio_ptr": 455443,
+    "field_id": "CD-1333",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 242,
+    "image": "cards/men-242.png",
+    "bio_ptr": 450528,
+    "field_id": "CD-1290",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 243,
+    "image": "cards/men-243.png",
+    "bio_ptr": 459321,
+    "field_id": "CD-1303",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 244,
+    "image": "cards/men-244.png",
+    "bio_ptr": 457884,
+    "field_id": "CD-1314",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 245,
+    "image": "cards/men-245.png",
+    "bio_ptr": 469746,
+    "field_id": "CD-1390",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 246,
+    "image": "cards/men-246.png",
+    "bio_ptr": 456638,
+    "field_id": "CD-1324",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 247,
+    "image": "cards/men-247.png",
+    "bio_ptr": 456760,
+    "field_id": "CD-1323",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 248,
+    "image": "cards/men-248.png",
+    "bio_ptr": 447143,
+    "field_id": "CD-1209",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 249,
+    "image": "cards/men-249.png",
+    "bio_ptr": 459446,
+    "field_id": "CD-1302",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 250,
+    "image": "cards/men-250.png",
+    "bio_ptr": 463477,
+    "field_id": "CD-1356",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 251,
+    "image": "cards/men-251.png",
+    "bio_ptr": 460516,
+    "field_id": "CD-1381",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 252,
+    "image": "cards/men-252.png",
+    "bio_ptr": 459685,
+    "field_id": "CD-1300",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 253,
+    "image": "cards/men-253.png",
+    "bio_ptr": 460121,
+    "field_id": "CD-1384",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 254,
+    "image": "cards/men-254.png",
+    "bio_ptr": 462966,
+    "field_id": "CD-1360",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 255,
+    "image": "cards/men-255.png",
+    "bio_ptr": 463097,
+    "field_id": "CD-1359",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 256,
+    "image": "cards/men-256.png",
+    "bio_ptr": 459936,
+    "field_id": "CD-1298",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 257,
+    "image": "cards/men-257.png",
+    "bio_ptr": 460969,
+    "field_id": "CD-1377",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 258,
+    "image": "cards/men-258.png",
+    "bio_ptr": 464235,
+    "field_id": "CD-1349",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 259,
+    "image": "cards/men-259.png",
+    "bio_ptr": 464108,
+    "field_id": "CD-1350",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 260,
+    "image": "cards/men-260.png",
+    "bio_ptr": 464554,
+    "field_id": "CD-1346",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 261,
+    "image": "cards/men-261.png",
+    "bio_ptr": 472104,
+    "field_id": "CD-1459",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 262,
+    "image": "cards/men-262.png",
+    "bio_ptr": 472237,
+    "field_id": "CD-1458",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 263,
+    "image": "cards/men-263.png",
+    "bio_ptr": 458150,
+    "field_id": "CD-1312",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 264,
+    "image": "cards/men-264.png",
+    "bio_ptr": 458293,
+    "field_id": "CD-1311",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 265,
+    "image": "cards/men-265.png",
+    "bio_ptr": 459814,
+    "field_id": "CD-1299",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 266,
+    "image": "cards/men-266.png",
+    "bio_ptr": 465134,
+    "field_id": "CD-1341",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 267,
+    "image": "cards/men-267.png",
+    "bio_ptr": 464284,
+    "field_id": "CD-1348",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 268,
+    "image": "cards/men-268.png",
+    "bio_ptr": 463985,
+    "field_id": "CD-1352",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 269,
+    "image": "cards/men-269.png",
+    "bio_ptr": 464048,
+    "field_id": "CD-1351",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 270,
+    "image": "cards/men-270.png",
+    "bio_ptr": 463713,
+    "field_id": "CD-1354",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 271,
+    "image": "cards/men-271.png",
+    "bio_ptr": 463213,
+    "field_id": "CD-1358",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 272,
+    "image": "cards/men-272.png",
+    "bio_ptr": 469872,
+    "field_id": "CD-1389",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 273,
+    "image": "cards/men-273.png",
+    "bio_ptr": 463338,
+    "field_id": "CD-1357",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 274,
+    "image": "cards/men-274.png",
+    "bio_ptr": 444262,
+    "field_id": "CD-1256",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 275,
+    "image": "cards/men-275.png",
+    "bio_ptr": 462847,
+    "field_id": "CD-1361",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 276,
+    "image": "cards/men-276.png",
+    "bio_ptr": 468918,
+    "field_id": "CD-1397",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 277,
+    "image": "cards/men-277.png",
+    "bio_ptr": 469055,
+    "field_id": "CD-1396",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 278,
+    "image": "cards/men-278.png",
+    "bio_ptr": 468829,
+    "field_id": "CD-1398",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 279,
+    "image": "cards/men-279.png",
+    "bio_ptr": 470669,
+    "field_id": "CD-1470",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 280,
+    "image": "cards/men-280.png",
+    "bio_ptr": 469190,
+    "field_id": "CD-1395",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 281,
+    "image": "cards/men-281.png",
+    "bio_ptr": 469431,
+    "field_id": "CD-1393",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 282,
+    "image": "cards/men-282.png",
+    "bio_ptr": 469296,
+    "field_id": "CD-1394",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 283,
+    "image": "cards/men-283.png",
+    "bio_ptr": 470929,
+    "field_id": "CD-1468",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 284,
+    "image": "cards/men-284.png",
+    "bio_ptr": 471064,
+    "field_id": "CD-1467",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 285,
+    "image": "cards/men-285.png",
+    "bio_ptr": 470346,
+    "field_id": "CD-1385",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 286,
+    "image": "cards/men-286.png",
+    "bio_ptr": 445704,
+    "field_id": "CD-1218",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 287,
+    "image": "cards/men-287.png",
+    "bio_ptr": 467518,
+    "field_id": "CD-0595",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 288,
+    "image": "cards/men-288.png",
+    "bio_ptr": 445974,
+    "field_id": "CD-1216",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 289,
+    "image": "cards/men-289.png",
+    "bio_ptr": 467385,
+    "field_id": "CD-1409",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 290,
+    "image": "cards/men-290.png",
+    "bio_ptr": 446587,
+    "field_id": "CD-0590",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 291,
+    "image": "cards/men-291.png",
+    "bio_ptr": 452148,
+    "field_id": "CD-1277",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 292,
+    "image": "cards/men-292.png",
+    "bio_ptr": 470000,
+    "field_id": "CD-1388",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 293,
+    "image": "cards/men-293.png",
+    "bio_ptr": 447955,
+    "field_id": "CD-1204",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 294,
+    "image": "cards/men-294.png",
+    "bio_ptr": 467767,
+    "field_id": "CD-1407",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 295,
+    "image": "cards/men-295.png",
+    "bio_ptr": 445061,
+    "field_id": "CD-1223",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 296,
+    "image": "cards/men-296.png",
+    "bio_ptr": 446451,
+    "field_id": "CD-1213",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 297,
+    "image": "cards/men-297.png",
+    "bio_ptr": 451436,
+    "field_id": "CD-1283",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 298,
+    "image": "cards/men-298.png",
+    "bio_ptr": 447036,
+    "field_id": "CD-1210",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 299,
+    "image": "cards/men-299.png",
+    "bio_ptr": 449170,
+    "field_id": "CD-1195",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 300,
+    "image": "cards/men-300.png",
+    "bio_ptr": 470401,
+    "field_id": "CD-1472",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 301,
+    "image": "cards/men-301.png",
+    "bio_ptr": 448911,
+    "field_id": "CD-1197",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 302,
+    "image": "cards/men-302.png",
+    "bio_ptr": 448137,
+    "field_id": "CD-1203",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 303,
+    "image": "cards/men-303.png",
+    "bio_ptr": 450667,
+    "field_id": "CD-1289",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 304,
+    "image": "cards/men-304.png",
+    "bio_ptr": 448512,
+    "field_id": "CD-1200",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 305,
+    "image": "cards/men-305.png",
+    "bio_ptr": 446113,
+    "field_id": "CD-1215",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 306,
+    "image": "cards/men-306.png",
+    "bio_ptr": 458013,
+    "field_id": "CD-1313",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 307,
+    "image": "cards/men-307.png",
+    "bio_ptr": 460834,
+    "field_id": "CD-1378",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 308,
+    "image": "cards/men-308.png",
+    "bio_ptr": 462467,
+    "field_id": "CD-1364",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 309,
+    "image": "cards/men-309.png",
+    "bio_ptr": 461992,
+    "field_id": "CD-1368",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 310,
+    "image": "cards/men-310.png",
+    "bio_ptr": 461874,
+    "field_id": "CD-1369",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 311,
+    "image": "cards/men-311.png",
+    "bio_ptr": 461217,
+    "field_id": "CD-1374",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 312,
+    "image": "cards/men-312.png",
+    "bio_ptr": 455335,
+    "field_id": "CD-1334",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 313,
+    "image": "cards/men-313.png",
+    "bio_ptr": 461476,
+    "field_id": "CD-1372",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 314,
+    "image": "cards/men-314.png",
+    "bio_ptr": 454681,
+    "field_id": "CD-1339",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 315,
+    "image": "cards/men-315.png",
+    "bio_ptr": 456037,
+    "field_id": "CD-1329",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 316,
+    "image": "cards/men-316.png",
+    "bio_ptr": 461747,
+    "field_id": "CD-1370",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 317,
+    "image": "cards/men-317.png",
+    "bio_ptr": 461342,
+    "field_id": "CD-1373",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 318,
+    "image": "cards/men-318.png",
+    "bio_ptr": 462214,
+    "field_id": "CD-1366",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 319,
+    "image": "cards/men-319.png",
+    "bio_ptr": 461092,
+    "field_id": "CD-1376",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 320,
+    "image": "cards/men-320.png",
+    "bio_ptr": 461609,
+    "field_id": "CD-1371",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 321,
+    "image": "cards/men-321.png",
+    "bio_ptr": 462085,
+    "field_id": "CD-1367",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 322,
+    "image": "cards/men-322.png",
+    "bio_ptr": 460756,
+    "field_id": "CD-1379",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 323,
+    "image": "cards/men-323.png",
+    "bio_ptr": 461122,
+    "field_id": "CD-1375",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 324,
+    "image": "cards/men-324.png",
+    "bio_ptr": 451680,
+    "field_id": "CD-1281",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 325,
+    "image": "cards/men-325.png",
+    "bio_ptr": 462332,
+    "field_id": "CD-1365",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 326,
+    "image": "cards/men-326.png",
+    "bio_ptr": 454488,
+    "field_id": "CD-0591",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 327,
+    "image": "cards/men-327.png",
+    "bio_ptr": 455210,
+    "field_id": "CD-1335",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 328,
+    "image": "cards/men-328.png",
+    "bio_ptr": 453753,
+    "field_id": "CD-1263",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 329,
+    "image": "cards/men-329.png",
+    "bio_ptr": 453620,
+    "field_id": "CD-1264",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 330,
+    "image": "cards/men-330.png",
+    "bio_ptr": 453257,
+    "field_id": "CD-1267",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 331,
+    "image": "cards/men-331.png",
+    "bio_ptr": 456273,
+    "field_id": "CD-1327",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 332,
+    "image": "cards/men-332.png",
+    "bio_ptr": 444802,
+    "field_id": "CD-1225",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 333,
+    "image": "cards/men-333.png",
+    "bio_ptr": 474724,
+    "field_id": "CD-1438",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 334,
+    "image": "cards/men-334.png",
+    "bio_ptr": 466291,
+    "field_id": "CD-1418",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 335,
+    "image": "cards/men-335.png",
+    "bio_ptr": 444524,
+    "field_id": "CD-1227",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 336,
+    "image": "cards/men-336.png",
+    "bio_ptr": 477250,
+    "field_id": "CD-1488",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 337,
+    "image": "cards/men-337.png",
+    "bio_ptr": 476498,
+    "field_id": "CD-1144",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 338,
+    "image": "cards/men-338.png",
+    "bio_ptr": 476772,
+    "field_id": "CD-1143",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 339,
+    "image": "cards/men-339.png",
+    "bio_ptr": 477185,
+    "field_id": "CD-1098",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 340,
+    "image": "cards/men-340.png",
+    "bio_ptr": 439311,
+    "field_id": "CD-1186",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "men",
+    "index": 341,
+    "image": "cards/men-341.png",
+    "bio_ptr": 470130,
+    "field_id": "CD-1387",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 0,
+    "image": "cards/children-000.png",
+    "bio_ptr": 486642,
+    "field_id": "CD-0586",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 1,
+    "image": "cards/children-001.png",
+    "bio_ptr": 486687,
+    "field_id": "CD-1511",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 2,
+    "image": "cards/children-002.png",
+    "bio_ptr": 486727,
+    "field_id": "CD-1510",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 3,
+    "image": "cards/children-003.png",
+    "bio_ptr": 486776,
+    "field_id": "CD-1518",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 4,
+    "image": "cards/children-004.png",
+    "bio_ptr": 486917,
+    "field_id": "CD-1517",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 5,
+    "image": "cards/children-005.png",
+    "bio_ptr": 487054,
+    "field_id": "CD-1516",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 6,
+    "image": "cards/children-006.png",
+    "bio_ptr": 487177,
+    "field_id": "CD-1509",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 7,
+    "image": "cards/children-007.png",
+    "bio_ptr": 487318,
+    "field_id": "CD-1515",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 8,
+    "image": "cards/children-008.png",
+    "bio_ptr": 487342,
+    "field_id": "CD-0750",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 9,
+    "image": "cards/children-009.png",
+    "bio_ptr": 487414,
+    "field_id": "CD-1508",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 10,
+    "image": "cards/children-010.png",
+    "bio_ptr": 487551,
+    "field_id": "CD-1507",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 11,
+    "image": "cards/children-011.png",
+    "bio_ptr": 487684,
+    "field_id": "CD-1514",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 12,
+    "image": "cards/children-012.png",
+    "bio_ptr": 487819,
+    "field_id": "CD-1506",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 13,
+    "image": "cards/children-013.png",
+    "bio_ptr": 487958,
+    "field_id": "CD-1505",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 14,
+    "image": "cards/children-014.png",
+    "bio_ptr": 488070,
+    "field_id": "CD-1504",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 15,
+    "image": "cards/children-015.png",
+    "bio_ptr": 488203,
+    "field_id": "CD-1503",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 16,
+    "image": "cards/children-016.png",
+    "bio_ptr": 488322,
+    "field_id": "CD-1513",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 17,
+    "image": "cards/children-017.png",
+    "bio_ptr": 488461,
+    "field_id": "CD-1502",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 18,
+    "image": "cards/children-018.png",
+    "bio_ptr": 488606,
+    "field_id": "CD-1172",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 19,
+    "image": "cards/children-019.png",
+    "bio_ptr": 488751,
+    "field_id": "CD-0585",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 20,
+    "image": "cards/children-020.png",
+    "bio_ptr": 488781,
+    "field_id": "CD-0584",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 21,
+    "image": "cards/children-021.png",
+    "bio_ptr": 488819,
+    "field_id": "CD-0583",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 22,
+    "image": "cards/children-022.png",
+    "bio_ptr": 488847,
+    "field_id": "CD-1501",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 23,
+    "image": "cards/children-023.png",
+    "bio_ptr": 488969,
+    "field_id": "CD-1171",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 24,
+    "image": "cards/children-024.png",
+    "bio_ptr": 489026,
+    "field_id": "CD-1170",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 25,
+    "image": "cards/children-025.png",
+    "bio_ptr": 489089,
+    "field_id": "CD-1500",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "children",
+    "index": 26,
+    "image": "cards/children-026.png",
+    "bio_ptr": 489226,
+    "field_id": "CD-1512",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 0,
+    "image": "cards/women-000.png",
+    "bio_ptr": 479300,
+    "field_id": "CD-1141",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 1,
+    "image": "cards/women-001.png",
+    "bio_ptr": 479460,
+    "field_id": "CD-0986",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 2,
+    "image": "cards/women-002.png",
+    "bio_ptr": 479443,
+    "field_id": "CD-1140",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 3,
+    "image": "cards/women-003.png",
+    "bio_ptr": 479517,
+    "field_id": "CD-1139",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 4,
+    "image": "cards/women-004.png",
+    "bio_ptr": 479424,
+    "field_id": "CD-1499",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 5,
+    "image": "cards/women-005.png",
+    "bio_ptr": 484946,
+    "field_id": "CD-1109",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 6,
+    "image": "cards/women-006.png",
+    "bio_ptr": 485069,
+    "field_id": "CD-1108",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 7,
+    "image": "cards/women-007.png",
+    "bio_ptr": 485193,
+    "field_id": "CD-1107",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 8,
+    "image": "cards/women-008.png",
+    "bio_ptr": 485697,
+    "field_id": "CD-1150",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 9,
+    "image": "cards/women-009.png",
+    "bio_ptr": 485444,
+    "field_id": "CD-1106",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 10,
+    "image": "cards/women-010.png",
+    "bio_ptr": 481560,
+    "field_id": "CD-1163",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 11,
+    "image": "cards/women-011.png",
+    "bio_ptr": 481679,
+    "field_id": "CD-1125",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 12,
+    "image": "cards/women-012.png",
+    "bio_ptr": 484069,
+    "field_id": "CD-1111",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 13,
+    "image": "cards/women-013.png",
+    "bio_ptr": 482598,
+    "field_id": "CD-1119",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 14,
+    "image": "cards/women-014.png",
+    "bio_ptr": 482636,
+    "field_id": "CD-1496",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 15,
+    "image": "cards/women-015.png",
+    "bio_ptr": 484200,
+    "field_id": "CD-0729",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 16,
+    "image": "cards/women-016.png",
+    "bio_ptr": 480334,
+    "field_id": "CD-1134",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 17,
+    "image": "cards/women-017.png",
+    "bio_ptr": 479671,
+    "field_id": "CD-1168",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 18,
+    "image": "cards/women-018.png",
+    "bio_ptr": 479553,
+    "field_id": "CD-1169",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 19,
+    "image": "cards/women-019.png",
+    "bio_ptr": 483491,
+    "field_id": "CD-1494",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 20,
+    "image": "cards/women-020.png",
+    "bio_ptr": 479799,
+    "field_id": "CD-1167",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 21,
+    "image": "cards/women-021.png",
+    "bio_ptr": 479930,
+    "field_id": "CD-1138",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 22,
+    "image": "cards/women-022.png",
+    "bio_ptr": 480049,
+    "field_id": "CD-1137",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 23,
+    "image": "cards/women-023.png",
+    "bio_ptr": 479534,
+    "field_id": "CD-1498",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 24,
+    "image": "cards/women-024.png",
+    "bio_ptr": 480845,
+    "field_id": "CD-1131",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 25,
+    "image": "cards/women-025.png",
+    "bio_ptr": 480980,
+    "field_id": "CD-1130",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 26,
+    "image": "cards/women-026.png",
+    "bio_ptr": 480995,
+    "field_id": "CD-1166",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 27,
+    "image": "cards/women-027.png",
+    "bio_ptr": 481120,
+    "field_id": "CD-1129",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 28,
+    "image": "cards/women-028.png",
+    "bio_ptr": 481497,
+    "field_id": "CD-1127",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 29,
+    "image": "cards/women-029.png",
+    "bio_ptr": 481700,
+    "field_id": "CD-1162",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 30,
+    "image": "cards/women-030.png",
+    "bio_ptr": 481824,
+    "field_id": "CD-1497",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 31,
+    "image": "cards/women-031.png",
+    "bio_ptr": 482070,
+    "field_id": "CD-1161",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 32,
+    "image": "cards/women-032.png",
+    "bio_ptr": 481541,
+    "field_id": "CD-1126",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 33,
+    "image": "cards/women-033.png",
+    "bio_ptr": 481262,
+    "field_id": "CD-1128",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 34,
+    "image": "cards/women-034.png",
+    "bio_ptr": 486544,
+    "field_id": "CD-0731",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 35,
+    "image": "cards/women-035.png",
+    "bio_ptr": 486601,
+    "field_id": "CD-1102",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 36,
+    "image": "cards/women-036.png",
+    "bio_ptr": 485951,
+    "field_id": "CD-1149",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 37,
+    "image": "cards/women-037.png",
+    "bio_ptr": 485816,
+    "field_id": "CD-1105",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 38,
+    "image": "cards/women-038.png",
+    "bio_ptr": 485326,
+    "field_id": "CD-1152",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 39,
+    "image": "cards/women-039.png",
+    "bio_ptr": 486154,
+    "field_id": "CD-1148",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 40,
+    "image": "cards/women-040.png",
+    "bio_ptr": 486077,
+    "field_id": "CD-0984",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 41,
+    "image": "cards/women-041.png",
+    "bio_ptr": 486130,
+    "field_id": "CD-1104",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 42,
+    "image": "cards/women-042.png",
+    "bio_ptr": 484501,
+    "field_id": "CD-0735",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 43,
+    "image": "cards/women-043.png",
+    "bio_ptr": 480718,
+    "field_id": "CD-0988",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 44,
+    "image": "cards/women-044.png",
+    "bio_ptr": 484931,
+    "field_id": "CD-1110",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 45,
+    "image": "cards/women-045.png",
+    "bio_ptr": 486625,
+    "field_id": "CD-1101",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 46,
+    "image": "cards/women-046.png",
+    "bio_ptr": 484808,
+    "field_id": "CD-1153",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 47,
+    "image": "cards/women-047.png",
+    "bio_ptr": 482381,
+    "field_id": "CD-1122",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 48,
+    "image": "cards/women-048.png",
+    "bio_ptr": 482505,
+    "field_id": "CD-1121",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 49,
+    "image": "cards/women-049.png",
+    "bio_ptr": 482193,
+    "field_id": "CD-1160",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 50,
+    "image": "cards/women-050.png",
+    "bio_ptr": 482317,
+    "field_id": "CD-1123",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 51,
+    "image": "cards/women-051.png",
+    "bio_ptr": 482617,
+    "field_id": "CD-1118",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 52,
+    "image": "cards/women-052.png",
+    "bio_ptr": 482763,
+    "field_id": "CD-1159",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 53,
+    "image": "cards/women-053.png",
+    "bio_ptr": 483302,
+    "field_id": "CD-1495",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 54,
+    "image": "cards/women-054.png",
+    "bio_ptr": 483476,
+    "field_id": "CD-1115",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 55,
+    "image": "cards/women-055.png",
+    "bio_ptr": 483427,
+    "field_id": "CD-0730",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 56,
+    "image": "cards/women-056.png",
+    "bio_ptr": 483633,
+    "field_id": "CD-1114",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 57,
+    "image": "cards/women-057.png",
+    "bio_ptr": 483652,
+    "field_id": "CD-0985",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 58,
+    "image": "cards/women-058.png",
+    "bio_ptr": 483510,
+    "field_id": "CD-1157",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 59,
+    "image": "cards/women-059.png",
+    "bio_ptr": 484236,
+    "field_id": "CD-1155",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 60,
+    "image": "cards/women-060.png",
+    "bio_ptr": 484366,
+    "field_id": "CD-0732",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 61,
+    "image": "cards/women-061.png",
+    "bio_ptr": 483062,
+    "field_id": "CD-1116",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 62,
+    "image": "cards/women-062.png",
+    "bio_ptr": 483184,
+    "field_id": "CD-1158",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 63,
+    "image": "cards/women-063.png",
+    "bio_ptr": 483955,
+    "field_id": "CD-1112",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 64,
+    "image": "cards/women-064.png",
+    "bio_ptr": 484677,
+    "field_id": "CD-1493",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 65,
+    "image": "cards/women-065.png",
+    "bio_ptr": 484552,
+    "field_id": "CD-1154",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 66,
+    "image": "cards/women-066.png",
+    "bio_ptr": 481945,
+    "field_id": "CD-1124",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 67,
+    "image": "cards/women-067.png",
+    "bio_ptr": 485573,
+    "field_id": "CD-1151",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 68,
+    "image": "cards/women-068.png",
+    "bio_ptr": 481378,
+    "field_id": "CD-1164",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 69,
+    "image": "cards/women-069.png",
+    "bio_ptr": 481137,
+    "field_id": "CD-1165",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 70,
+    "image": "cards/women-070.png",
+    "bio_ptr": 483828,
+    "field_id": "CD-1156",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 71,
+    "image": "cards/women-071.png",
+    "bio_ptr": 483707,
+    "field_id": "CD-1113",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 72,
+    "image": "cards/women-072.png",
+    "bio_ptr": 482942,
+    "field_id": "CD-1117",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 73,
+    "image": "cards/women-073.png",
+    "bio_ptr": 482889,
+    "field_id": "CD-0734",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 74,
+    "image": "cards/women-074.png",
+    "bio_ptr": 482522,
+    "field_id": "CD-1120",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 75,
+    "image": "cards/women-075.png",
+    "bio_ptr": 482543,
+    "field_id": "CD-0733",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 76,
+    "image": "cards/women-076.png",
+    "bio_ptr": 480194,
+    "field_id": "CD-1135",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 77,
+    "image": "cards/women-077.png",
+    "bio_ptr": 480349,
+    "field_id": "CD-0990",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 78,
+    "image": "cards/women-078.png",
+    "bio_ptr": 480588,
+    "field_id": "CD-1132",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 79,
+    "image": "cards/women-079.png",
+    "bio_ptr": 480467,
+    "field_id": "CD-1133",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 80,
+    "image": "cards/women-080.png",
+    "bio_ptr": 480209,
+    "field_id": "CD-0987",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 81,
+    "image": "cards/women-081.png",
+    "bio_ptr": 480175,
+    "field_id": "CD-1136",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 82,
+    "image": "cards/women-082.png",
+    "bio_ptr": 486287,
+    "field_id": "CD-0989",
+    "method": "native_catalogue_card"
+  },
+  {
+    "group": "women",
+    "index": 83,
+    "image": "cards/women-083.png",
+    "bio_ptr": 486418,
+    "field_id": "CD-1103",
+    "method": "native_catalogue_card"
+  }
+]

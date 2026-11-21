@@ -1,0 +1,4 @@
+PASS: Russian title pixels, relocated intro bank including subtitle, VRAM bounds
+PASS: 70-key Cyrillic name keyboard, shared display/input table and bounds
+PASS: IPS replay (2870 records), hashes, checksum, 1798 translations, relocations, both reference fonts, 66 permanent glyphs, compressed buttons
+PASS: 47 province labels, generator pointer tables, Osn season, single-question prompt

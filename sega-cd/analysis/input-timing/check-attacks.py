@@ -29,7 +29,8 @@ def run(tag, entry, args, patched, capture=False):
     s = bytearray(base)
     for name, a in [('SMAIN.PRG;1', 0xc000), ('HEX.PRG;1', 0x66000)]:
         f = next(x for x in v['files'] if x['path'] == name)
-        write(s, a, im[f['lba']*2048:f['lba']*2048+f['size']])
+        size = manifest['harem_success'].get('resized_files', {}).get(name, f['size'])
+        write(s, a, im[f['lba']*2048:f['lba']*2048+size])
     if not patched:
         for _, off, before, _ in patches(manifest['text_compositor']['attack_speed']):
             write(s, 0x66000+off, bytes.fromhex(before))

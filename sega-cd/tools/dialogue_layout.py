@@ -14,6 +14,17 @@ TEXTS = [dict(ru=name) for name in (*ROSTER_NAMES, SHORT_ROSTER_NAME, 'ёсих�
 
 
 def allocate(reserve, put, Code, pairs):
+    policy_format = reserve(6, 'policy_value_format')
+    put(policy_format, b'%-16s\0')
+    scout = Code()
+    scout.emit('0c020001'); scout.branch('66', 'native')
+    # The info menu composes a shared suffix. Scouting has its own complete
+    # two-line caption, so pass that table entry instead of the shared buffer.
+    scout.emit('2f79000591c20004')
+    scout.label('native'); scout.emit('4ef90001a7e8')
+    scout_code = scout.finish()
+    scout_prompt = reserve(len(scout_code), 'scout_prompt')
+    put(scout_prompt, scout_code)
     short_name = encode(SHORT_ROSTER_NAME, pairs) + b'\0'
     short_address = reserve(len(short_name), 'roster_short_name')
     put(short_address, short_name)
@@ -78,12 +89,32 @@ def allocate(reserve, put, Code, pairs):
                 background_bytes=3*NAME_COLUMNS*4, speech_pages=helper,
                 speech_pages_size=len(data), speech_native=native,
                 speech_lines=2, speech_page_buffer=128,
-                prisoner_frame=[16, 7, 14, 8], prisoner_columns=12,
-                roster_draw=roster_draw)
+                prisoner_frame=[14, 7, 16, 8], prisoner_columns=14,
+                roster_draw=roster_draw, policy_format=policy_format,
+                policy_columns=16, scout_prompt=scout_prompt,
+                character_card_y=17, action_cost_color=1)
 
 
 def patches(data):
     result = [
+        # Character cards must start below both expanded ruler/advisor plates.
+        # D2 selects the frame/text row; D4 selects the matching label/icon map.
+        (0xcea2, '7401', '7411'),
+        (0xcea6, '7409', '7411'),
+        (0xceb6, '380348c4', '78024e71'),
+        # Every pending action cost uses the native red palette index, even
+        # when there are enough action points to pay it.
+        (0xeb24, '4878000f', '48780001'),
+        (0xeb2a, '4878000e', '48780001'),
+        # Policy values have a whole second line before the icon menu.
+        (0x4b8d4, '100e0e11', '08080808'),
+        (0xf6e2, '000331fe', f'{0xc000+data["policy_format"]:08x}'),
+        (0x1c9d2, '4eb90001a7e8', '4eb9'+f'{0xc000+data["scout_prompt"]:08x}'),
+        # Merchant captions were assembled from a bare opening parenthesis.
+        (0x27150, '2800', '0000'),
+        # Alliance expiry is already identified by the advisor and country.
+        # Start an empty composition instead of prepending the ruler's name.
+        (0x12408, '2f2a00164eb90001a63a', '423900059ec84e714e71'),
         (0xb01e, '4eb900011034', '4eb9'+f'{0xc000+data["roster_draw"]:08x}'),
         # This prompt is a complete question; do not append generic "Хорошо?".
         (0x21b24, '00017460', '00017436'),
@@ -108,14 +139,14 @@ def patches(data):
         # the original intentional sharing with that hidden panel.
         (0x489de, '0016001f000c001500200029', '001a0027000c001900280035'),
         (0xec4a, '48780020', '48780028'),
-        # Descriptor 12 is 14x8; descriptor 7 is only 8x10. Use the same
-        # native descriptor for drawing and background save/restore.
-        (0x2398a, '48780008', '4878000c'),
-        (0x23992, '48780016', '48780010'),
-        (0x239ac, '48780017', '48780011'),
-        (0x239ba, '48780017', '48780011'),
-        (0x239f6, '48780006', '4878000c'),
-        (0x239fe, '48780017', '48780011'),
+        # Descriptor 4 is 16x8: full Russian choices plus a blank margin.
+        # Drawing, background restore and selection use matching dimensions.
+        (0x2398a, '48780008', '48780004'),
+        (0x23992, '48780016', '4878000e'),
+        (0x239ac, '48780017', '4878000f'),
+        (0x239ba, '48780017', '4878000f'),
+        (0x239f6, '48780006', '4878000e'),
+        (0x239fe, '48780017', '4878000f'),
         # Draw the full goods name at the left margin of the second speech line.
         (0x1a562, '4878000e', '48780008'),
         (0x1a91e, '4878000e', '48780008'),

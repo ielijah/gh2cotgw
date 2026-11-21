@@ -1,0 +1,1 @@
+PASS: 453 full card names (max 14 cells), 16-cell stress case, native VRAM allocation without wrap/overlap, frame fits

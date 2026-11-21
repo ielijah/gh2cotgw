@@ -1,0 +1,425 @@
+[
+  {
+    "platform": "CD",
+    "image": "ui/settings/cold.png",
+    "group": "settings",
+    "title": "cold",
+    "method": "native_fixture",
+    "frames": 1,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/other-off.png",
+    "group": "settings",
+    "title": "other-off",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/other-on.png",
+    "group": "settings",
+    "title": "other-on",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/legion-off.png",
+    "group": "settings",
+    "title": "legion-off",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/legion-on.png",
+    "group": "settings",
+    "title": "legion-on",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/ordo-off.png",
+    "group": "settings",
+    "title": "ordo-off",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/ordo-on.png",
+    "group": "settings",
+    "title": "ordo-on",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/cards-off.png",
+    "group": "settings",
+    "title": "cards-off",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/cards-on.png",
+    "group": "settings",
+    "title": "cards-on",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/menu.png",
+    "group": "settings",
+    "title": "menu",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/menu-cancel.png",
+    "group": "settings",
+    "title": "menu-cancel",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/menu-other.png",
+    "group": "settings",
+    "title": "menu-other",
+    "method": "native_fixture",
+    "frames": 600,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/menu-reopened.png",
+    "group": "settings",
+    "title": "menu-reopened",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/speed-0.png",
+    "group": "settings",
+    "title": "speed-0",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/speed-1.png",
+    "group": "settings",
+    "title": "speed-1",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/speed-2.png",
+    "group": "settings",
+    "title": "speed-2",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/speed-3.png",
+    "group": "settings",
+    "title": "speed-3",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/speed-short.png",
+    "group": "settings",
+    "title": "speed-short",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/speed-question.png",
+    "group": "settings",
+    "title": "speed-question",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/speed-saved.png",
+    "group": "settings",
+    "title": "speed-saved",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/settings/caption.png",
+    "group": "settings",
+    "title": "caption",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/children-limit/list-1.png",
+    "group": "children-limit",
+    "title": "list-1",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/children-limit/list-2.png",
+    "group": "children-limit",
+    "title": "list-2",
+    "method": "native_fixture",
+    "frames": 700,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/children-limit/list-3.png",
+    "group": "children-limit",
+    "title": "list-3",
+    "method": "native_fixture",
+    "frames": 700,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/children-limit/list-4.png",
+    "group": "children-limit",
+    "title": "list-4",
+    "method": "native_fixture",
+    "frames": 700,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/children-limit/list-back.png",
+    "group": "children-limit",
+    "title": "list-back",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/children-limit/choose-1.png",
+    "group": "children-limit",
+    "title": "choose-1",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/children-limit/choose-2.png",
+    "group": "children-limit",
+    "title": "choose-2",
+    "method": "native_fixture",
+    "frames": 700,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/children-limit/choose-3.png",
+    "group": "children-limit",
+    "title": "choose-3",
+    "method": "native_fixture",
+    "frames": 700,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/children-limit/choose-4.png",
+    "group": "children-limit",
+    "title": "choose-4",
+    "method": "native_fixture",
+    "frames": 700,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/children-limit/choose-last.png",
+    "group": "children-limit",
+    "title": "choose-last",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/children-limit/birth-question.png",
+    "group": "children-limit",
+    "title": "birth-question",
+    "method": "native_fixture",
+    "frames": 900,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/children-limit/birth-sixteenth.png",
+    "group": "children-limit",
+    "title": "birth-sixteenth",
+    "method": "native_fixture",
+    "frames": 1200,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/children-limit/birth-full.png",
+    "group": "children-limit",
+    "title": "birth-full",
+    "method": "native_fixture",
+    "frames": 900,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/turn-deployment/background.png",
+    "group": "turn-deployment",
+    "title": "background",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/turn-deployment/rate-2.png",
+    "group": "turn-deployment",
+    "title": "rate-2",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/turn-deployment/rate-10.png",
+    "group": "turn-deployment",
+    "title": "rate-10",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/turn-deployment/rate-12.png",
+    "group": "turn-deployment",
+    "title": "rate-12",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/turn-deployment/rate-25.png",
+    "group": "turn-deployment",
+    "title": "rate-25",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/turn-deployment/quantity.png",
+    "group": "turn-deployment",
+    "title": "quantity",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/turn-deployment/shipment.png",
+    "group": "turn-deployment",
+    "title": "shipment",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/turn-deployment/shipment-yes.png",
+    "group": "turn-deployment",
+    "title": "shipment-yes",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/turn-deployment/shipment-no.png",
+    "group": "turn-deployment",
+    "title": "shipment-no",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/turn-deployment/battle-background.png",
+    "group": "turn-deployment",
+    "title": "battle-background",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/turn-deployment/end-turn.png",
+    "group": "turn-deployment",
+    "title": "end-turn",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/turn-deployment/end-turn-yes.png",
+    "group": "turn-deployment",
+    "title": "end-turn-yes",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/turn-deployment/end-turn-no.png",
+    "group": "turn-deployment",
+    "title": "end-turn-no",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  }
+]

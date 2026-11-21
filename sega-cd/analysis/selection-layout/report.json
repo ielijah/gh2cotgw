@@ -1,0 +1,36 @@
+{
+  "iso_sha256": "72ceaf72a933b5a77e2f1621d3b73da1a7b077389913936c91394530b12fa3c6",
+  "review_frame": [
+    21,
+    7,
+    10,
+    12
+  ],
+  "roster_frame": [
+    10,
+    7,
+    20,
+    20
+  ],
+  "roster_names": [
+    "Хасар",
+    "Бельгутэй",
+    "Хачиун",
+    "Тэмэгэ",
+    "Джэлмэ",
+    "Чимбэ",
+    "Чилаун",
+    "Бильгэ-беки",
+    "Константин XII",
+    "Ваньянь Фусин"
+  ],
+  "checks": [
+    "review highlight round trip",
+    "review restores all descriptor widths and background",
+    "roster 14-character name and 10th entry",
+    "roster highlight round trip",
+    "selection and B cancellation restore exact background",
+    "character records preserved",
+    "native country header trims paired padding before comma"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "iso_sha256": "6ea2eb971d7c4db146ed7b57653157c5a400884e6eacac6a37d8dcac4beed5db",
+  "portraits": 31,
+  "indices": [
+    0,
+    1,
+    2,
+    3,
+    22,
+    24,
+    27,
+    40,
+    41,
+    42,
+    43,
+    151,
+    154,
+    166,
+    168,
+    181,
+    188,
+    190,
+    193,
+    197,
+    201,
+    209,
+    213,
+    214,
+    225,
+    230,
+    245,
+    254,
+    260,
+    269,
+    277
+  ],
+  "world_portraits": 53,
+  "overlay_reload_repopulates_cache": true,
+  "audio_silences_over_50ms": {
+    "control": [],
+    "native-read": [
+      {
+        "start": 3.0866,
+        "duration": 1.0522
+      }
+    ],
+    "cached-third": [],
+    "cached-generated": [],
+    "all-cached": [],
+    "world-all-cached": []
+  },
+  "portrait_pixels_identical": true,
+  "scope": "Production CUE, cold map, actual third portrait draws; baseline restores only the native portrait loader in a QA state."
+}

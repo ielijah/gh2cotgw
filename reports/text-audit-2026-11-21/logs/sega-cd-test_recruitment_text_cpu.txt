@@ -1,0 +1,1 @@
+PASS: 92 recruitment draw/cache/invalid-ID cases; 16 full names; native entry, registers and stack

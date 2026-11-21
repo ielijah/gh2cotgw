@@ -1,0 +1,1 @@
+PASS: all 84 native card hooks, matched inheritance pointers, balanced stack, restored registers/left margin; traits avoid body, portrait and frame tiles

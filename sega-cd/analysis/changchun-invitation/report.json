@@ -1,0 +1,15 @@
+{
+  "iso_sha256": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31",
+  "text": "Позовём Чанчуня узнать\nсекрет долголетия?",
+  "line_columns": [
+    22,
+    18
+  ],
+  "native_event_reference": "SMAIN.PRG;1:147A6",
+  "question": "question.png",
+  "answers": {
+    "yes": 1,
+    "no": 0
+  },
+  "background_restored_identically": true
+}

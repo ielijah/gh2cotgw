@@ -1,0 +1,8 @@
+
+Traceback (most recent call last):
+  File "C:\Users\ielij\Documents\ChatGPT\Genghis Khan II_ Clan of the Gray Wolf\sega-cd\tools\test_text_compositor.py", line 146, in <module>
+    check(root,(root/'disc'/inv['image']).read_bytes(),(root/'build/genchou-hishi-ru-experimental.iso').read_bytes(),base,manifest)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ielij\Documents\ChatGPT\Genghis Khan II_ Clan of the Gray Wolf\sega-cd\tools\test_text_compositor.py", line 58, in check
+    from single_letters import KEYS,code as single_code
+ModuleNotFoundError: No module named 'single_letters'

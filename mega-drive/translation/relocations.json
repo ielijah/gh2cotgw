@@ -2311,5 +2311,302 @@
     "references": [
       "036908"
     ]
+  },
+  {
+    "source_offset": "03B220",
+    "source": "Shall we fetch him and demand the Elixir?",
+    "ru": "Позовём Чанчуня узнать секрет долголетия?",
+    "target": "1060C0",
+    "references": [
+      "025516"
+    ]
+  },
+  {
+    "source_offset": "03BC1C",
+    "source": "shy",
+    "ru": "застенчивый",
+    "target": "131200",
+    "references": [
+      "04C2FE"
+    ]
+  },
+  {
+    "source_offset": "03D6EE",
+    "source": "Ord",
+    "ru": "Ордо",
+    "target": "131240",
+    "references": [
+      "0369C6"
+    ]
+  },
+  {
+    "source_offset": "03B02C",
+    "source": "sandstorm",
+    "ru": "песчаная буря",
+    "target": "131280",
+    "references": [
+      "04B7B0"
+    ]
+  },
+  {
+    "source_offset": "039BCA",
+    "source": "(Arms)",
+    "ru": "Вооружение",
+    "target": "134000",
+    "references": [
+      "04A254"
+    ]
+  },
+  {
+    "source_offset": "039BD2",
+    "source": "(Food)",
+    "ru": "Продовольствие",
+    "target": "134040",
+    "references": [
+      "04A250"
+    ]
+  },
+  {
+    "source_offset": "039BDA",
+    "source": "(Spice)",
+    "ru": "Пряности",
+    "target": "134080",
+    "references": [
+      "04A24C"
+    ]
+  },
+  {
+    "source_offset": "039BE2",
+    "source": "(Textiles)",
+    "ru": "Ткани",
+    "target": "1340C0",
+    "references": [
+      "04A248"
+    ]
+  },
+  {
+    "source_offset": "039BEE",
+    "source": "(Glass)",
+    "ru": "Стекло",
+    "target": "134100",
+    "references": [
+      "04A244"
+    ]
+  },
+  {
+    "source_offset": "039BF6",
+    "source": "(Ceramics)",
+    "ru": "Фарфор",
+    "target": "134140",
+    "references": [
+      "04A240"
+    ]
+  },
+  {
+    "source_offset": "039C02",
+    "source": "(Woodwork)",
+    "ru": "Изделия из дерева",
+    "target": "134180",
+    "references": [
+      "04A23C"
+    ]
+  },
+  {
+    "source_offset": "039C0E",
+    "source": "(Medicine)",
+    "ru": "Лекарства",
+    "target": "1341C0",
+    "references": [
+      "04A238"
+    ]
+  },
+  {
+    "source_offset": "039C1A",
+    "source": "(Jewelry)",
+    "ru": "Драгоценные металлы",
+    "target": "134200",
+    "references": [
+      "04A234"
+    ]
+  },
+  {
+    "source_offset": "039C24",
+    "source": "(Gems)",
+    "ru": "Драгоценности",
+    "target": "134240",
+    "references": [
+      "04A230"
+    ]
+  },
+  {
+    "source_offset": "039C2C",
+    "source": "(Silk)",
+    "ru": "Шёлк",
+    "target": "134280",
+    "references": [
+      "04A22C"
+    ]
+  },
+  {
+    "source_offset": "039C34",
+    "source": "(Fur)",
+    "ru": "Меха",
+    "target": "1342C0",
+    "references": [
+      "04A228"
+    ]
+  },
+  {
+    "source_offset": "039E8A",
+    "source": "Arms",
+    "ru": "Оружие",
+    "target": "134300",
+    "references": [
+      "04A54E"
+    ]
+  },
+  {
+    "source_offset": "039E90",
+    "source": "Food",
+    "ru": "Провиант",
+    "target": "134340",
+    "references": [
+      "04A54A"
+    ]
+  },
+  {
+    "source_offset": "03D0E2",
+    "source": "Food",
+    "ru": "Провиант",
+    "target": "134380",
+    "references": [
+      "033AFE"
+    ]
+  },
+  {
+    "source_offset": "039E96",
+    "source": "Spice",
+    "ru": "Пряности",
+    "target": "1343C0",
+    "references": [
+      "04A546"
+    ]
+  },
+  {
+    "source_offset": "039E9C",
+    "source": "Textiles",
+    "ru": "Ткани",
+    "target": "134400",
+    "references": [
+      "04A542"
+    ]
+  },
+  {
+    "source_offset": "039EA6",
+    "source": "Glass",
+    "ru": "Стекло",
+    "target": "134440",
+    "references": [
+      "04A53E"
+    ]
+  },
+  {
+    "source_offset": "039EAC",
+    "source": "Ceramics",
+    "ru": "Фарфор",
+    "target": "134480",
+    "references": [
+      "04A53A"
+    ]
+  },
+  {
+    "source_offset": "039EB6",
+    "source": "Woodwork",
+    "ru": "Дерево",
+    "target": "1344C0",
+    "references": [
+      "04A536"
+    ]
+  },
+  {
+    "source_offset": "039EC0",
+    "source": "Medicine",
+    "ru": "Лек-ва",
+    "target": "134500",
+    "references": [
+      "04A532"
+    ]
+  },
+  {
+    "source_offset": "039ECA",
+    "source": "Jewelry",
+    "ru": "Золото",
+    "target": "134540",
+    "references": [
+      "04A52E"
+    ]
+  },
+  {
+    "source_offset": "039ED2",
+    "source": "Gems",
+    "ru": "Самоцветы",
+    "target": "134580",
+    "references": [
+      "04A52A"
+    ]
+  },
+  {
+    "source_offset": "039ED8",
+    "source": "Silk",
+    "ru": "Шёлк",
+    "target": "1345C0",
+    "references": [
+      "04A526"
+    ]
+  },
+  {
+    "source_offset": "039EDE",
+    "source": "Fur",
+    "ru": "Меха",
+    "target": "134600",
+    "references": [
+      "04A522"
+    ]
+  },
+  {
+    "source_offset": "039F14",
+    "source": "Nomads",
+    "ru": "Кочевые",
+    "target": "134640",
+    "references": [
+      "04A576"
+    ]
+  },
+  {
+    "source_offset": "03C384",
+    "source": "Hire how many ",
+    "ru": "Сколько нанять ",
+    "target": "134680",
+    "references": [
+      "04C776"
+    ]
+  },
+  {
+    "source_offset": "03C3F6",
+    "source": " units?",
+    "ru": "?",
+    "target": "1346C0",
+    "references": [
+      "02DA92"
+    ]
+  },
+  {
+    "source_offset": "03C066",
+    "source": ": 1 unit costs ",
+    "ru": ": цена юнита ",
+    "target": "134700",
+    "references": [
+      "02BFC0"
+    ]
   }
 ]

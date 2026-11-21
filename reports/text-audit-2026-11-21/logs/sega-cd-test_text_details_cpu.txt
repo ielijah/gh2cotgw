@@ -1,0 +1,2 @@
+PASS: 126 name cases across copy/draw/printf, native comma, six supply values, food selector arguments and all three expedition menu branches; source, stack and registers preserved
+PASS: native five-screen text blocks, all five legion numbers, five prices in both paths, paired/single/ASCII tactical names and register/stack/source guards

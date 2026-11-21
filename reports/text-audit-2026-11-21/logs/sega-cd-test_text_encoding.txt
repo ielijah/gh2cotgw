@@ -1,0 +1,6 @@
+
+Traceback (most recent call last):
+  File "C:\Users\ielij\Documents\ChatGPT\Genghis Khan II_ Clan of the Gray Wolf\sega-cd\tools\test_text_encoding.py", line 35, in <module>
+    assert tokens==decimal_tokens(e['ja'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

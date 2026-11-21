@@ -1,0 +1,686 @@
+[
+  {
+    "platform": "CD",
+    "image": "ui/text-details/background.png",
+    "group": "text-details",
+    "title": "background",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/text-details/love.png",
+    "group": "text-details",
+    "title": "love",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/text-details/name.png",
+    "group": "text-details",
+    "title": "name",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/text-details/legion-1.png",
+    "group": "text-details",
+    "title": "legion-1",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/text-details/legion-5.png",
+    "group": "text-details",
+    "title": "legion-5",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/text-details/price.png",
+    "group": "text-details",
+    "title": "price",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/text-details/price-yes.png",
+    "group": "text-details",
+    "title": "price-yes",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/text-details/price-no.png",
+    "group": "text-details",
+    "title": "price-no",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/text-details/hud-short.png",
+    "group": "text-details",
+    "title": "hud-short",
+    "method": "native_fixture",
+    "frames": 180,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/text-details/hud-long.png",
+    "group": "text-details",
+    "title": "hud-long",
+    "method": "native_fixture",
+    "frames": 180,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/text-details/hud-return.png",
+    "group": "text-details",
+    "title": "hud-return",
+    "method": "native_fixture",
+    "frames": 180,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/text-details/hud-menu-hidden.png",
+    "group": "text-details",
+    "title": "hud-menu-hidden",
+    "method": "native_fixture",
+    "frames": 180,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/selection-layout/background.png",
+    "group": "selection-layout",
+    "title": "background",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/selection-layout/review-background.png",
+    "group": "selection-layout",
+    "title": "review-background",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/selection-layout/review.png",
+    "group": "selection-layout",
+    "title": "review",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/selection-layout/review-scenario.png",
+    "group": "selection-layout",
+    "title": "review-scenario",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/selection-layout/review-return.png",
+    "group": "selection-layout",
+    "title": "review-return",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/selection-layout/review-confirm.png",
+    "group": "selection-layout",
+    "title": "review-confirm",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/selection-layout/roster.png",
+    "group": "selection-layout",
+    "title": "roster",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/selection-layout/roster-long.png",
+    "group": "selection-layout",
+    "title": "roster-long",
+    "method": "native_fixture",
+    "frames": 800,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/selection-layout/roster-return.png",
+    "group": "selection-layout",
+    "title": "roster-return",
+    "method": "native_fixture",
+    "frames": 800,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/selection-layout/roster-next.png",
+    "group": "selection-layout",
+    "title": "roster-next",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/selection-layout/roster-last-confirm.png",
+    "group": "selection-layout",
+    "title": "roster-last-confirm",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/selection-layout/roster-cancel.png",
+    "group": "selection-layout",
+    "title": "roster-cancel",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/selection-layout/country-comma.png",
+    "group": "selection-layout",
+    "title": "country-comma",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-text/order.png",
+    "group": "campaign-text",
+    "title": "order",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-text/expedition.png",
+    "group": "campaign-text",
+    "title": "expedition",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-text/target.png",
+    "group": "campaign-text",
+    "title": "target",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-text/supply-intro.png",
+    "group": "campaign-text",
+    "title": "supply-intro",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-text/supply.png",
+    "group": "campaign-text",
+    "title": "supply",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-text/quantity.png",
+    "group": "campaign-text",
+    "title": "quantity",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-text/quantity-1200.png",
+    "group": "campaign-text",
+    "title": "quantity-1200",
+    "method": "native_fixture",
+    "frames": 600,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-text/quantity-cancel.png",
+    "group": "campaign-text",
+    "title": "quantity-cancel",
+    "method": "native_fixture",
+    "frames": 400,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-text/deployment.png",
+    "group": "campaign-text",
+    "title": "deployment",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-text/deployment-yes.png",
+    "group": "campaign-text",
+    "title": "deployment-yes",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-text/deployment-no.png",
+    "group": "campaign-text",
+    "title": "deployment-no",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-prompts/cold.png",
+    "group": "campaign-prompts",
+    "title": "cold",
+    "method": "native_fixture",
+    "frames": 1,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-prompts/other-battles.png",
+    "group": "campaign-prompts",
+    "title": "other-battles",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-prompts/legion-battles.png",
+    "group": "campaign-prompts",
+    "title": "legion-battles",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-prompts/gold.png",
+    "group": "campaign-prompts",
+    "title": "gold",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-prompts/provisions.png",
+    "group": "campaign-prompts",
+    "title": "provisions",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-prompts/ok.png",
+    "group": "campaign-prompts",
+    "title": "ok",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/campaign-prompts/march.png",
+    "group": "campaign-prompts",
+    "title": "march",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/battle-dialogs/background.png",
+    "group": "battle-dialogs",
+    "title": "background",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/battle-dialogs/prisoner-first.png",
+    "group": "battle-dialogs",
+    "title": "prisoner-first",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/battle-dialogs/prisoner-last.png",
+    "group": "battle-dialogs",
+    "title": "prisoner-last",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/battle-dialogs/prisoner-return.png",
+    "group": "battle-dialogs",
+    "title": "prisoner-return",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/battle-dialogs/prisoner-closed.png",
+    "group": "battle-dialogs",
+    "title": "prisoner-closed",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/battle-dialogs/composition.png",
+    "group": "battle-dialogs",
+    "title": "composition",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/battle-dialogs/retreat-failed.png",
+    "group": "battle-dialogs",
+    "title": "retreat-failed",
+    "method": "native_fixture",
+    "frames": 600,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/battle-dialogs/deployment-question.png",
+    "group": "battle-dialogs",
+    "title": "deployment-question",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/battle-dialogs/deployment-yes.png",
+    "group": "battle-dialogs",
+    "title": "deployment-yes",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/battle-dialogs/deployment-no.png",
+    "group": "battle-dialogs",
+    "title": "deployment-no",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/changchun-invitation/background.png",
+    "group": "changchun-invitation",
+    "title": "background",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/changchun-invitation/question.png",
+    "group": "changchun-invitation",
+    "title": "question",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/changchun-invitation/yes.png",
+    "group": "changchun-invitation",
+    "title": "yes",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/changchun-invitation/no.png",
+    "group": "changchun-invitation",
+    "title": "no",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/unit-00.png",
+    "group": "recruitment",
+    "title": "unit-00",
+    "method": "native_fixture",
+    "frames": 450,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/unit-01.png",
+    "group": "recruitment",
+    "title": "unit-01",
+    "method": "native_fixture",
+    "frames": 450,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/unit-02.png",
+    "group": "recruitment",
+    "title": "unit-02",
+    "method": "native_fixture",
+    "frames": 450,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/unit-03.png",
+    "group": "recruitment",
+    "title": "unit-03",
+    "method": "native_fixture",
+    "frames": 450,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/unit-04.png",
+    "group": "recruitment",
+    "title": "unit-04",
+    "method": "native_fixture",
+    "frames": 450,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/unit-05.png",
+    "group": "recruitment",
+    "title": "unit-05",
+    "method": "native_fixture",
+    "frames": 450,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/unit-06.png",
+    "group": "recruitment",
+    "title": "unit-06",
+    "method": "native_fixture",
+    "frames": 450,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/unit-07.png",
+    "group": "recruitment",
+    "title": "unit-07",
+    "method": "native_fixture",
+    "frames": 450,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/unit-08.png",
+    "group": "recruitment",
+    "title": "unit-08",
+    "method": "native_fixture",
+    "frames": 450,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/unit-09.png",
+    "group": "recruitment",
+    "title": "unit-09",
+    "method": "native_fixture",
+    "frames": 450,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/unit-10.png",
+    "group": "recruitment",
+    "title": "unit-10",
+    "method": "native_fixture",
+    "frames": 450,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/unit-11.png",
+    "group": "recruitment",
+    "title": "unit-11",
+    "method": "native_fixture",
+    "frames": 450,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/unit-12.png",
+    "group": "recruitment",
+    "title": "unit-12",
+    "method": "native_fixture",
+    "frames": 450,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/unit-13.png",
+    "group": "recruitment",
+    "title": "unit-13",
+    "method": "native_fixture",
+    "frames": 450,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/unit-14.png",
+    "group": "recruitment",
+    "title": "unit-14",
+    "method": "native_fixture",
+    "frames": 450,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/unit-15.png",
+    "group": "recruitment",
+    "title": "unit-15",
+    "method": "native_fixture",
+    "frames": 450,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/changed-to-14.png",
+    "group": "recruitment",
+    "title": "changed-to-14",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/cancelled.png",
+    "group": "recruitment",
+    "title": "cancelled",
+    "method": "native_fixture",
+    "frames": 300,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  },
+  {
+    "platform": "CD",
+    "image": "ui/recruitment/price.png",
+    "group": "recruitment",
+    "title": "price",
+    "method": "native_fixture",
+    "frames": 1200,
+    "hash": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31"
+  }
+]

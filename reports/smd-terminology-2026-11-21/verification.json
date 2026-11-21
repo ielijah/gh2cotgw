@@ -1,0 +1,15 @@
+{
+  "rom_sha256": "b472d4c64836a5f6b5e21f2256c2c7f7627860bd3f38d787b67165af87a8ae6b",
+  "checksum": "3728",
+  "reviewed_source_strings": 82,
+  "changed_source_strings": 52,
+  "cpu_cases": 170,
+  "interaction_checks": [
+    "province: long to short redraw; B returns; no province changes",
+    "merchant: long to short redraw; B returns; no province changes",
+    "buy-03: B returns",
+    "sell-03: B returns",
+    "gift-03: B returns"
+  ],
+  "scope": "Native selector fixtures; all 16 types, 12 goods, 4 merchants, 4 policies. User saves untouched."
+}

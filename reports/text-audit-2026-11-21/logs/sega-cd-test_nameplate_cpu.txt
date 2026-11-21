@@ -1,0 +1,1 @@
+PASS: 553 nameplate cases; actual 68000 draw/width helpers, native widths, source strings and stack preserved

@@ -1,0 +1,578 @@
+[
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Venetian)",
+    "before": "(Венец.)",
+    "after": "Венец."
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Islamic) ",
+    "before": "(Ислам.)",
+    "after": "Ислам."
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Chinese) ",
+    "before": "(Китай.)",
+    "after": "Китай."
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Uighur)  ",
+    "before": "(Уйгур.)",
+    "after": "Уйгур."
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Submit)  ",
+    "before": "(Покорн.)",
+    "after": "Покорн."
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Coexist) ",
+    "before": "(Мир) ",
+    "after": "Мир "
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Extort)  ",
+    "before": "(Дань)",
+    "after": "Дань"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Invade)  ",
+    "before": "(Поход)",
+    "after": "Поход"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Balanced)",
+    "before": "(Баланс)",
+    "after": "Баланс"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Arms)    ",
+    "before": "(Оружие)",
+    "after": "Оружие"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Quality) ",
+    "before": "(Кач-во)",
+    "after": "Кач-во"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Quantity)",
+    "before": "(Кол-во)",
+    "after": "Кол-во"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Defenses)",
+    "before": "(Защита)",
+    "after": "Защита"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Farming) ",
+    "before": "(Поля)",
+    "after": "Поля"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Economy) ",
+    "before": "(Торгов.)",
+    "after": "Торгов."
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Economic)",
+    "before": "(Хозяйст.)",
+    "after": "Хозяйст."
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Military)",
+    "before": "(Военный)",
+    "after": "Военный"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Domestic)",
+    "before": "(Внутрен.)",
+    "after": "Внутрен."
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Specialties)",
+    "before": "(Промыслы)",
+    "after": "Промыслы"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Children)   ",
+    "before": "(Дети)",
+    "after": "Дети"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Generals)   ",
+    "before": "(Полководцы)",
+    "after": "Полководцы"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Alliances)  ",
+    "before": "(Союзы)",
+    "after": "Союзы"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Troops)     ",
+    "before": "(Войска)",
+    "after": "Войска"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Advisor)    ",
+    "before": "(Советник)",
+    "after": "Советник"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Ruler)      ",
+    "before": "(Правитель)",
+    "after": "Правитель"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Nation Data)",
+    "before": "(О державе)",
+    "after": "О державе"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(slow)",
+    "before": "(тихо)",
+    "after": "тихо"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(medium)",
+    "before": "(средне)",
+    "after": "средне"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(fast)",
+    "before": "(быст)",
+    "after": "быст"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(very fast)",
+    "before": "(оч. быстр)",
+    "after": "оч. быстр"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Samurai)",
+    "before": "(Самураи)",
+    "after": "Самураи"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Knights)",
+    "before": "(Рыцари)",
+    "after": "Рыцари"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Mamelukes)",
+    "before": "(Мамлюки)",
+    "after": "Мамлюки"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Archers)",
+    "before": "(Лучники)",
+    "after": "Лучники"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Mongols)",
+    "before": "(Монголы)",
+    "after": "Монголы"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Lancers)",
+    "before": "(Уланы)",
+    "after": "Уланы"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Nomads)",
+    "before": "(Кочев.)",
+    "after": "Кочев."
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Catapult)",
+    "before": "(Катапул.)",
+    "after": "Катапул."
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Elephants)",
+    "before": "(Слоны)",
+    "after": "Слоны"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Crossbow)",
+    "before": "(Арбалеты)",
+    "after": "Арбалеты"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Longbow)",
+    "before": "(Дл. лук)",
+    "after": "Дл. лук"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Shortbow)",
+    "before": "(Кр. лук)",
+    "after": "Кр. лук"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Artillery)",
+    "before": "(Артиллер.)",
+    "after": "Артиллер."
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Pikemen)",
+    "before": "(Пики)",
+    "after": "Пики"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Heavy Inf)",
+    "before": "(Тяж. пех.)",
+    "after": "Тяж. пех."
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(Light Inf)",
+    "before": "(Лег. пех.)",
+    "after": "Лег. пех."
+  },
+  {
+    "file": "mega-drive\\translation\\batch-battle.json",
+    "original": "(No leader)",
+    "before": "(Без главы)",
+    "after": "Без главы"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-prompts.json",
+    "original": "Very well (scribble scribble)...",
+    "before": "Хорошо (что-то записывает)...",
+    "after": "Хорошо, запишу..."
+  },
+  {
+    "file": "mega-drive\\translation\\batch-state.json",
+    "original": "At the Kurultai (Great",
+    "before": "На курултае (великом",
+    "after": "На курултае великом"
+  },
+  {
+    "file": "mega-drive\\translation\\batch-state.json",
+    "original": "Conference), Temujin was",
+    "before": "собрании) Темучину",
+    "after": "собрании Темучину"
+  },
+  {
+    "file": "mega-drive\\translation\\reviewed.json",
+    "original": "(Y/N)?",
+    "before": "(Д/Н)?",
+    "after": "Д/Н?"
+  },
+  {
+    "file": "mega-drive\\translation\\reviewed.json",
+    "original": "(Arms)",
+    "before": "(Оруж)",
+    "after": "Оруж"
+  },
+  {
+    "file": "mega-drive\\translation\\reviewed.json",
+    "original": "(Food)",
+    "before": "(Еда)",
+    "after": "Еда"
+  },
+  {
+    "file": "mega-drive\\translation\\reviewed.json",
+    "original": "(Spice)",
+    "before": "(Прян)",
+    "after": "Прян"
+  },
+  {
+    "file": "mega-drive\\translation\\reviewed.json",
+    "original": "(Textiles)",
+    "before": "(Ткани)",
+    "after": "Ткани"
+  },
+  {
+    "file": "mega-drive\\translation\\reviewed.json",
+    "original": "(Glass)",
+    "before": "(Стек)",
+    "after": "Стек"
+  },
+  {
+    "file": "mega-drive\\translation\\reviewed.json",
+    "original": "(Ceramics)",
+    "before": "(Керамика)",
+    "after": "Керамика"
+  },
+  {
+    "file": "mega-drive\\translation\\reviewed.json",
+    "original": "(Woodwork)",
+    "before": "(Дерево)",
+    "after": "Дерево"
+  },
+  {
+    "file": "mega-drive\\translation\\reviewed.json",
+    "original": "(Medicine)",
+    "before": "(Лекар.)",
+    "after": "Лекар."
+  },
+  {
+    "file": "mega-drive\\translation\\reviewed.json",
+    "original": "(Jewelry)",
+    "before": "(Украш)",
+    "after": "Украш"
+  },
+  {
+    "file": "mega-drive\\translation\\reviewed.json",
+    "original": "(Gems)",
+    "before": "(Сам)",
+    "after": "Сам"
+  },
+  {
+    "file": "mega-drive\\translation\\reviewed.json",
+    "original": "(Silk)",
+    "before": "(Шелк)",
+    "after": "Шелк"
+  },
+  {
+    "file": "mega-drive\\translation\\reviewed.json",
+    "original": "(Fur)",
+    "before": "(Мех)",
+    "after": "Мех"
+  },
+  {
+    "file": "mega-drive/translation/geography.json",
+    "offset": "048DFF",
+    "before": "Внутр.Монголия",
+    "after": "Внутр. Монголия"
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "29A1A",
+    "before": " Вас полюбить?",
+    "after": ",\nполюблю ли я вас?"
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "1319C",
+    "before": "Дети: политики,\nполководцы.\nСоблазнить трудно.",
+    "after": "Соблазнить трудно."
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "13524",
+    "before": "Жена Гури в начале\nигры. Дети сильны\nв бою и харизме.",
+    "after": "Жена Гури в начале\nигры."
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "1335C",
+    "before": "Жена Бейбарса\nв начале игры.\nДети: воины и лидеры.",
+    "after": "Жена Бейбарса\nв начале игры."
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "12D38",
+    "before": "Жена Джамухи\nв начале игры.\nДети: бойцы, харизма.",
+    "after": "Жена Джамухи\nв начале игры."
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "12636",
+    "before": "Жена Таян-хана\nв начале игры.\nДети: политики, бойцы.",
+    "after": "Жена Таян-хана\nв начале игры."
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "1306A",
+    "before": "Жена Мухаммада\nсо старта игры.\nДети: лидеры, харизма.",
+    "after": "Жена Мухаммада\nсо старта игры."
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "140B8",
+    "before": "Жена Тогорил-хана\nв начале игры.\nДети: воины и лидеры.",
+    "after": "Жена Тогорил-хана\nв начале игры."
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "124E8",
+    "before": "Дети с харизмой.",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "124FC",
+    "before": "Дети: лидеры,\nхаризма.",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "1261C",
+    "before": "Дети: политики,\nбойцы.",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "12B1A",
+    "before": "Дети - лидеры.",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "130A4",
+    "before": "Дети сильны в бою.",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "13186",
+    "before": "Дети - лидеры.",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "134F8",
+    "before": "Дети сильны в бою.",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "1350E",
+    "before": "Дети сильны в бою.",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "1355C",
+    "before": "Дети: бойцы, харизма",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "13574",
+    "before": "Дети с харизмой.",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "135D0",
+    "before": "Жена Салах ад-Дина\nсо старта. Дети:\nполитики, лидеры\nс харизмой",
+    "after": "Жена Салах ад-Дина\nсо старта."
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "138DA",
+    "before": "Дети: бойцы, харизма",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "13950",
+    "before": "Дети сильны в бою.",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "13B06",
+    "before": "Дети - политики.",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "13BC2",
+    "before": "Дети - лидеры.",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "13D3A",
+    "before": "Дети - лидеры.",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "13D82",
+    "before": "Дети - лидеры.",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "13D98",
+    "before": "Дети сильны в бою.",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "140A4",
+    "before": "Дети с харизмой.",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "140F2",
+    "before": "Дети с харизмой.",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "1316E",
+    "before": "Дети: Полит, Хариз",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "1408C",
+    "before": "Дети: Полит, Хариз",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "14106",
+    "before": "Дети: Полит, Лидер",
+    "after": ""
+  },
+  {
+    "file": "sega-cd/translation/gameplay-dialogue.json",
+    "offset": "49D3A",
+    "before": "Внутр.Монголия",
+    "after": "Внутр. Монголия"
+  }
+]

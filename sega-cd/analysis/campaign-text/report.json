@@ -1,0 +1,25 @@
+{
+  "iso_sha256": "b69155220084ba99452837a9917eb6976242a6c1146fa03ae4d2c3bc49cb6439",
+  "screens": [
+    "order",
+    "expedition",
+    "target",
+    "supply",
+    "quantity",
+    "deployment"
+  ],
+  "checks": [
+    "native name copy and tactical prefix",
+    "native expedition composer",
+    "native full-supply calculation and quantity selector",
+    "quantity 1200 entered with real Up/Right/C buttons",
+    "B cancels with identical restored background",
+    "tactical deployment Yes/No returns 1/0"
+  ],
+  "food_frame": [
+    14,
+    7,
+    16,
+    8
+  ]
+}

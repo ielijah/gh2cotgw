@@ -1,0 +1,14 @@
+[
+  {
+    "platform": "CD",
+    "path": "sega-cd/build/genchou-hishi-ru-experimental.iso",
+    "sha256": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31",
+    "fields": 2939
+  },
+  {
+    "platform": "SMD",
+    "path": "mega-drive/build/genghis2-ru-experimental.gen",
+    "sha256": "173b6a51f317a705ff29bd65e9da9032e886ea15ea2af64b9d2d62080deec585",
+    "fields": 1798
+  }
+]

@@ -38,7 +38,7 @@ def validate(entry, source, files):
         assert 0x4f00<=off<0x522a
         load=0x66000;low,high=0x16cc2,0x16f22
     elif entry.get('kind') in ('interface_label','dialogue_fragment'):
-        assert file=='SMAIN.PRG;1' and (0x26f40<=off<0x2b100 or off in (0x4af4e,0x4ca46,0x4cd60,0x4d48c))
+        assert file=='SMAIN.PRG;1' and (0x26f40<=off<0x2b100 or off in (0x4af4e,0x4c7d8,0x4ca46,0x4cd60,0x4d48c))
         load=0xc000;low,high=0x4b000,0x4da00
     elif entry.get('kind')=='season':
         assert file=='SMAIN.PRG;1' and off in (0x26522,0x26526,0x2652a,0x2652e)
@@ -68,4 +68,23 @@ def apply(image,source,files,entries):
         for ref in entry['references']:
             address=files[ref['file']]['lba']*2048+int(ref['offset'],16)
             assert address not in seen;seen.add(address)
-            image[address:address+4]=struct.pack('>I',0xc000+entry['storage_offset'])
+            target = (0x66000+int(entry['overlay_storage_offset'],16)
+                      if 'overlay_storage_offset' in entry else 0xc000+entry['storage_offset'])
+            image[address:address+4]=struct.pack('>I',target)
+
+def copy_overlay_text(image, files, entries, applied):
+    """Keep a freshly loaded overlay's short prefix inside that same overlay."""
+    for entry in entries:
+        if 'overlay_storage_offset' not in entry: continue
+        if entry['file']=='HEX.PRG;1':
+            assert entry['offset'] in ('13C0A','14304','13AD2') and entry['overlay_encoding']=='single_letters'
+            continue # Written and checked by battle_overlay after code patches.
+        assert entry['kind']=='init_chronicle_prefix' and entry['file']=='INIT.PRG;1'
+        off=int(entry['overlay_storage_offset'],16)
+        owner=next(e for e in applied if e['file']==entry['file'] and e['offset']=='4BBA')
+        assert int(owner['offset'],16)+owner['translated_bytes']+1<=off
+        assert off+entry['storage_length']<=int(owner['offset'],16)+owner['original_bytes']+1
+        dst=files[entry['file']]['lba']*2048+off
+        src=files['SMAIN.PRG;1']['lba']*2048+entry['storage_offset']
+        assert not any(image[dst:dst+entry['storage_length']])
+        image[dst:dst+entry['storage_length']]=image[src:src+entry['storage_length']]

@@ -1,0 +1,1 @@
+PASS: 18 native resource reports; return address, arguments, guard, saved registers and stack intact

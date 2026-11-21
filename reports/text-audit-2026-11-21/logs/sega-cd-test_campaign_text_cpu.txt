@@ -1,0 +1,1 @@
+PASS: 126 name cases across copy/draw/printf, native comma, six supply values, food selector arguments and all three expedition menu branches; source, stack and registers preserved

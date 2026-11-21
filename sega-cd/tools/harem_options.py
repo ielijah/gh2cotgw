@@ -9,12 +9,15 @@ def portrait_icon():
  def box(x0,y0,x1,y1,color):
   for y in range(y0,y1):
    for x in range(x0,x1):p[y][x]=color
- box(0,0,32,1,15);box(0,0,1,16,15)
- box(0,15,32,16,1);box(31,0,32,16,1)
- box(12,3,25,15,1);box(13,4,24,14,10);box(14,5,23,13,9)
- box(7,1,22,14,1);box(8,2,21,13,10);box(9,3,20,12,1)
- box(13,4,17,5,15);box(12,5,18,8,14);box(13,8,17,9,14)
- box(14,9,16,10,14);box(12,10,18,11,10);box(10,11,20,12,10)
+ # Exact surround used by the adjacent native pictorial buttons: palette 9
+ # is the brown surround, A the dark inset, F the black recessed border.
+ box(0,0,1,16,15);box(0,15,32,16,15)
+ box(4,1,29,14,15);box(4,2,28,14,10)
+ # Two overlapping portrait cards stay completely inside that inset.
+ box(15,4,25,13,15);box(16,5,24,12,3)
+ box(8,3,20,13,15);box(9,4,19,12,14)
+ box(12,5,16,6,6);box(12,6,16,8,8);box(13,8,15,9,8)
+ box(11,9,17,10,2);box(10,10,18,12,2)
  raw=bytearray(256)
  for y in range(16):
   for x in range(0,32,2):raw[(y//8*4+x//8)*32+y%8*4+x%8//2]=(p[y][x]<<4)|p[y][x+1]

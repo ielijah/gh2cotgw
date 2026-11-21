@@ -32,7 +32,15 @@ while position < END:
     entry = entries[position]
     assert entry['ja'] == original, f'Source mismatch {position:X}'
     ru = entry['ru']
-    assert ru.strip() and not re.search(r'[\u3040-\u30ff\u3400-\u9fff\uff61-\uff9f]', ru)
+    assert not re.search(r'[\u3040-\u30ff\u3400-\u9fff\uff61-\uff9f]', ru)
+    # Trait-only wife entries are deliberately empty below the portrait.
+    # Their complete inheritance text is rendered by the independent trait block.
+    if not ru.strip():
+        assert entry.get('traits_only'), f'Unexplained empty biography {position:X}'
+        research=json.loads((ROOT/'analysis/women-biographies-research.json').read_text('utf8'))
+        wife=next(x for x in research if int(x['bio_offset'],16)==position)
+        assert wife['ja']==original and '産' in original
+        assert not re.sub(r'[^。｡]*産[^。｡]*[。｡]?','',original).strip()
     lines = ru.split('\n')
     assert len(lines) <= 7, f'Too many lines {position:X}'
     assert all((len(line) + 1) // 2 * 2 <= 22 for line in lines), f'Too wide {position:X}'

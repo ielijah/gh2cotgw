@@ -1,0 +1,14 @@
+{
+  "iso_sha256": "74ae917ea057bb51a5e85241f86d3ca946ce3cc1a208b23358f3ea5f6a57d884",
+  "source_save_sha256": "7bd270e6b5d5ab6e968851d92c5f54faf3caf1a6a0aa3c5fd0f5bb12a17e3f60",
+  "source_slot_modified": false,
+  "checks": [
+    "restored user slot: placement, tactical HUD, unit switching, movement and C confirmation",
+    "automatic control continues the battle for 10000 frames after confirmation",
+    "short quantity caption through native numeric input",
+    "shipment confirmation yes/no with identical restored background",
+    "framed strategic end-turn yes/no; all non-animated map/footer pixels restored",
+    "complete price index for 0.2, 1.0, 1.2 and 2.5"
+  ],
+  "repaired_state": "SaveState0-fixed.state"
+}

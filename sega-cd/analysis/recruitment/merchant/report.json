@@ -1,0 +1,8 @@
+{
+  "iso_sha256": "6ea2eb971d7c4db146ed7b57653157c5a400884e6eacac6a37d8dcac4beed5db",
+  "units": 16,
+  "verb": "Нанимать",
+  "changed_caption_identical": true,
+  "cancel_tested": true,
+  "scope": "Native merchant selector and input; QA-only cursor presets for all 16 IDs."
+}

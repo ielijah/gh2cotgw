@@ -1,0 +1,15 @@
+PASS: 461 relocated name/unit pointers, original fields retained, full strings in disjoint storage
+PASS: Russian title, subtitle and blinking prompt; relocated pointers and all five blink bounds
+PASS: Russian final caption in all five ending banks; native map, tile count and palette retained
+PASS: wider start-menu bounds, opening graphic ranges, parchment background and unchanged logo tiles
+PASS: all 453 biographies repacked, 14213 bytes spare; children retain matching pointers
+PASS: all 84 wives sorted in Russian groups; name, portrait and biography identities preserved
+PASS: 76 uncompressed generated cards; all 11 originals and their selection code retained; expanded ISO directory
+PASS: retained static font references, disjoint text slots and declared menu widths
+PASS: compositor dictionary, all tile pixels, 2256 pair-code boundaries, stack layout and static 68000 control flow
+PASS: allowed patch ranges, verified ISO directory extension and code outside verified renderer/menu patches, native font table, original Japanese glyphs outside declared substitutions, exact Cyrillic pixels, all source-track hashes
+PASS: 80 translated graphics, including 6 native harem labels and 2 two-line adaptations; all 175 other resources unchanged
+PASS: japanese-audio: 90 flat CUE files, package hashes, unchanged approved audio
+PASS: dub: 90 flat CUE files, package hashes, unchanged approved audio
+PASS: intro CD frames unchanged; PCM outside narration unchanged; no clipping or overlapping clauses
+PASS: resource-report stack buffers and saved-register offsets

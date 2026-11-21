@@ -19,6 +19,10 @@ assert source[base+TABLE:base+TABLE+COUNT*2]==image[base+TABLE:base+TABLE+COUNT*
 codes=struct.unpack('>2064H',source[base+TABLE:base+TABLE+COUNT*2])
 allowed=bytearray(len(image))
 compositor=manifest['text_compositor']
+from battle_overlay import verify as verify_battle_overlay, encode_local
+start,length=verify_battle_overlay(source,image,{f['path']:f for f in inventory['files']},compositor,manifest['battle_overlay'])
+allowed[start:start+length]=b'\1'*length
+assert manifest['harem_success']['resized_files']=={'HEX.PRG;1':manifest['battle_overlay']['size']}
 for region in compositor['storage']:
     start=base+region['offset'];length=region['length']
     assert FONT<=region['offset'] and region['offset']+length<=TABLE
@@ -63,10 +67,19 @@ from tactical_input import patches as tactical_input_patches
 from attack_speed import patches as attack_speed_patches
 from bottom_nameplate import patches as bottom_nameplate_patches
 from cd_music import patches as cd_music_patches
+from portrait_cache import patches as portrait_cache_patches
 from recruitment_text import patches as recruitment_text_patches
 from save_summary import patches as save_summary_patches
 from world_transition import patches as world_transition_patches
-for file,off,old,new in world_transition_patches()+tactical_input_patches(compositor['tactical_input'])+attack_speed_patches(compositor['attack_speed'])+bottom_nameplate_patches(compositor['bottom_nameplate'])+cd_music_patches(compositor['cd_music'])+recruitment_text_patches(compositor['recruitment_text'])+save_summary_patches(compositor['save_summary']):
+from children_limit import patches as children_patches, succession_patches
+from campaign_text import patches as campaign_patches
+from selection_layout import patches as selection_patches
+for file,off,old,new in selection_patches(compositor['selection_layout'])+campaign_patches(compositor['campaign_text'])+children_patches(compositor['children_limit'])+succession_patches(source,{f['path']:f for f in inventory['files']}):
+    a=next(f for f in inventory['files'] if f['path']==file)['lba']*2048+off
+    assert source[a:a+len(bytes.fromhex(old))]==bytes.fromhex(old)
+    assert image[a:a+len(bytes.fromhex(new))]==bytes.fromhex(new),(file,hex(off))
+    allowed[a:a+len(bytes.fromhex(new))]=b'\1'*len(bytes.fromhex(new))
+for file,off,old,new in world_transition_patches()+tactical_input_patches(compositor['tactical_input'])+attack_speed_patches(compositor['attack_speed'])+bottom_nameplate_patches(compositor['bottom_nameplate'])+cd_music_patches(compositor['cd_music'])+portrait_cache_patches(compositor['portrait_cache'])+recruitment_text_patches(compositor['recruitment_text'])+save_summary_patches(compositor['save_summary']):
     a=next(f for f in inventory['files'] if f['path']==file)['lba']*2048+off
     assert source[a:a+len(bytes.fromhex(old))]==bytes.fromhex(old)
     assert image[a:a+len(bytes.fromhex(new))]==bytes.fromhex(new)
@@ -139,7 +152,7 @@ for entry in compositor.get('relocated_texts',[]):
         assert 0x4f00<=off<0x522a
         load=0x66000;low,high=0x16cc2,0x16f22
     elif entry.get('kind') in ('interface_label','dialogue_fragment'):
-        assert entry['file']=='SMAIN.PRG;1' and (0x26f40<=off<0x2b100 or off in (0x4af4e,0x4ca46,0x4cd60,0x4d48c))
+        assert entry['file']=='SMAIN.PRG;1' and (0x26f40<=off<0x2b100 or off in (0x4af4e,0x4c7d8,0x4ca46,0x4cd60,0x4d48c))
         load=0xc000;low,high=0x4b000,0x4da00
     elif entry.get('kind')=='season':
         assert entry['file']=='SMAIN.PRG;1' and off in (0x26522,0x26526,0x2652a,0x2652e)
@@ -184,7 +197,23 @@ for entry in compositor.get('relocated_texts',[]):
         if ref['file']=='INIT.PRG;1' and 0x16dc2<=ptr<0x16f12:
             old_index=(ptr-0x16dc2)//4
             target=origin+0x16dc2+manifest['catalog_index']['wives']['order'].index(old_index)*4
-        assert image[target:target+4]==struct.pack('>I',0xc000+dest)
+        expected_pointer=0xc000+dest
+        if 'overlay_storage_offset' in entry:
+            local=int(entry['overlay_storage_offset'],16)
+            if entry['file']=='HEX.PRG;1':
+                assert entry['offset'] in ('13C0A','14304','13AD2') and entry['overlay_encoding']=='single_letters'
+                local_text=encode_local(entry['ru'])
+                assert entry['overlay_storage_length']==len(local_text)
+                assert 0x15516<=local<local+len(local_text)<=manifest['battle_overlay']['size']
+                assert image[origin+local:origin+local+len(local_text)]==local_text
+            else:
+                assert entry['kind']=='init_chronicle_prefix' and local==0x4bf6
+                owner=next(e for e in manifest['applied'] if e['file']==entry['file'] and e['offset']=='4BBA')
+                assert 0x4bba+owner['translated_bytes']+1<=local
+                assert local+len(encoded)<=0x4bba+owner['original_bytes']+1
+                assert image[origin+local:origin+local+len(encoded)]==encoded
+            expected_pointer=0x66000+local
+        assert image[target:target+4]==struct.pack('>I',expected_pointer)
         allowed[address:address+4]=b'\1'*4
 text_spans=sorted((e['storage_offset'],e['storage_offset']+e['storage_length']) for e in compositor['relocated_texts'])
 assert all(a[1]<=b[0] for a,b in zip(text_spans,text_spans[1:])), 'Packed text records overlap'
@@ -365,7 +394,7 @@ for entry in manifest['applied']:
     encoded=[]
     formatted=entry.get('native_decimal_format',False)
     if formatted:
-        assert re.findall(r'%[0-9]*d',entry['ja'])==re.findall(r'%[0-9]*d',entry['ru'])
+        assert len(re.findall(r'%[0-9]*d',entry['ja']))==len(re.findall(r'%[0-9]*d',entry['ru']))
         assert '%' not in re.sub(r'%[0-9]*d','',entry['ru'])
     for line in entry['ru'].split('\n'):
         parts=[]
@@ -407,12 +436,33 @@ for ch,index in {',':0xe8,'?':0xee,'!':0xe1,'.':0x06,':':0xe9,';':0xea,
                  '(':0x01,')':0x02,'/':0x07,'-':0x05,'C':0x14,'I':0x1a,'V':0x27,'X':0x29,
                  **{str(n):0x08+n for n in range(10)}}.items():
     rows[ch]=source[base+0x36490+index*16:base+0x36490+(index+1)*16]
+from font_symbols import ROWS as SYMBOL_ROWS
+rows.update(SYMBOL_ROWS)
 changed_codes={codes[(offset-FONT)//32]
                for region in compositor['storage']
                for offset in range(region['offset'],region['offset']+region['length'],32)}
 # Independently check that repurposed codes have no static references in
 # retained program bytes. Also reject overlapping text patches.
 programs=[]
+# Independently verify every reference before excluding a relocated source
+# string from the glyph liveness scan. References into suffixes count too.
+from collections import defaultdict
+pointer_uses=defaultdict(set)
+for item in inventory['files']:
+    if not item['path'].endswith('.PRG;1'):continue
+    origin=item['lba']*2048;blob=source[origin:origin+item['size']]
+    for pos in range(0,len(blob)-3,2):
+        # Native font pixels and glyph codes are data, not text pointers.
+        if item['path']=='SMAIN.PRG;1' and 0x36490<=pos<TABLE+COUNT*2:continue
+        pointer_uses[int.from_bytes(blob[pos:pos+4],'big')].add((item['path'],pos))
+dead_fields=[]
+for entry in compositor['relocated_texts']:
+    load=0xc000 if entry['file']=='SMAIN.PRG;1' else 0x66000
+    start=int(entry['offset'],16);size=len(entry['ja'].encode('shift_jis'))+1
+    known={(ref['file'],int(ref['offset'],16)) for ref in entry['references']}
+    actual={ref for address in range(load+start,load+start+size-1)
+            for ref in pointer_uses.get(address,()) if load==0xc000 or ref[0]==entry['file']}
+    if actual<=known:dead_fields.append((entry['file'],start,size))
 for item in inventory['files']:
     if not item['path'].endswith('.PRG;1'): continue
     origin=item['lba']*2048
@@ -447,6 +497,8 @@ for item in inventory['files']:
     spans.sort()
     assert all(a[1]<=b[0] for a,b in zip(spans,spans[1:])),item['path']
     for start,end in spans: program[start:end]=bytes(end-start)
+    for owner,start,size in dead_fields:
+        if owner==item['path']:program[start:start+size]=bytes(size)
     if item['path']=='SMAIN.PRG;1': program[0x36490:TABLE+COUNT*2]=bytes(TABLE+COUNT*2-0x36490)
     programs.append(program)
 retained=b''.join(programs)

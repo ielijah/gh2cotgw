@@ -1,0 +1,6 @@
+
+Traceback (most recent call last):
+  File "C:\Users\ielij\Documents\ChatGPT\Genghis Khan II_ Clan of the Gray Wolf\sega-cd\tools\test_dialogue_layout_cpu.py", line 91, in <module>
+    assert all(len(p.split(b'\n'))<=2 and all(len(t)<=22 for t in decode(p).split('\n')) for p in pages),(name,[decode(p) for p in pages])
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('price', ['1071 золота, ок?Хорошо? '])

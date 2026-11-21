@@ -1,0 +1,20 @@
+{
+  "iso_sha256": "27dd3613d584349d2a0fec4958d3a6000a01486f0797e2ac0171f871b427747d",
+  "children_per_family": 16,
+  "checks": [
+    "cold boot",
+    "four list pages",
+    "B cancellation",
+    "C chooses child 16",
+    "native birth of child 16",
+    "native birth stops at 16",
+    "other family unchanged",
+    "BRAM file created",
+    "both families restored exactly",
+    "overwrite preview preserves live family",
+    "BRAM overwrite readback restores all 32 children"
+  ],
+  "save_blocks": 125,
+  "emulator": "Genesis Plus GX",
+  "backup_cartridge": "128k"
+}

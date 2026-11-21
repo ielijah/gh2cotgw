@@ -1,0 +1,30 @@
+[
+  {
+    "script": "text-details/check.py",
+    "status": "pass"
+  },
+  {
+    "script": "selection-layout/check.py",
+    "status": "pass"
+  },
+  {
+    "script": "campaign-text/check.py",
+    "status": "pass"
+  },
+  {
+    "script": "campaign-prompts/check.py",
+    "status": "pass"
+  },
+  {
+    "script": "battle-dialogs/check.py",
+    "status": "pass"
+  },
+  {
+    "script": "changchun-invitation/check.py",
+    "status": "pass"
+  },
+  {
+    "script": "recruitment/check_merchant.py",
+    "status": "pass"
+  }
+]

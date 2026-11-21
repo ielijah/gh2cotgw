@@ -1,0 +1,1 @@
+PASS: 6 title copies; complete strings, guard bytes and stack; no SMAIN code dependency

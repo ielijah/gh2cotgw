@@ -1,0 +1,1 @@
+PASS: expanded city/season/shogunate banks, all chronicle seasons with maximum names, boy/girl birth and maternal-death message composition

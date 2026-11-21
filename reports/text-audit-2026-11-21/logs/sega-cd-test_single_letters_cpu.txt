@@ -1,0 +1,2 @@
+PASS: 68000 execution: all 66 single-letter widths and bitmaps; mixed names; native seven-letter byte limit and ten-cell display limit
+PASS: all 66 single letters upload exactly two native VRAM tiles; full 90-key keyboard fits the original tile window

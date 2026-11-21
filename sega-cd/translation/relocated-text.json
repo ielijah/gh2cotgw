@@ -2563,7 +2563,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "28070",
     "ja": "移動量",
-    "ru": "Количество",
+    "ru": "Кол-во",
     "kind": "interface_label",
     "max_columns": 10,
     "max_lines": 1,
@@ -2572,6 +2572,23 @@
         "file": "SMAIN.PRG;1",
         "offset": "16CC0",
         "before": "00034070"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4C7D8",
+    "ja": "輸送ﾉ指示ﾊ\nｺﾚﾃﾞ",
+    "ru": "Отправить посылку?",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 2,
+    "native_stream": true,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "16CF6",
+        "before": "000587d8"
       }
     ]
   },
@@ -2659,17 +2676,18 @@
     "file": "SMAIN.PRG;1",
     "offset": "297F8",
     "ja": "食糧",
-    "ru": "Пища: ",
-    "kind": "interface_label",
-    "max_columns": 10,
-    "max_lines": 1,
+    "ru": "Для полного снабжения\n",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 2,
     "references": [
       {
         "file": "SMAIN.PRG;1",
         "offset": "21432",
         "before": "000357f8"
       }
-    ]
+    ],
+    "native_stream": true
   },
   {
     "file": "SMAIN.PRG;1",
@@ -2851,7 +2869,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27850",
     "ja": "ｶﾞ伝ｴﾃｷﾏｼﾀ",
-    "ru": "\nТаково послание",
+    "ru": "",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -4083,7 +4101,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2714A",
     "ja": "商人)",
-    "ru": "Купец)",
+    "ru": " купец",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -4339,7 +4357,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2894C",
     "ja": "ﾃﾞｽｶﾞ\n",
-    "ru": "\n",
+    "ru": " золота, ок?",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -4349,7 +4367,8 @@
         "offset": "1A6F4",
         "before": "0003494c"
       }
-    ]
+    ],
+    "native_stream": true
   },
   {
     "file": "SMAIN.PRG;1",
@@ -4387,7 +4406,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "289F0",
     "ja": "ﾃﾞｽｶﾞ\n",
-    "ru": "\n",
+    "ru": " золота, ок?",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -4397,7 +4416,8 @@
         "offset": "1AAB0",
         "before": "000349f0"
       }
-    ]
+    ],
+    "native_stream": true
   },
   {
     "file": "SMAIN.PRG;1",
@@ -4467,7 +4487,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "28A9A",
     "ja": "1部隊ﾆﾂｷ\n金ｶﾞ",
-    "ru": "Цена за отряд: ",
+    "ru": "Цена за отряд:\n",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -4659,7 +4679,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "29280",
     "ja": "様ﾆ貢物ｦ贈ﾗﾚﾖ",
-    "ru": "\nПришлите дань!",
+    "ru": "\nТребует дань!",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -5107,7 +5127,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2ACB4",
     "ja": "\n(空ｷ ",
-    "ru": "\n(Своб ",
+    "ru": "\nСвободно: ",
     "kind": "dialogue_fragment",
     "max_columns": 22,
     "max_lines": 4,
@@ -5509,6 +5529,7 @@
     "ja": "翌",
     "ru": "К весне ",
     "kind": "init_chronicle_prefix",
+    "overlay_storage_offset": "4BF6",
     "max_columns": 10,
     "max_lines": 1,
     "references": [
@@ -6036,7 +6057,7 @@
     "file": "HEX.PRG;1",
     "offset": "13AD2",
     "ja": "命令ｦ終了ｼ",
-    "ru": "Закончить приказы",
+    "ru": "\nЗавершить ход",
     "kind": "battle_dialogue",
     "max_columns": 22,
     "max_lines": 4,
@@ -6053,7 +6074,7 @@
     "file": "HEX.PRG;1",
     "offset": "13C0A",
     "ja": "\nｺﾞ自分ﾃﾞ\n軍団配置ﾅｻｲ",
-    "ru": "\nРасставьте\nлегионы сами",
+    "ru": "\nРасставите легионы\nсамостоятельно",
     "kind": "battle_dialogue",
     "max_columns": 22,
     "max_lines": 4,
@@ -7204,6 +7225,217 @@
         "file": "SMAIN.PRG;1",
         "offset": "4CBA6",
         "before": "000344fe"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2725C",
+    "ja": "(領主)",
+    "ru": "Правитель",
+    "kind": "interface_label",
+    "max_columns": 10,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4B964",
+        "before": "0003325c"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27288",
+    "ja": "(領主)",
+    "ru": "Правитель",
+    "kind": "interface_label",
+    "max_columns": 10,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4B984",
+        "before": "00033288"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "28C24",
+    "ja": "他国ﾉ様子",
+    "ru": "Разведка чужой\nтерритории",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4D1C2",
+        "before": "00034c24"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27156",
+    "ja": "(従順)",
+    "ru": "Покорность",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4B8D0",
+        "before": "00033156"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2715E",
+    "ja": "(対等)",
+    "ru": "Равенство",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4B8CC",
+        "before": "0003315e"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2716E",
+    "ja": "(侵略)",
+    "ru": "Агрессия",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4B8C4",
+        "before": "0003316e"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27238",
+    "ja": "(将軍)",
+    "ru": "Генералы",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4B974",
+        "before": "00033238"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27F38",
+    "ja": "主ﾆ何ﾆ投資ｻｾﾏｽｶ ",
+    "ru": "Цель вложений   \n",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "4C53C",
+        "before": "00033f38"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "297DA",
+    "ja": "兵糧",
+    "ru": "Продовольствие",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "native_stream": true,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "2146A",
+        "before": "000357da"
+      }
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "14304",
+    "ja": "\n自分ﾃﾞ部隊ｦ\n配置ｼﾏｽｶ",
+    "ru": "\nРасставите легионы\nсамостоятельно?",
+    "kind": "battle_dialogue",
+    "max_columns": 22,
+    "max_lines": 4,
+    "native_stream": true,
+    "references": [
+      {
+        "file": "HEX.PRG;1",
+        "offset": "F1CA",
+        "before": "0007a304"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "297CE",
+    "ja": "第",
+    "ru": "Сформируйте\nлегион №",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 4,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "211F6",
+        "before": "000357ce"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27C02",
+    "ja": "長春真人ｦｺﾉ地ﾆ招ｲﾃ\n秘薬ｦ求ﾒﾃﾊｲｶｶﾞﾃﾞｼｮｳｶ",
+    "ru": "Позовём Чанчуня узнать\nсекрет долголетия?",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 2,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "147A6",
+        "before": "00033c02"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "29A1A",
+    "ja": "……\nｱﾅﾀﾉｺﾄｦ愛ｾﾙｶｼﾗ",
+    "ru": ",\nполюблю ли я вас?",
+    "kind": "dialogue_fragment",
+    "max_columns": 22,
+    "max_lines": 2,
+    "native_stream": true,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "2361E",
+        "before": "00035a1a"
       }
     ]
   }

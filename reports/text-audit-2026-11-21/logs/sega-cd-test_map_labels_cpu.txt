@@ -1,0 +1,5 @@
+PASS province-only footer; hidden country: Монголы
+PASS province-only footer; hidden country: Империя монголов
+PASS province-only footer; hidden country: Свящ Рим империя
+PASS province-only footer; hidden country: Киевская Русь
+PASS province-only footer; hidden country: МоМоМоМоМоМоМоМоМоМоМоМоМоМоМоМо

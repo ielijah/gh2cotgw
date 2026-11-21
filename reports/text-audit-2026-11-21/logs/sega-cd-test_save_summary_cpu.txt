@@ -1,0 +1,1 @@
+PASS: 342 native save-caption/list cases; three formatters, all seasons, both lists/pages, empty/unavailable slots, BRAM failures, widths, buffers/registers/stack and unchanged live game

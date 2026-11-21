@@ -1,0 +1,3 @@
+PASS: 0..16 children, hard stop at 16, every freed slot reused, both families isolated; all fields round-trip, corrupt and legacy saves, cancel restore, annual events
+PASS: sixteen sons/daughters selected without stack damage; sixteenth successor, isolated previews and cleanup; INIT family reset, transfer and sixteen-child aging
+PASS: duplicate names and generated portraits checked through child 16 of both families

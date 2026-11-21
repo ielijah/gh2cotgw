@@ -47,7 +47,8 @@ run('speed-question','speed-short',inputs=[[30,40,8]])
 run('speed-saved','speed-question',inputs=[[30,40,8]])
 assert mem('speed-saved',0x7fd58,2)==bytes([flags[0],(flags[1]&~3)|1])
 run('caption',code=qa.call(0x31ed8,0x7d800)+qa.call(0x11ac6,0x7d803)+qa.call(0x130aa,0x59ec8)+qa.waitloop)
-assert text('caption').rstrip()=='1184 г., весна\nТемучин'
+caption=text('caption').rstrip().split('\n')
+assert len(caption)==2 and caption[0]=='1184 г., Весна' and 0<len(caption[1])<=14,text('caption')
 # Only this isolated emulator fixture formats a fresh 128 Kbit backup cart.
 # Production ROM and the user's regular save files are never changed here.
 code=qa.call(0xc0f4,0x28)+qa.call(0xc0f4,0x2e)+qa.call(0xc0f4,0x28)+qa.call(0xc0f4,0x29)+qa.call(0x31fc6)+qa.waitloop

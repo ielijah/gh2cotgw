@@ -7,7 +7,7 @@ from unicorn.m68k_const import *
 from text_encoding import encode,encode_stream
 from single_letters import code
 r=Path(__file__).resolve().parents[1];m=json.loads((r/'build/manifest.json').read_text('utf8'));v=json.loads((r/'analysis/disc-inventory.json').read_text('utf8'));im=(r/'build/genchou-hishi-ru-experimental.iso').read_bytes()
-files={f['path']:im[f['lba']*2048:f['lba']*2048+f['size']] for f in v['files']}
+files={f['path']:im[f['lba']*2048:f['lba']*2048+m['harem_success']['resized_files'].get(f['path'],f['size'])] for f in v['files']}
 pairs={k:bytes.fromhex(x) for k,x in m['paired_glyphs'].items()};rev={v:k for k,v in pairs.items()}
 letters=''.join(chr(ord('А')+n) for n in range(64))+'Ёё';singles={code(c):c for c in letters}
 def decode(raw):
@@ -33,7 +33,21 @@ def call(fn,args):
  assert bytes(u.mem_read(0x90000,len(stack)))==stack
 entries=m['applied']+m['text_compositor']['relocated_texts'];byoff={int(e['offset'],16):e for e in entries if e['file']=='HEX.PRG;1'}
 def ptr(off):
- e=byoff[off];return 0xc000+e['storage_offset'] if 'storage_offset' in e else 0x66000+off
+ e=byoff[off]
+ if 'overlay_storage_offset' in e:return 0x66000+int(e['overlay_storage_offset'],16)
+ return 0xc000+e['storage_offset'] if 'storage_offset' in e else 0x66000+off
+# The production deployment caller passes the relocated question to the
+# native suffix/confirmation routine. Check the final punctuation and width.
+question=int.from_bytes(files['HEX.PRG;1'][0x424a:0x424e],'big')
+assert question==ptr(0x13c0a)
+u.mem_write(0x83000,bytes.fromhex('70014e75'))
+u.mem_write(0x65e8c,struct.pack('>I',0x83000))
+captured.clear();call(0x6669e,[question])
+question_text=decode(b''.join(captured)).rstrip()
+assert question_text=='\nРасставите легионы\nсамостоятельно?',repr(question_text)
+for name in ('Хидэхира','Ваньянь Фусин','Константин'):
+ lines=(name+','+question_text).splitlines()
+ assert len(lines)==3 and max(map(len,lines))<=22
 for command, expected in [(2, 'Сюда нельзя\nидти маршем.'), (3, 'Здесь нельзя\nустроить засаду.')]:
  captured.clear()
  u.reg_write(UC_M68K_REG_D3, command)

@@ -1,0 +1,65 @@
+{
+  "iso_sha256": "6b5f36d86c8ed46146ddbed5a41acad050c0402f68bfb69726138f78797201b2",
+  "emulator": "Genesis Plus GX",
+  "cold_boot_frames": 38000,
+  "character_cards": {
+    "slots": [
+      0,
+      1,
+      2
+    ],
+    "frame": [
+      14,
+      17,
+      18,
+      10
+    ],
+    "restoration": "144x80 background pixels match the pre-card map for all three slots"
+  },
+  "policy": {
+    "groups": 4,
+    "options_per_group": 4,
+    "route": "native 0x221c8 with real Down inputs",
+    "columns": 16,
+    "rows": [
+      "title",
+      "selected value"
+    ],
+    "parentheses": false
+  },
+  "action_cost": {
+    "values": [
+      -1,
+      -5
+    ],
+    "remaining": [
+      0,
+      9
+    ],
+    "cost_palette": 1,
+    "current_points_palette": 14
+  },
+  "scout": [
+    "Разведка чужой",
+    "территории"
+  ],
+  "alliance": [
+    "Союз расторгнут",
+    "Корё"
+  ],
+  "native_cpu_tests": {
+    "info_paths": 6,
+    "alliance_countries": 4,
+    "stack_and_registers": "preserved"
+  },
+  "screenshots": [
+    "card-0.png",
+    "card-1.png",
+    "policy-2-1.png",
+    "policy-3-3.png",
+    "cost-1.png",
+    "cost-5.png",
+    "scout.png",
+    "alliance-160.png"
+  ]
+}

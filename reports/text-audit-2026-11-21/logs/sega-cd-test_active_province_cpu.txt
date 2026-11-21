@@ -1,0 +1,1 @@
+PASS: native indicator prints province number 1..33, independent of character stats

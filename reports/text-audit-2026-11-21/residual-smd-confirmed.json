@@ -1,0 +1,68 @@
+[
+  {
+    "id": "SMD-U001",
+    "platform": "SMD",
+    "file": "ROM",
+    "offset": "039EDE",
+    "source_offset": "039EDE",
+    "kind": "untranslated",
+    "original": "Fur",
+    "text": "Fur",
+    "flags": [
+      "не переведено"
+    ],
+    "columns": 3,
+    "lines": 1,
+    "ptr": 237278,
+    "screens": [
+      "smd/untranslated-Fur.png"
+    ],
+    "coverage": "native_speech_probe",
+    "reference": "04A522",
+    "suggestion": "Мех"
+  },
+  {
+    "id": "SMD-U002",
+    "platform": "SMD",
+    "file": "ROM",
+    "offset": "03BC1C",
+    "source_offset": "03BC1C",
+    "kind": "untranslated",
+    "original": "shy",
+    "text": "shy",
+    "flags": [
+      "не переведено"
+    ],
+    "columns": 3,
+    "lines": 1,
+    "ptr": 244764,
+    "screens": [
+      "smd/untranslated-shy.png"
+    ],
+    "coverage": "native_speech_probe",
+    "reference": "04C2FE",
+    "suggestion": "застенчивый / застенчивая"
+  },
+  {
+    "id": "SMD-U003",
+    "platform": "SMD",
+    "file": "ROM",
+    "offset": "03D6EE",
+    "source_offset": "03D6EE",
+    "kind": "untranslated",
+    "original": "Ord",
+    "text": "Ord",
+    "flags": [
+      "не переведено"
+    ],
+    "columns": 3,
+    "lines": 1,
+    "ptr": 251630,
+    "screens": [
+      "smd/untranslated-Ord.png"
+    ],
+    "coverage": "native_speech_probe",
+    "reference": "0369C6",
+    "suggestion": "Ордо"
+  }
+]

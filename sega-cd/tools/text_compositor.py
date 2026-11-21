@@ -46,7 +46,13 @@ def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=()):
     used = []
     def reserve(size, kind):
         cells = (size+31)//32
+        runs=[]
         for address in sorted(free):
+            if address-32 in free:continue
+            end=address
+            while end in free:end+=32
+            if end-address>=cells*32:runs.append((end-address,address))
+        for _,address in sorted(runs):
             span = [address+n*32 for n in range(cells)]
             if all(p in free for p in span):
                 free.difference_update(span)
@@ -65,6 +71,8 @@ def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=()):
     # blank half of a Cyrillic pair, after drawing and before restoring the map.
     padded_codes = [pair_code(i).hex() for i,p in enumerate(pairs) if p[1]==' ' and p[0]!=' ']
     hook = reserve(224, 'compositor')
+    from children_limit import allocate as allocate_children_limit
+    children_limit=allocate_children_limit(reserve,put,{p:pair_code(i) for i,p in enumerate(pairs)},Code)
     from single_letters import prepare as prepare_singles, finish as finish_singles
     singles = prepare_singles(reserve)
     from music_titles import allocate as allocate_music
@@ -77,12 +85,18 @@ def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=()):
     map_labels=allocate_map_labels(reserve,put,Code)
     from dialogue_layout import allocate as allocate_dialogue_layout, NAME_COLUMNS
     dialogue_layout=allocate_dialogue_layout(reserve,put,Code,{p:pair_code(i) for i,p in enumerate(pairs)})
+    from campaign_text import allocate as allocate_campaign_text
+    campaign_text=allocate_campaign_text(reserve,put,{p:pair_code(i) for i,p in enumerate(pairs)},Code)
+    from selection_layout import allocate as allocate_selection_layout
+    selection_layout=allocate_selection_layout(reserve,put,Code)
     from tactical_input import allocate as allocate_tactical_input
     tactical_input=allocate_tactical_input(reserve,put,Code)
     from attack_speed import allocate as allocate_attack_speed
     attack_speed=allocate_attack_speed(reserve,put,Code)
     from cd_music import allocate as allocate_cd_music
     cd_music=allocate_cd_music(reserve,put,Code)
+    from portrait_cache import allocate as allocate_portrait_cache
+    portrait_cache=allocate_portrait_cache(reserve,put,Code,cd_music)
     from recruitment_text import allocate as allocate_recruitment_text
     recruitment_text=allocate_recruitment_text(reserve,put,{p:pair_code(i) for i,p in enumerate(pairs)},Code)
     from save_summary import allocate as allocate_save_summary
@@ -251,6 +265,6 @@ def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=()):
     return dict(version=1, capacity=MAX_PAIRS, pair_count=len(pairs), alphabet=alphabet,
                 character_table=font_table, character_addresses=font_addresses,
                 dictionary_root=root, hook=hook, hook_size=len(code), helper=helper,
-                helper_size=len(h), storage=used, tactical_input=tactical_input, attack_speed=attack_speed, bottom_nameplate=bottom_nameplate, cd_music=cd_music, recruitment_text=recruitment_text,
+                helper_size=len(h), storage=used, tactical_input=tactical_input, attack_speed=attack_speed, bottom_nameplate=bottom_nameplate, cd_music=cd_music, portrait_cache=portrait_cache, recruitment_text=recruitment_text,
                 patches=[dict(offset=o, before=b, after=a) for o,b,a in patches],
-                extra_stack_bytes=32, save_summary=save_summary, dialogue_layout=dialogue_layout, harem_options=harem_options, map_labels=map_labels, single_letters=singles, generated_names=generated_names, battle_text=battle_text, music_titles=music_titles, catalog_list=catalog_list, chronicle_tables=chronicle_tables, nameplate_draw=name_draw, nameplate_draw_size=len(draw_code), nameplate_trim=name_trim, nameplate_trim_size=len(trim_code), start_prompt=prompt_record, relocated_texts=relocated_records), {pair:pair_code(i) for i,pair in enumerate(pairs)}
+                extra_stack_bytes=32, selection_layout=selection_layout, children_limit=children_limit, campaign_text=campaign_text, save_summary=save_summary, dialogue_layout=dialogue_layout, harem_options=harem_options, map_labels=map_labels, single_letters=singles, generated_names=generated_names, battle_text=battle_text, music_titles=music_titles, catalog_list=catalog_list, chronicle_tables=chronicle_tables, nameplate_draw=name_draw, nameplate_draw_size=len(draw_code), nameplate_trim=name_trim, nameplate_trim_size=len(trim_code), start_prompt=prompt_record, relocated_texts=relocated_records), {pair:pair_code(i) for i,pair in enumerate(pairs)}

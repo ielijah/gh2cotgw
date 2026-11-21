@@ -19,6 +19,7 @@ from orders_name import apply as apply_orders_name
 from birth_spacing import apply as apply_birth_spacing
 from attack_phrases import apply as apply_attack_phrases
 from ending_caption import apply as apply_ending_caption
+from terminology import apply as apply_terminology
 EXPECTED='94efa72e970266710995b489a1d6b88e1a03635a230b41d9a5cd2268757f25d4'
 
 # Both Russian font faces are imported from the user-provided reference ROM.
@@ -45,7 +46,7 @@ class Code:
 def main():
     src=(ROOT/'rom/original.gen').read_bytes()
     assert hashlib.sha256(src).hexdigest()==EXPECTED,'Unexpected source ROM'
-    rom=bytearray(src)+bytearray(0x32000)
+    rom=bytearray(src)+bytearray(0x38000)
     reference=next((ROOT/'rom/reference').glob('*.md')).read_bytes()
     assert hashlib.sha256(reference).hexdigest()==REFERENCE_SHA,'Unexpected font reference ROM'
     font,alternate,font_tiles,latin_map,cyr_map=pack_static(reference,src)
@@ -262,7 +263,7 @@ def main():
         packed=encode_literals(changed)
         assert len(packed)<=(0x400 if resource in (0xed,0xee) else 0x200)
         assert address+len(packed)<=len(rom)
-        if address>=0x111000: assert address+len(packed)<=0x116000,'Graphics overlap name keyboard bank'
+        if 0x111000<=address<0x132000: assert address+len(packed)<=0x116000,'Graphics overlap name keyboard bank'
         rom[address:address+len(packed)]=packed
         rom[pointer:pointer+4]=struct.pack('>I',address)
     rom[0x1a4:0x1a8]=struct.pack('>I',len(rom)-1)
@@ -279,6 +280,7 @@ def main():
     apply_birth_spacing(rom,src,encode,Code)
     apply_attack_phrases(rom,src,encode,Code)
     apply_ending_caption(rom,src)
+    terminology=apply_terminology(rom,src,encode,Code)
     # Prisoner choices: use existing 15x8 window type 4 instead of 9x8 type 8.
     # Keep the right edge fixed; widen selection and move its text origin too.
     for address,old,new in [(0x35c9c,8,4),(0x35ca4,22,16),
@@ -300,6 +302,7 @@ def main():
     ips.extend(b'EOF'); (dest/'genghis2-ru-experimental.ips').write_bytes(ips)
     (dest/'applied.json').write_text(json.dumps(applied,ensure_ascii=False,indent=2),encoding='utf-8')
     manifest=dict(version='1.0.0',source_sha256=EXPECTED,font_reference_sha256=REFERENCE_SHA,rom_sha256=hashlib.sha256(rom).hexdigest(),ips_sha256=hashlib.sha256(ips).hexdigest(),rom_size=len(rom),text_replacements=len(applied),graphics_resources=['Russian title logo','Press Start prompt','title subtitle','Yes button B9','No button BA']+list(graphics),title_logo_unique_tiles=title_tiles,checksum=f'{checksum:04X}')
+    manifest['terminology']=terminology
     (dest/'manifest.json').write_text(json.dumps(manifest,indent=2),encoding='utf-8')
     print(f'Built {len(applied)} replacements; checksum {checksum:04X}; {len(rom)} bytes')
 

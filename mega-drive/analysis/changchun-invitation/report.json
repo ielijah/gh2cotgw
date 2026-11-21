@@ -1,0 +1,31 @@
+{
+  "rom_sha256": "173b6a51f317a705ff29bd65e9da9032e886ea15ea2af64b9d2d62080deec585",
+  "text": "Позовём Чанчуня узнать\nсекрет долголетия?",
+  "checks": [
+    {
+      "case": "question",
+      "lines": [
+        22,
+        18
+      ],
+      "result": "00000000"
+    },
+    {
+      "case": "yes",
+      "lines": [
+        22,
+        18
+      ],
+      "result": "0001beef"
+    },
+    {
+      "case": "no",
+      "lines": [
+        22,
+        18
+      ],
+      "result": "0000beef"
+    }
+  ],
+  "scope": "Native event question and yes/no routine on a normally initialized map; only the event entry is injected into a diagnostic ROM."
+}

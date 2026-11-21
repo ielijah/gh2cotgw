@@ -53,6 +53,10 @@ for mode in (0, 1):
     source = O / f'epilogue-{mode}-prepared.state'
     source.write_bytes(state)
     qa.run(f'epilogue-{mode}', source, 300)
+    rendered=(O/f'epilogue-{mode}.state').read_bytes()
+    prefix=encode('К весне ',pairs)
+    assert qa.rd(rendered,0x5e97c,len(prefix))==prefix
+    assert int.from_bytes(init[0x7ca:0x7ce],'big')==0x6abf6
 
 (O / 'report.json').write_text(json.dumps({
     'iso_sha256': qa.m['iso_sha256'], 'advice': texts,

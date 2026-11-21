@@ -1,0 +1,10 @@
+[37856:39520:1121/133743.191:ERROR:components\os_crypt\async\browser\os_crypt_win.cc:63] Failed to encrypt: Не удается найти указанный файл. (0x2)
+[37856:6788:1121/133743.231:ERROR:chrome\installer\util\google_update_settings_win.cc:544] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set usagestats; result: 5
+[37856:6788:1121/133743.231:ERROR:chrome\installer\util\google_update_settings_win.cc:587] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set urlstats; result: 5
+[37856:39520:1121/133743.271:ERROR:components\edge_ess\vbs_encoder.cc:100] LoadEnclaveImageW failed, error code 577
+[37856:39956:1121/133743.304:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:230] Encryption is not available.
+[37856:41184:1121/133743.306:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:230] Encryption is not available.
+[37856:39520:1121/133743.448:ERROR:chrome\browser\ui\edge_window_tab_manager\api\wtm_interface_impl.cc:472] Failed to open registry key
+[37856:39520:1121/133743.611:ERROR:chrome\browser\component_updater\edge_optimization_guide_models_manifest_installer.cc:264] Edge LLM: catalog update failed: 5
+[37856:39520:1121/133743.622:ERROR:chrome\browser\component_updater\edge_language_detection_model_installer.cc:97] Edge Language Detection Model: On-demand update failed with error: 5
+93979 bytes written to file C:/Users/ielij/Documents/ChatGPT/Genghis Khan II_ Clan of the Gray Wolf/reports/text-audit-2026-11-21/report-cards-preview.png

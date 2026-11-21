@@ -1,0 +1,1 @@
+PASS: all nine music titles fit frame and tile window; native rectangle arguments, text cursor, selected pointer, restored margin and stack

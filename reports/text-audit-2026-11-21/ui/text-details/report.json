@@ -1,0 +1,11 @@
+{
+  "iso_sha256": "faabace993a993a917ce5bde2dd5d6c02f6a50fbc12f4cdddda03d083e120f31",
+  "checks": [
+    "native romance and editable-name composition",
+    "price yes/no returns 1/0 with same restored background",
+    "legion numbers 1 and 5 with numero glyph",
+    "long-to-short tactical name restores original text",
+    "tactical command buttons remain pixel-identical for short and long names",
+    "hiding command buttons reveals an empty background without duplicated name glyphs"
+  ]
+}

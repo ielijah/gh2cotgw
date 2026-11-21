@@ -1,0 +1,2382 @@
+{
+  "iso_sha256": "74ae917ea057bb51a5e85241f86d3ca946ce3cc1a208b23358f3ea5f6a57d884",
+  "icons": [
+    {
+      "resource": "00",
+      "offset": 6144,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "b8dae4c462a1cacde78211c08533a052b6831817b7d98b96f0c477c28d08e532"
+    },
+    {
+      "resource": "01",
+      "offset": 6254,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "808f89091eaabab31070d51508b2c8ae5734686e7c499df2c0a3adb412caf693"
+    },
+    {
+      "resource": "02",
+      "offset": 6344,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "3f376b11a9fcf0ce0e81164475bafbb2f7917944d52ab4e3bb9cd10ba73cbe3b"
+    },
+    {
+      "resource": "03",
+      "offset": 6450,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "bd8e02d2394a90bbe0c50fef9470c429f7ff7737c2172599b4373d374f8e22e9"
+    },
+    {
+      "resource": "04",
+      "offset": 6532,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": true,
+      "sha256": "9b2f6ba9e28512f0f39be54bf92cd442075d2cc6d57e5878faa04828d9e1f07b"
+    },
+    {
+      "resource": "05",
+      "offset": 6584,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": true,
+      "sha256": "fc1ab34685c687fb2c0c001f856b8c663eaf7eb9539122aa018b995aa03ae6a4"
+    },
+    {
+      "resource": "06",
+      "offset": 6592,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": true,
+      "sha256": "fc1ab34685c687fb2c0c001f856b8c663eaf7eb9539122aa018b995aa03ae6a4"
+    },
+    {
+      "resource": "07",
+      "offset": 6600,
+      "size": 384,
+      "width": 48,
+      "height": 16,
+      "changed": false,
+      "sha256": "219ed142dfe63fbad35efbdf769549c147fcb9b1d51b9a381f694d44b36833d1"
+    },
+    {
+      "resource": "08",
+      "offset": 6672,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "98cceff8d84642d93fb5551a66957ce5533c5c61bf51660784a95d967953cb77"
+    },
+    {
+      "resource": "09",
+      "offset": 6720,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "ba57ea37e5e0ea0d5fe524c6a9850fe751b154d8cf7f4418806989b1a299a146"
+    },
+    {
+      "resource": "0A",
+      "offset": 6778,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "582f468774fc84eb782d20c50df01016e5ff952af1b291c086d425ed2ea0e780"
+    },
+    {
+      "resource": "0B",
+      "offset": 6836,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "2bc92ead5b069a994bc46862addb4328a8f7589980a344d62764943646af088a"
+    },
+    {
+      "resource": "0C",
+      "offset": 6886,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "219b2286f81bbdd819f1c2017a36b9297115793190190d70a60748c0326f3830"
+    },
+    {
+      "resource": "0D",
+      "offset": 6948,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "e0688cf2e359e57dfb52b284dea32dea77d1a4106631387a6f335ef136092c2a"
+    },
+    {
+      "resource": "0E",
+      "offset": 7040,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "88a9c6bbac9ed7e8ddb35c0d30749dbdeef9d0e506422e61f062e0b966206367"
+    },
+    {
+      "resource": "0F",
+      "offset": 7130,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "28409f7e1ab0ac321de2752862a99954652a74414a92c127b5969941f5928f43"
+    },
+    {
+      "resource": "10",
+      "offset": 7228,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "c83a6700c410461be9a3f71da24ac459339af62544d0e82565d5f4536b5a92c4"
+    },
+    {
+      "resource": "11",
+      "offset": 7300,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "4e8572ea3eedaca391700ec0c2e312845784b99d6feea96163bf4323e816d35d"
+    },
+    {
+      "resource": "12",
+      "offset": 7372,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "c2c3fa0635cf39404b02e0c4986b556859b3782b0df99195505585ca8fb1d536"
+    },
+    {
+      "resource": "13",
+      "offset": 7432,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "6467b16433a575e250f5dea62006fb913dbac5f6089b4e6dbbb3ddf6926985ff"
+    },
+    {
+      "resource": "14",
+      "offset": 7502,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "e76808e4af3b5bfdef8200ccc3e278223e2a587a7c1b5142b0ce5360ee422c22"
+    },
+    {
+      "resource": "15",
+      "offset": 7574,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "d53078e46f8b0c5a78d18a535324dbc9ed861c85b9ae5b2d51dd944a311ef96f"
+    },
+    {
+      "resource": "16",
+      "offset": 7646,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "0b8090e5e42ad175f15e3ff9356bf586b1e4f76800c34a3a4d1975409956f34a"
+    },
+    {
+      "resource": "17",
+      "offset": 7708,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "8192b4f8215b8a88804456d07e9a23ab39dae3a0a581c4f48decd07f5051888a"
+    },
+    {
+      "resource": "18",
+      "offset": 7786,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": true,
+      "sha256": "45170e661c173a0b8541bb8422e83aeabc815cb784287c2a19e79eb9df4078f2"
+    },
+    {
+      "resource": "19",
+      "offset": 7838,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": true,
+      "sha256": "ab02d851a721e2be3160f65fffcab8db21368e07225c3a74183ac403d2d0d51d"
+    },
+    {
+      "resource": "1A",
+      "offset": 7890,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": true,
+      "sha256": "1adc55cd974b646200e266ae15e7b0105636d63e06bb7ed40a9e9175c5dff974"
+    },
+    {
+      "resource": "1B",
+      "offset": 7944,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "e8069a491988748b8dce2057399a6e2abac3bc7527f3ea031002680498b74666"
+    },
+    {
+      "resource": "1C",
+      "offset": 8072,
+      "size": 64,
+      "width": 8,
+      "height": 16,
+      "changed": false,
+      "sha256": "04e109759354c0e013304ca568971fb172ebe16cff76850fe31c8c0555b06054"
+    },
+    {
+      "resource": "1D",
+      "offset": 8090,
+      "size": 64,
+      "width": 8,
+      "height": 16,
+      "changed": false,
+      "sha256": "77e7d9e1f23a2a4c5209541fdd3cbd368d36e97a0f74905a9df17681e23a9a6d"
+    },
+    {
+      "resource": "1E",
+      "offset": 8118,
+      "size": 64,
+      "width": 8,
+      "height": 16,
+      "changed": false,
+      "sha256": "9f2845afd8cebeb4ac207b533356a3fd2dd9fc79a1d8906fc6f915ec8d64b601"
+    },
+    {
+      "resource": "1F",
+      "offset": 8144,
+      "size": 64,
+      "width": 8,
+      "height": 16,
+      "changed": false,
+      "sha256": "7356457af40dc7109af63e427ff1a947e76a1af5b25aa896b85537c9b109477b"
+    },
+    {
+      "resource": "20",
+      "offset": 8170,
+      "size": 64,
+      "width": 8,
+      "height": 16,
+      "changed": false,
+      "sha256": "84190cd020bc21f36bea12451580c394fd9070eb6336bc4d4fe7b46a2001fed4"
+    },
+    {
+      "resource": "21",
+      "offset": 8196,
+      "size": 64,
+      "width": 8,
+      "height": 16,
+      "changed": false,
+      "sha256": "f8f0a6c4138957401a19ba19c91711124d28d9a01f8c51ecdb4ffb5d9a9a4497"
+    },
+    {
+      "resource": "22",
+      "offset": 8224,
+      "size": 64,
+      "width": 8,
+      "height": 16,
+      "changed": false,
+      "sha256": "f17164a3512377ff88ff679555dc5daaa643bfb5aa9dbd0bf06d18ce876eccca"
+    },
+    {
+      "resource": "23",
+      "offset": 8250,
+      "size": 64,
+      "width": 8,
+      "height": 16,
+      "changed": false,
+      "sha256": "b3bdc2d93705166de71c2828de9e1e56f938fa14a4118b4cdf4f7765d8a545aa"
+    },
+    {
+      "resource": "24",
+      "offset": 8272,
+      "size": 64,
+      "width": 8,
+      "height": 16,
+      "changed": false,
+      "sha256": "5a7d20c296dc664f5b9eb27e8281e672c0add89fcd85b342a78cfcdb9fbbdd6c"
+    },
+    {
+      "resource": "25",
+      "offset": 8296,
+      "size": 768,
+      "width": 96,
+      "height": 16,
+      "changed": false,
+      "sha256": "76f5c7cef324d035f7e205a8390c8d09dcb7158d8cb0fa720dd510b6c6163515"
+    },
+    {
+      "resource": "26",
+      "offset": 8556,
+      "size": 768,
+      "width": 96,
+      "height": 16,
+      "changed": false,
+      "sha256": "a650c2094b07ad7c0acb8bd662ee144902ef73344052725e1e37d038dff94027"
+    },
+    {
+      "resource": "27",
+      "offset": 8884,
+      "size": 768,
+      "width": 96,
+      "height": 16,
+      "changed": false,
+      "sha256": "cc4f8be4bcb7b3956a600b00948987f1d0c2cca9014c90da7229fc60917d63c5"
+    },
+    {
+      "resource": "28",
+      "offset": 9244,
+      "size": 768,
+      "width": 96,
+      "height": 16,
+      "changed": false,
+      "sha256": "8fd22b2335885b04588e28a2bf1649d206c710bfb151678f8c068cbc23263906"
+    },
+    {
+      "resource": "29",
+      "offset": 9664,
+      "size": 768,
+      "width": 96,
+      "height": 16,
+      "changed": false,
+      "sha256": "a9d8361807a20d248f7f55c51d7c98f3a3c7d0cdf0bef212448e41eeb85000ee"
+    },
+    {
+      "resource": "2A",
+      "offset": 9972,
+      "size": 768,
+      "width": 96,
+      "height": 16,
+      "changed": false,
+      "sha256": "61486779e802ae3b787db09ed33fe82d88eb2e9c69aa2b82bd453c90318db535"
+    },
+    {
+      "resource": "2B",
+      "offset": 10268,
+      "size": 768,
+      "width": 96,
+      "height": 16,
+      "changed": false,
+      "sha256": "84d56e7b71d8247f775c0236395152e8a9d25e67db06b25291c0867420d71d38"
+    },
+    {
+      "resource": "2C",
+      "offset": 10588,
+      "size": 768,
+      "width": 96,
+      "height": 16,
+      "changed": false,
+      "sha256": "aefb4f4962c292f2223a1f8041fb88c451a243fc0657134c61ecda1eb692ccd2"
+    },
+    {
+      "resource": "2D",
+      "offset": 10980,
+      "size": 384,
+      "width": 48,
+      "height": 16,
+      "changed": false,
+      "sha256": "298abcdd57d30938924f24fb561234b280031fdcad5b17f10a560cd7f2486162"
+    },
+    {
+      "resource": "2E",
+      "offset": 11084,
+      "size": 384,
+      "width": 48,
+      "height": 16,
+      "changed": false,
+      "sha256": "d3f125142a3d23f88d684f071cc71e2e106160ff383761b30d539f19f51542b3"
+    },
+    {
+      "resource": "2F",
+      "offset": 11196,
+      "size": 384,
+      "width": 48,
+      "height": 16,
+      "changed": false,
+      "sha256": "20d7f11a2dcb575982b9255066b9cf4b77b5ca7c88a06bca2f084db61bc27b7e"
+    },
+    {
+      "resource": "30",
+      "offset": 11344,
+      "size": 384,
+      "width": 48,
+      "height": 16,
+      "changed": false,
+      "sha256": "08fb958df1a24610aecd80e67866cd2bf220fe29836d5fe5110ee9000a9b8908"
+    },
+    {
+      "resource": "31",
+      "offset": 11490,
+      "size": 384,
+      "width": 48,
+      "height": 16,
+      "changed": false,
+      "sha256": "f09a029a3a9df1929427e7738fc9652aaf49b89fdd93e42568f006eb8cb39a72"
+    },
+    {
+      "resource": "32",
+      "offset": 11610,
+      "size": 384,
+      "width": 48,
+      "height": 16,
+      "changed": false,
+      "sha256": "fdfaee71062b5e99ffdfee90bf13575c96a5485f6564f5289c90d15dafd10e6f"
+    },
+    {
+      "resource": "33",
+      "offset": 11720,
+      "size": 384,
+      "width": 48,
+      "height": 16,
+      "changed": false,
+      "sha256": "3025c881b5c319be5efee166e4a737fa64c2eafa6fb8cde1a593a14816a34a26"
+    },
+    {
+      "resource": "34",
+      "offset": 11844,
+      "size": 384,
+      "width": 48,
+      "height": 16,
+      "changed": false,
+      "sha256": "81e5e6b8a27d6626db43b2612978f611668c0ecc33811cf843f5604cc2db6249"
+    },
+    {
+      "resource": "35",
+      "offset": 11958,
+      "size": 512,
+      "width": 64,
+      "height": 16,
+      "changed": false,
+      "sha256": "31ace43e455586a1aee3c145673811bb615e492475721c4edce29e8615bbea60"
+    },
+    {
+      "resource": "36",
+      "offset": 12222,
+      "size": 512,
+      "width": 64,
+      "height": 16,
+      "changed": false,
+      "sha256": "5c6411b4b31ff3439204a9b9d92d00820a20929bfc0d10653f4a7506e3b6b587"
+    },
+    {
+      "resource": "37",
+      "offset": 12442,
+      "size": 512,
+      "width": 64,
+      "height": 16,
+      "changed": false,
+      "sha256": "9a63c13853b948704070be82432afa291b356f6745484efda8407b61b70ce165"
+    },
+    {
+      "resource": "38",
+      "offset": 12582,
+      "size": 512,
+      "width": 64,
+      "height": 16,
+      "changed": false,
+      "sha256": "96d9a2ebf037e01a4e6826fb391897da2a95d4d4ce28fada6d521553c262df2e"
+    },
+    {
+      "resource": "39",
+      "offset": 12838,
+      "size": 512,
+      "width": 64,
+      "height": 16,
+      "changed": false,
+      "sha256": "8f0492df9465ed8493d960b9bc0b55f3e24c6a31b615d56f37acbb759ef4c00f"
+    },
+    {
+      "resource": "3A",
+      "offset": 13026,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "4acbe17f77e4f8dbca58c404693c5e43f01b73dcceb9f80547a921dd06b8e278"
+    },
+    {
+      "resource": "3B",
+      "offset": 13122,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "cfeff72a3bd3b702d4d1051d8ab9ddc9604dcb96071031e6319b6432b96bfa9f"
+    },
+    {
+      "resource": "3C",
+      "offset": 13220,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "b462860c0fb697896820f14b9db0bdacca0fdb702208e27263f88a3991dad727"
+    },
+    {
+      "resource": "3D",
+      "offset": 13348,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "219c7f3278cb1bdf230130240baef326b00a296b3e7078d2d7b86ec7ba1d06eb"
+    },
+    {
+      "resource": "3E",
+      "offset": 13456,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "16e500bfc40da48b6be2778979fa67850bf83a43ec98e5229ba76f23448c5b77"
+    },
+    {
+      "resource": "3F",
+      "offset": 13574,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "5ae2649930dae636bc7e41a83cc83884c7195a41560c0df4c3e8feaa1580adea"
+    },
+    {
+      "resource": "40",
+      "offset": 13700,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "e309b5506ebba16ef39daa4c594a359485c6a00bb5807b3593fc44096608bb6d"
+    },
+    {
+      "resource": "41",
+      "offset": 13828,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "7144a085140a87c69018b235e3233b1de0b0f6000a76c43fd1e862ded5645687"
+    },
+    {
+      "resource": "42",
+      "offset": 13950,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "42a94cb484076cdeffd3c2385607e22956577c9775b5b8305a5556b4be75ccb9"
+    },
+    {
+      "resource": "43",
+      "offset": 14068,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "e83d4cd73cd444f74a54ce51b50f2564aaf382ae8e15fed1331a28f82a38f86c"
+    },
+    {
+      "resource": "44",
+      "offset": 14182,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "54fa5a2758a76683901f03e72203c828f9b6e9775c4dd3d0fcdd258d38acafd2"
+    },
+    {
+      "resource": "45",
+      "offset": 14308,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "1cd16b1267a0a10dddbbd993776e429d761bae02115fe700e9d7b08ebcb042df"
+    },
+    {
+      "resource": "46",
+      "offset": 14436,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "87443184f42cef0873eda9f8772cf0b024e437c737ad3d1b419f256178b526e2"
+    },
+    {
+      "resource": "47",
+      "offset": 14542,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "0e7dd2f82ad485f0572c6efd8d1e002924e824b25769332c9c76d6847c516cf6"
+    },
+    {
+      "resource": "48",
+      "offset": 14688,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "c282999284d2e420812e5f8954db836863a57fb5917d3e89325e94fde926b6c5"
+    },
+    {
+      "resource": "49",
+      "offset": 14836,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "a4f9812a51291f36bca80d9c6901de4bb7d8401dcd0d1614d91972d97ca81199"
+    },
+    {
+      "resource": "4A",
+      "offset": 14942,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "df319dad277bff59b96795703fc5397c731f2a8a92ea57e51bea594d25df50b8"
+    },
+    {
+      "resource": "4B",
+      "offset": 15098,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "8b16060eace648acdea9ef9c1ae7b8d6e116c40d7f16f7cfe65e9618a9aef8bd"
+    },
+    {
+      "resource": "4C",
+      "offset": 15240,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "4fbd0ff678f69df9071bc77c6dd45a1cc466f9ad3555d78a226827942f14e7e4"
+    },
+    {
+      "resource": "4D",
+      "offset": 15382,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "fd92ec03da32084add937b9a87ba33618df2de98f3d4d755df91e48118546d79"
+    },
+    {
+      "resource": "4E",
+      "offset": 15524,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "e992f3d12bcfbd987e1a21220b781acb79272d57d0181566a3215764f0847e5d"
+    },
+    {
+      "resource": "4F",
+      "offset": 15678,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "5830daa6e868a77610621e997da86d99598aa07008836535c01dff3fdff21407"
+    },
+    {
+      "resource": "50",
+      "offset": 15802,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "6920f6c1e4a12decb8e2fe8e6cfe37e104aebbe9600aadba0b3f2db3f3f5e820"
+    },
+    {
+      "resource": "51",
+      "offset": 15934,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "3e82d6da910004b49cd742979dac7982545228be847ecf8489dfcfdd449c0713"
+    },
+    {
+      "resource": "52",
+      "offset": 16096,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "5996fcbbaf25d519202bcee9d4c120f5bcc3d0ce63b7c643df50c8ce1dc0ab06"
+    },
+    {
+      "resource": "53",
+      "offset": 16188,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "09ba788002a5119d0aca486679f28524aa8be427d71b475a4c2b10030219b4f5"
+    },
+    {
+      "resource": "54",
+      "offset": 16276,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "7f250b8390474f5fa2e8495fd3d170fe2a40620f911f3015db996d5d91e8be7a"
+    },
+    {
+      "resource": "55",
+      "offset": 16402,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "cfef2eef9b162b04659a62e010d0ae32ba8a0cf9d8feaa53b6cb2080454e42f2"
+    },
+    {
+      "resource": "56",
+      "offset": 16546,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "ee207a212d5c1622601a98fcdda970fa6681a7031be3b7885126c1fa17e88037"
+    },
+    {
+      "resource": "57",
+      "offset": 16686,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "9c837ffee5384605e8f7af03e24b0c6cca9ac7a7489d8ea315b919de77defb92"
+    },
+    {
+      "resource": "58",
+      "offset": 16822,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "bca5fa9f36d4625d0abdd2515cb7ab305351825857efa393daa3e401455eeffb"
+    },
+    {
+      "resource": "59",
+      "offset": 16960,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "1a560841e83c5f78aaafef0cc6a77f00baa1e19ce2775ce0dfdd56a352da66b4"
+    },
+    {
+      "resource": "5A",
+      "offset": 17076,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "7a439fca0368f900c2c2e93bc7cbc9e15a3268187249ac35d64bfa3d548cce5f"
+    },
+    {
+      "resource": "5B",
+      "offset": 17198,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "774862778a7c2e925d763c812b5b9f1fc1c4afca1def09125b1dadc828319fc4"
+    },
+    {
+      "resource": "5C",
+      "offset": 17326,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "2e88415394e9eb208bc8f372f9ce8e8f3a8cfb03a5bad5168d8f35b51e1347a2"
+    },
+    {
+      "resource": "5D",
+      "offset": 17442,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "a3d823a23da57b711f82d9026e84563dabd313fd0c0591bb1163659d7a6dc46e"
+    },
+    {
+      "resource": "5E",
+      "offset": 17560,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "66c842c74d86948dac3c33e4cf968e4069ff4241bcaacedb39377e1fd74a295f"
+    },
+    {
+      "resource": "5F",
+      "offset": 17674,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "0effc9bae425c13993d56e3b46f8a9d24d60b7e1a15a0a71da24a59388618e2a"
+    },
+    {
+      "resource": "60",
+      "offset": 17802,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "efa29c9a469f33135bdf9e066be33998b0ae54167727ce1769c1fbadf50557a0"
+    },
+    {
+      "resource": "61",
+      "offset": 17892,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "6fb338b31e8c8cc31d03c5b3099a74ff9e02f7e0b87683f1932c512e21e0cbd7"
+    },
+    {
+      "resource": "62",
+      "offset": 18024,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "3cc84f301cff1e87760ef8dc0da330fde01a5b5157c7aaade04a3d8f32413361"
+    },
+    {
+      "resource": "63",
+      "offset": 18154,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "a2518aa3e02f77da9376ac69a77479af32779d289fcf9e7679e2d6f21ee2056a"
+    },
+    {
+      "resource": "64",
+      "offset": 18300,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "098a1e012784ff0c0fb619d053b772ee88d92a57669c4bab53eb0c012a4a5d2f"
+    },
+    {
+      "resource": "65",
+      "offset": 18430,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "7f5105b7a5aab0d722e8cfe9f7c44f0f3c98919fd3fa179070fa9283dccd887c"
+    },
+    {
+      "resource": "66",
+      "offset": 18564,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "114272605a20b50df4a35ab7aa64d7f32ac01914ed9b19376f99ef0e0bfb087a"
+    },
+    {
+      "resource": "67",
+      "offset": 18682,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "82a308abcf44827b11a268e03d2f8899208df09063a94efe8607a1c24f7e3787"
+    },
+    {
+      "resource": "68",
+      "offset": 18808,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "60c2951665927184b8d4c460927b63c605534ed700a7dfd1bcf9700892d43fa5"
+    },
+    {
+      "resource": "69",
+      "offset": 18948,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "3c5747a6a073f5cdaf6353cd8c4cd4e9698df3f2c51334d45f70e9219141f607"
+    },
+    {
+      "resource": "6A",
+      "offset": 19082,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "efb68a6c909dad82b30c1ed9c88dff71372794a594597675ec6d7aceb4cde354"
+    },
+    {
+      "resource": "6B",
+      "offset": 19180,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "ac00d26595e7a347ae8c29d8d488541b76ec2734dc57158ee8a46de320d214c3"
+    },
+    {
+      "resource": "6C",
+      "offset": 19290,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "edecbde9490ce05849ca7e08a24064d3d53807292d884df9e51a848dbdeb7630"
+    },
+    {
+      "resource": "6D",
+      "offset": 19410,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "a6749a8e4a3a46f940c01115e5c16e83c30e7989133fcd1c21bfca332ec21ce8"
+    },
+    {
+      "resource": "6E",
+      "offset": 19552,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "bc29f3953f3e98603a1cc306c4f049efcfd81978c45e8af2103832870036591b"
+    },
+    {
+      "resource": "6F",
+      "offset": 19666,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "1e68aad55685c0a9abbc6a1868c42d512d963c7310057497f1f80359a15253c7"
+    },
+    {
+      "resource": "70",
+      "offset": 19814,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "0c3f8488f6b8ba0a04779e4e134f45b0b0f45521290cb2775f486848fa94abc9"
+    },
+    {
+      "resource": "71",
+      "offset": 19954,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "f28cd31619222e35cc953b526c4c385fe3589438e4f7f9b5d1e845a78727b658"
+    },
+    {
+      "resource": "72",
+      "offset": 20104,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "21c47790af8aba98f54f940aa4601ec05f667298014bdd6626316fe0c9b5ec06"
+    },
+    {
+      "resource": "73",
+      "offset": 20240,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "b555a0f080e65f0c7dd1ebcc36a4d861454ffa90d029a9e8519c1bdc3838a6cf"
+    },
+    {
+      "resource": "74",
+      "offset": 20380,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "c81bd547a32f7a6a147dbc323c993df05e0a641c1eb9e76912dd58808f960518"
+    },
+    {
+      "resource": "75",
+      "offset": 20532,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "8a1e8cba93d8587aa4284dc5739aaf221a2ff12efa18cfa3314f028e5867e135"
+    },
+    {
+      "resource": "76",
+      "offset": 20690,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "1fb23259ea5fff35392b4fee4c53a17b697fb85c6668b81219809a6a82fb08f4"
+    },
+    {
+      "resource": "77",
+      "offset": 20828,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "c9c28f8233aef1e3b66b3ab801b79c5f29e9d367c94c74ec89d039244b3942d2"
+    },
+    {
+      "resource": "78",
+      "offset": 20970,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "250c6ec3fa204ddc5932ffaf4961b06fbac23f68b31f8bcee7f3705375a937bd"
+    },
+    {
+      "resource": "79",
+      "offset": 21086,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "5e17805299fe69589a9f7253598761adcb820cc52998bb3fb777da09661f648c"
+    },
+    {
+      "resource": "7A",
+      "offset": 21234,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "bd14ff58553559e1e791005f8ac1f9fbfc71e1eab4393afe16db50bf3d0a2e06"
+    },
+    {
+      "resource": "7B",
+      "offset": 21344,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "9cb48eb953ae2c0358a64103f01cc66b5b7460559cba5edcc7717b43875fe8e7"
+    },
+    {
+      "resource": "7C",
+      "offset": 21448,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "84c9f8e5568ea20bc3a580edbe20b3386452d5c972a965fc6fdbe1623f7ca2fa"
+    },
+    {
+      "resource": "7D",
+      "offset": 21606,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "b7afeef62d0aee3bed60622a850993284570ba6fe15daf6432d074253ce875ad"
+    },
+    {
+      "resource": "7E",
+      "offset": 21698,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "1d131a29737bb09e9e13b78ba605e6f355b35af36ab931ca4d54ac8c899a1e3e"
+    },
+    {
+      "resource": "7F",
+      "offset": 21812,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "0618fc6f1600ad896fe4472edffe05d103a07878902ed95a7beece540914a2fe"
+    },
+    {
+      "resource": "80",
+      "offset": 21936,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "645d6de74d1e7883559bd3f1b238f28538d9409e9cd439ecc71d752d4d5dd84e"
+    },
+    {
+      "resource": "81",
+      "offset": 22056,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "3db340921067f9f4062a5d8eb3f7881cc063668e0c43c4350bec5aed683d77cc"
+    },
+    {
+      "resource": "82",
+      "offset": 22168,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "b16b45b105d9c2d9112e62b7c73dd4350aebd486266ae50be6279eaf772c07c5"
+    },
+    {
+      "resource": "83",
+      "offset": 22288,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "2d7bf6ea353f855b551c56c6fab81e66b06add850a4368a0967a8497952704d5"
+    },
+    {
+      "resource": "84",
+      "offset": 22382,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "b41f95e7e9ba0f04f808912773de871361854c87ad5a643c092d364055771a17"
+    },
+    {
+      "resource": "85",
+      "offset": 22510,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "03f814fa0ee5033d448b932e283ea4839573a169d8fca7da0c52246b213644e8"
+    },
+    {
+      "resource": "86",
+      "offset": 22646,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "0a89fe590c03286b14abe898c8c97690c71c958bf8a363e4e4b024071a05214d"
+    },
+    {
+      "resource": "87",
+      "offset": 22800,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "5f38ae83343c3248b5dd3141850d9f25b7f8f9ac5633c9cb17803419692f4815"
+    },
+    {
+      "resource": "88",
+      "offset": 22948,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "bc4cdb0e9df58c2f3837b0f18c4fb9f3a4b5c79d91b6d8545f8ac23b4d54e4f7"
+    },
+    {
+      "resource": "89",
+      "offset": 23108,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "17cdffbd994fbc51de25edc2a9c6c527b35b576fc93817593c7814c6b701d931"
+    },
+    {
+      "resource": "8A",
+      "offset": 23262,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "7b55b38a73e6566f98824cb378d4761cd5d647e72eadf2f951dedbae838fc8c0"
+    },
+    {
+      "resource": "8B",
+      "offset": 23376,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "e61c6838f80ddd01d6a192bf2c7ca49aa727cb77452d81d43e45461a5946a63b"
+    },
+    {
+      "resource": "8C",
+      "offset": 23506,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "445d24830d1d83a0661a94ca15de251ff8dc9d29105f5e012ca9220666d336b6"
+    },
+    {
+      "resource": "8D",
+      "offset": 23620,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "630a98e31633793865377c7c5e05dc179a988b4943213b4c14f770425cccb406"
+    },
+    {
+      "resource": "8E",
+      "offset": 23772,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "13be45e1fd084674d7738bcf5da11d52404470fcd07fba753d59f04a12118586"
+    },
+    {
+      "resource": "8F",
+      "offset": 23892,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "ecaf02384ed340665917178ce08c8664ca99a0cab5a484235803e2ec12d7a8e1"
+    },
+    {
+      "resource": "90",
+      "offset": 24010,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "475e5104c6a919f5196c88272a88f8bb7b1a78bdc4b536f21e084318bf4f3b58"
+    },
+    {
+      "resource": "91",
+      "offset": 24192,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "b599743f1c885aa0a7ef74a043938f4fb6417398c13bcd22bb371f149414d1ee"
+    },
+    {
+      "resource": "92",
+      "offset": 24274,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "5801f41fca513a6ab2040e87f4e5a99b37948cbe8a26d071d1c267648d8f337b"
+    },
+    {
+      "resource": "93",
+      "offset": 24398,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "30773ef26b4ebbddb46f1de460c066d7b906b47feb36c64598f963139c7c5857"
+    },
+    {
+      "resource": "94",
+      "offset": 24480,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "3a05c7da1806ac28fd5447e5576190b0f22e4cfe1a226d11c48229f2833ea3be"
+    },
+    {
+      "resource": "95",
+      "offset": 24552,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "eeb963a3eb91127601ebb9a51eb53a09abe30efff2de8129c53ee43f6ed4733e"
+    },
+    {
+      "resource": "96",
+      "offset": 24630,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "589b96c31beed314601e8d9a53f7a060fb432bed5ad3c320802f2c433686c188"
+    },
+    {
+      "resource": "97",
+      "offset": 24740,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "022ccdbe56e759827188319acca8d090a5db5340922393fdf1042180cbb41b52"
+    },
+    {
+      "resource": "98",
+      "offset": 24834,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "8ae314d69f31af66c5e0b76131e26ee591e522e8a6dbae1fc3506d869349033d"
+    },
+    {
+      "resource": "99",
+      "offset": 24908,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "0c27f2ae02f76a56ba19c6d10a58d58eb7c0b34f32a840e7ca5bd2e09a840785"
+    },
+    {
+      "resource": "9A",
+      "offset": 24974,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "b8284a1e191aa1c3d87d563b1afe1d4392b16d9ea89b4d114c079ebf44f30dde"
+    },
+    {
+      "resource": "9B",
+      "offset": 25046,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "231dea200d921bb4e3e5311fa600684605d774361fe1a6fa7b6cfe0d180797e1"
+    },
+    {
+      "resource": "9C",
+      "offset": 25126,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "5a3b29f6357a4d0a807289b28fcdcf8fbd9b31d94be3300a033e509dfca9ec18"
+    },
+    {
+      "resource": "9D",
+      "offset": 25206,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "6989bb093e5f9c09e0151f53cfeaf1df8e93908e113c3c876acf5f29fd0b9217"
+    },
+    {
+      "resource": "9E",
+      "offset": 25286,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "82e49e0a9ebd9ceabeff638c2ee60565fd9d2c3b68f7a38a56d9fa633ab452de"
+    },
+    {
+      "resource": "9F",
+      "offset": 25364,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "860a1d709469655caa6610a3498c0e0fff7b3e67ab83740fbd5a9941dc7665fb"
+    },
+    {
+      "resource": "A0",
+      "offset": 25426,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "09e229d8fbb6eb6b1807e1523eb1c183480d3818dcb10c572a3395a64507f06f"
+    },
+    {
+      "resource": "A1",
+      "offset": 25572,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "9ad3adbff47085870d1a5bb1e7e5e7eeb902eff26037a3dbf5d20472bf01838f"
+    },
+    {
+      "resource": "A2",
+      "offset": 25710,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "f2ea817ecf77d97b37d068f810633cbe45a767ccb78eff0cd71dc27280638ba6"
+    },
+    {
+      "resource": "A3",
+      "offset": 25830,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "2bcc11d13b0de0a8fd5b7edace26ee418c454a059b70d75d0ccd14d9356d3352"
+    },
+    {
+      "resource": "A4",
+      "offset": 25986,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "c0f78cb7d9585347a3f61a34367cc903732e02821b02da0e889355b18d88fa7b"
+    },
+    {
+      "resource": "A5",
+      "offset": 26112,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "548acb3f3676c0cfa3cddb0e38300bb8c9b8c2d0b957bcf12eb13e08a7108e8b"
+    },
+    {
+      "resource": "A6",
+      "offset": 26234,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "678ff639b4222a17157fd3ea23e4025809bfc256e5583a0e666d14904a26a5ba"
+    },
+    {
+      "resource": "A7",
+      "offset": 26380,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "a2db39884320d99c089e8200e6674586c7ee8c31adc067bd139bd4bd7dbb8099"
+    },
+    {
+      "resource": "A8",
+      "offset": 26546,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "e80c2fc623b3fdf80bb31d41c28c39c144a2c33bc6b10d93784621a824b1332a"
+    },
+    {
+      "resource": "A9",
+      "offset": 26690,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "e2ad0a899dae72b748d7e65fe961e1de1bd817ad85b2aa461de7b275eb82bf44"
+    },
+    {
+      "resource": "AA",
+      "offset": 26832,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "431536c715e9f93a9ed61b03a890b21ba83e408288a540ed3f1da9b053548455"
+    },
+    {
+      "resource": "AB",
+      "offset": 26968,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "8d5c557a4f6411194a8f9607652eddb21e1ba7f704bcbc6be2fa2476e522ada9"
+    },
+    {
+      "resource": "AC",
+      "offset": 27104,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "38b33598904b90f2d0969f941db3d54d9e254831ff2bb477eb2c11c81f097e15"
+    },
+    {
+      "resource": "AD",
+      "offset": 27238,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "16ed4463ff9c0d296a328b5ce589a621257d5ccea591338ddef83135755ddf30"
+    },
+    {
+      "resource": "AE",
+      "offset": 27386,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "d0176a1438a16e0bbb5c753e4afc4b65d0409040fe3a4dbff53e47d64c892df6"
+    },
+    {
+      "resource": "AF",
+      "offset": 27480,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "680b314eac8841819ef14edf7e23810c2dd559811b2133d9ed2588e2860d99f2"
+    },
+    {
+      "resource": "B0",
+      "offset": 27588,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "0393664611a5d50edbd3b4ece60d178ef30431049518c2cf5f280e34913e7d6d"
+    },
+    {
+      "resource": "B1",
+      "offset": 27700,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "a5a5d9676ea7862771be764b83332d108daab992e961a8dd36bb85cebd36f5cd"
+    },
+    {
+      "resource": "B2",
+      "offset": 27798,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "aaecacdbe1cb18fe465dc0377e76c6c120641fda1ed2324a4cb129118fe35577"
+    },
+    {
+      "resource": "B3",
+      "offset": 27912,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "ea2dd8702c281c4fb2c8bab744a226af24207f5098ddad47b820fa059fb613d5"
+    },
+    {
+      "resource": "B4",
+      "offset": 28024,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "5afda872ae353235d17183a8f34173205c339ff3e71d13339c7982ca07da80cd"
+    },
+    {
+      "resource": "B5",
+      "offset": 28136,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "2c5bd4e79dc44f3aecfb65a5e8b1d4ab7e849d8bd1c4b448039d122f7355d732"
+    },
+    {
+      "resource": "B6",
+      "offset": 28250,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "8444b1ca4339cb911f1ab857298587aa747b173d364618710ce896b00a37b901"
+    },
+    {
+      "resource": "B7",
+      "offset": 28356,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "1be4abb66dfd93c298fd592880fe69496b07a1ac53c625833e764f17dd8889f3"
+    },
+    {
+      "resource": "B8",
+      "offset": 28466,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "27224c919faa1b948747f448a68a5db7d6eeb351b0ae6028c74646b5406965f1"
+    },
+    {
+      "resource": "B9",
+      "offset": 28562,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "0820c85a0954e83cc25e4370393926d9f7020efb3f0baafce0b0be66e5d34440"
+    },
+    {
+      "resource": "BA",
+      "offset": 28644,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "629d48b76f9947db7a6635c8c38be1dd7eb4733dc9e812a02966325cee11545a"
+    },
+    {
+      "resource": "BB",
+      "offset": 28754,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "dd368c662550435db217efd1908da28d667117e96a27a20f191e5502488a7e97"
+    },
+    {
+      "resource": "BC",
+      "offset": 28854,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": false,
+      "sha256": "41b0d85a19a31718f7137b2ecdc49a8a6e8d40cea606faf9c09049fa3cee32c4"
+    },
+    {
+      "resource": "BD",
+      "offset": 28974,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "ef0a7e59d5d2d5434dfc2391a3c16bef3b3e451a6ec942f46932b68bd6277d40"
+    },
+    {
+      "resource": "BE",
+      "offset": 29040,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "e8865aa9501735df69de4808a905683c0b646e8def5406ffc4fb3a93a9a51611"
+    },
+    {
+      "resource": "BF",
+      "offset": 29150,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "0f5064f755ebc0a7a648893b8d069711238802720f7d0b770a1c2aed5f7aae36"
+    },
+    {
+      "resource": "C0",
+      "offset": 29252,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "c124d048e328f92ab09cdd0c3c24a2ddaaafc13bbc1abc4f746e2d0961cf2437"
+    },
+    {
+      "resource": "C1",
+      "offset": 29338,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "a461e61438552c02d7ee71770e60a365eaf4d53dbf601ce7e52549221a40652f"
+    },
+    {
+      "resource": "C2",
+      "offset": 29442,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "7ee39f4cd7c2ae4a2fe6b93019a03672ed3b0e668d095454d8363ba2298843da"
+    },
+    {
+      "resource": "C3",
+      "offset": 29562,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "512c3031ce0a8a9f3011f5ac918e2be91a67264178c6e7f54c2843344ca978d2"
+    },
+    {
+      "resource": "C4",
+      "offset": 29688,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "d8dd011979d280f3dbbd3b73c40145c0cf6fe3c20054a3718c3d0d3a203764a4"
+    },
+    {
+      "resource": "C5",
+      "offset": 29800,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "66e377d12bcaeb4cf73c2ab9b4c20b4d358b0f94549db8fe597a7c3e544b2f66"
+    },
+    {
+      "resource": "C6",
+      "offset": 29906,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "9a64fed7e03535da5e347d7dca81374e50c86411bf635761ca274f72c555d062"
+    },
+    {
+      "resource": "C7",
+      "offset": 30008,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "f6c8192e29e599db7a3785794b0bd7842ea38dd696765febb4ccf9cc8a6cb1f5"
+    },
+    {
+      "resource": "C8",
+      "offset": 30120,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "0d63b70b5e029409b6db8ef05e0d7a9ed7702b06e0270e7270baee6c55c8724f"
+    },
+    {
+      "resource": "C9",
+      "offset": 30238,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "8556e31c9307394f962af60af3d72f74183d63fa76d87ae1d33d8cf67005b70a"
+    },
+    {
+      "resource": "CA",
+      "offset": 30346,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "9013a0646f0dc09f92bddf323a56c0f59c7af838800e9b98b7f98ffb032cdcdb"
+    },
+    {
+      "resource": "CB",
+      "offset": 30454,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "8d15dcd4f782c3abf03f9b5c27633b177bd834ea5594ab85c6dab2e3ef0a30bf"
+    },
+    {
+      "resource": "CC",
+      "offset": 30560,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "e2f9cf4a2cc8cc708892c6bb31d0411fb95887107b5770e1624aa823127926e6"
+    },
+    {
+      "resource": "CD",
+      "offset": 30656,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "56fa3bb8e6df26ecf4ce3ced88961e849b067eb29b125aace25aa77c131f375c"
+    },
+    {
+      "resource": "CE",
+      "offset": 30752,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "93407d14dec0d3d2edea04cc92b471306698f6e6c0dde0d23be329e30fd013ff"
+    },
+    {
+      "resource": "CF",
+      "offset": 30848,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "202899bf810e7cece4b62794cef11329260b0f53035a3faa222ad4d86ab35402"
+    },
+    {
+      "resource": "D0",
+      "offset": 30946,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "8ff809e7c76791038e7ff0d8ed4316752c95341e63ed0cf27ea1d194130b5e79"
+    },
+    {
+      "resource": "D1",
+      "offset": 31046,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "bea28c4ac7a15b243799fab35b5d9789b71ba074fb9be838cc242bfdb1b76652"
+    },
+    {
+      "resource": "D2",
+      "offset": 31162,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "7752d81b7e1af362305ca0eb0ce639a80dd5f40e982ea793922eb5ae26c6bcbc"
+    },
+    {
+      "resource": "D3",
+      "offset": 31236,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "b605f1de664635bedc702bc062cc2503bac98cad247699912ab619c925b40162"
+    },
+    {
+      "resource": "D4",
+      "offset": 31358,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "400dfc78ee39327f4bfdc8547c488bd4f6b27ce91472711b3563650bc134da01"
+    },
+    {
+      "resource": "D5",
+      "offset": 31472,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "7ee39f4cd7c2ae4a2fe6b93019a03672ed3b0e668d095454d8363ba2298843da"
+    },
+    {
+      "resource": "D6",
+      "offset": 31592,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "aaecacdbe1cb18fe465dc0377e76c6c120641fda1ed2324a4cb129118fe35577"
+    },
+    {
+      "resource": "D7",
+      "offset": 31706,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "c2fcba3ce3a6a7fc4449cd47db57aa3b20034d10b288789ba39723d545672c89"
+    },
+    {
+      "resource": "D8",
+      "offset": 31810,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "bf36ed358a51c2ea4f8174b3c23a0c83121ef0646841d56101871893c53410ea"
+    },
+    {
+      "resource": "D9",
+      "offset": 31908,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "2b4f4090eab7adb6e5ac5125916324432fa31e37b6a3d05f8528d8c74f979684"
+    },
+    {
+      "resource": "DA",
+      "offset": 32020,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "b435a8da6f306403c9bab1c4bd332bdc4a6a999db79970f970e1a11806af6b6b"
+    },
+    {
+      "resource": "DB",
+      "offset": 32128,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "53ca06751e20612e1418c659ac93eca3517162cb542d54f1d442c754ca08edde"
+    },
+    {
+      "resource": "DC",
+      "offset": 32240,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "4588d19b5b1ded6398b6f5b0e95fce373b147f6b57ad3b5baa9fcdcc1c278291"
+    },
+    {
+      "resource": "DD",
+      "offset": 32344,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "7f7954a7604693395f7d7f3ef82d179705cbe54574bd57d8f9ec292bc715f06c"
+    },
+    {
+      "resource": "DE",
+      "offset": 32454,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "d7857ce5f7c27f7450d3bb03000d9517e3ca4166bc33d3c027268db52ca947cd"
+    },
+    {
+      "resource": "DF",
+      "offset": 32570,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "9518d8c2186a55ff98059d49e6e512f1ab52348509f44d4d6fe80c1b8b343ee2"
+    },
+    {
+      "resource": "E0",
+      "offset": 32676,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "da500f693ef1737617745f94980b07eceb2b1093ee82e388673ecd9bd65813fc"
+    },
+    {
+      "resource": "E1",
+      "offset": 32782,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "2f88359f51c6918d184b50c3e99eab171af7b4a873c1387b16f237dfebbe3c8f"
+    },
+    {
+      "resource": "E2",
+      "offset": 32882,
+      "size": 384,
+      "width": 48,
+      "height": 16,
+      "changed": false,
+      "sha256": "4689c4723c7673fa013baa2f197a34eb0dc4acefe20e8f43fbfcf7c806d53003"
+    },
+    {
+      "resource": "E3",
+      "offset": 33048,
+      "size": 384,
+      "width": 48,
+      "height": 16,
+      "changed": false,
+      "sha256": "295183216dfbca6c80a20f99af9d9875d887ae75da353d271efa4393e5d08cde"
+    },
+    {
+      "resource": "E4",
+      "offset": 33230,
+      "size": 384,
+      "width": 48,
+      "height": 16,
+      "changed": false,
+      "sha256": "29b234afb51bea4c84094ad64ec0d6dd7107bd3a19c4615e2786af346315a88c"
+    },
+    {
+      "resource": "E5",
+      "offset": 33414,
+      "size": 384,
+      "width": 48,
+      "height": 16,
+      "changed": false,
+      "sha256": "28f7f468f2a06e73cc1d86f4c0c90ad3f064d63067e483822885aac765da8e4b"
+    },
+    {
+      "resource": "E6",
+      "offset": 33590,
+      "size": 384,
+      "width": 48,
+      "height": 16,
+      "changed": false,
+      "sha256": "e16141cae6ed427b7c2d71b69e6d7bbfee1954044950f0d6f4d46eb63a92b7fa"
+    },
+    {
+      "resource": "E7",
+      "offset": 33770,
+      "size": 192,
+      "width": 24,
+      "height": 16,
+      "changed": true,
+      "sha256": "79ca9d6e6d98df9137d6eea3eb7cce90ce409963581b501630cafbf8c8cf5e72"
+    },
+    {
+      "resource": "E8",
+      "offset": 33850,
+      "size": 192,
+      "width": 24,
+      "height": 16,
+      "changed": true,
+      "sha256": "67f90531fbb289d10bbd7e499606ded3057edabe027d5d5a9b6fc9b200a163c4"
+    },
+    {
+      "resource": "E9",
+      "offset": 33932,
+      "size": 192,
+      "width": 24,
+      "height": 16,
+      "changed": true,
+      "sha256": "1fdf17707bea3a3cebf3c486fe8974483f277097f1b33c3fb4e76b6bcfbcad3e"
+    },
+    {
+      "resource": "EA",
+      "offset": 34026,
+      "size": 192,
+      "width": 24,
+      "height": 16,
+      "changed": true,
+      "sha256": "919b73deb76f4506b788d2cecd6ee7277475caaba638882a57bd8e3705386c45"
+    },
+    {
+      "resource": "EB",
+      "offset": 34120,
+      "size": 192,
+      "width": 24,
+      "height": 16,
+      "changed": true,
+      "sha256": "fbbdbbfd70bfcd7d3bbde6964ce3bcaf023e18bf5438f59c228a7f4afc95b48a"
+    },
+    {
+      "resource": "EC",
+      "offset": 34206,
+      "size": 192,
+      "width": 24,
+      "height": 16,
+      "changed": true,
+      "sha256": "d481727d403f028b5d1aed58bea9285381f22cd339fea47e51ff390cd43a5579"
+    },
+    {
+      "resource": "ED",
+      "offset": 34304,
+      "size": 384,
+      "width": 48,
+      "height": 16,
+      "changed": true,
+      "sha256": "eab5c6e5854fe6b8e211d888cd775a802bbead09baffd2f00c7f8dbc0bcf9b95"
+    },
+    {
+      "resource": "EE",
+      "offset": 34392,
+      "size": 512,
+      "width": 64,
+      "height": 16,
+      "changed": true,
+      "sha256": "245a2b07161f164c4f60a0906703268ae33856236a7d17aa5d0f0008c2cc8a36"
+    },
+    {
+      "resource": "EF",
+      "offset": 34550,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "3e9008ce70ccc49d71c4324cae51008371eec0b43c99920e651a18ded7156f11"
+    },
+    {
+      "resource": "F0",
+      "offset": 34662,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": true,
+      "sha256": "96fe9cd07391ade918d42036cd7436b147fe2e079ca14d93a5773c9ca3a8ccf1"
+    },
+    {
+      "resource": "F1",
+      "offset": 34722,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "443d2fd4ce70b3cf3f04772efdc4d59caeccf154709594a5797c253beb5bad30"
+    },
+    {
+      "resource": "F2",
+      "offset": 34758,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "822e4faba264ac197bb4ed4c19b4d2d48bdf6b58152b8d9f662cd4d7a3f13c45"
+    },
+    {
+      "resource": "F3",
+      "offset": 34814,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "bef33407881ef317a582a26b5a85180596d0f42d33060d32b4df6ceb095d2d48"
+    },
+    {
+      "resource": "F4",
+      "offset": 34866,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "835e4a72cd994156d3d0b6dabe4a0438e8fabcbecbb3c07d2c55380e571147e3"
+    },
+    {
+      "resource": "F5",
+      "offset": 34918,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "5bb149bf5ed37428ec58b8c5e2a22bf155c4073bc7d8bac2ca11b07342e4602a"
+    },
+    {
+      "resource": "F6",
+      "offset": 34974,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "27224c919faa1b948747f448a68a5db7d6eeb351b0ae6028c74646b5406965f1"
+    },
+    {
+      "resource": "F7",
+      "offset": 35070,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "9762c2030e48f944ae1cba7b522dcacbe9a97356806e77919e5ef328fa3c7086"
+    },
+    {
+      "resource": "F8",
+      "offset": 35176,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "c124d048e328f92ab09cdd0c3c24a2ddaaafc13bbc1abc4f746e2d0961cf2437"
+    },
+    {
+      "resource": "F9",
+      "offset": 35262,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "fd5ce2b90b49c76edbdb5abe0c57d0f6621a3f98497e4ba0940816684ddd6ff4"
+    },
+    {
+      "resource": "FA",
+      "offset": 35370,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "d889876d41b974043369f34b874d56dff2cc2b254c0d4fcd87997c8a625c5e0d"
+    },
+    {
+      "resource": "FB",
+      "offset": 35452,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": true,
+      "sha256": "f5272e5c70d188fa7e36b1027f585691170094a8ce7b92655fa5ab62e97a697e"
+    },
+    {
+      "resource": "FC",
+      "offset": 35520,
+      "size": 128,
+      "width": 16,
+      "height": 16,
+      "changed": false,
+      "sha256": "0d0a3766093ca40742c4090aa3b8af239fde365290f0bdb1d870bdf7a562bcad"
+    },
+    {
+      "resource": "FD",
+      "offset": 35590,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "a5a5d9676ea7862771be764b83332d108daab992e961a8dd36bb85cebd36f5cd"
+    },
+    {
+      "resource": "FE",
+      "offset": 35688,
+      "size": 256,
+      "width": 32,
+      "height": 16,
+      "changed": true,
+      "sha256": "aaecacdbe1cb18fe465dc0377e76c6c120641fda1ed2324a4cb129118fe35577"
+    }
+  ],
+  "catalog": [
+    {
+      "offset": 3182792,
+      "length": 150,
+      "caption": "Имя",
+      "pointer_offset": 3184392,
+      "new_offset": 3182792,
+      "compressed_size": 71,
+      "source_sha256": "fb1912e70568084ebeab3a97d74dad60c1f743193b182642fb883131113ec407",
+      "raw_sha256": "97ff3e343857ffb8fbe99a0d9bc98c4523e0505e0ae06244ac37a02f9aeed3ba"
+    },
+    {
+      "offset": 3182942,
+      "length": 148,
+      "caption": "Полит",
+      "pointer_offset": 3184396,
+      "new_offset": 3182864,
+      "compressed_size": 90,
+      "source_sha256": "20683cc111e89460bef54fd2120303319287ecd2181693357707084e4b0e4a8c",
+      "raw_sha256": "8b02b2c34cb17b72501698a5c56669e50de424564548b178683c0005d7a30ab3"
+    },
+    {
+      "offset": 3183090,
+      "length": 156,
+      "caption": "Война",
+      "pointer_offset": 3184400,
+      "new_offset": 3182954,
+      "compressed_size": 105,
+      "source_sha256": "13e9ae159cbe1249343e3ecb29f49465b012fc46322d8332322f130d252a2213",
+      "raw_sha256": "b12f5cc7b47fc840f78aef7d1e0977125e74dfb714948c6f18cff182bb3be922"
+    },
+    {
+      "offset": 3183246,
+      "length": 156,
+      "caption": "Лидер",
+      "pointer_offset": 3184404,
+      "new_offset": 3183060,
+      "compressed_size": 100,
+      "source_sha256": "7cd5bfb53fc83050a82c34d075fb52aee3adea67a51dd9f6b5914403e1fa6e4f",
+      "raw_sha256": "7eebe2656e1a8766a75b010f7486e7e27f40debc13bc9a5842290d2627b9b6a4"
+    },
+    {
+      "offset": 3183402,
+      "length": 144,
+      "caption": "Хариз",
+      "pointer_offset": 3184408,
+      "new_offset": 3183160,
+      "compressed_size": 96,
+      "source_sha256": "4a00ae0a9fa38f3c17056aad5b8edbe7ad0de773c642b2e00aa16cae0fc92bb0",
+      "raw_sha256": "2f49b9a06ccb1bf6c72a9fac6ce2e488ef69fc8a77546a753ab5844d29262231"
+    },
+    {
+      "offset": 3184004,
+      "length": 152,
+      "caption": "Воины",
+      "pointer_offset": 3184424,
+      "new_offset": 3184004,
+      "compressed_size": 98,
+      "source_sha256": "10f7ebb48f82b7a58b7d5436fda997df3d97e7bf3e6e0b7518bd961f39eb5649",
+      "raw_sha256": "9b4eb90c079f2b865e303e521ae56b556bef8787468eb40327799da3c47432fd"
+    },
+    {
+      "offset": 3184156,
+      "length": 140,
+      "caption": "Дети",
+      "pointer_offset": 3184428,
+      "new_offset": 3184102,
+      "compressed_size": 91,
+      "source_sha256": "c525016f4962dab68bfdfce8144c8bc6f9c03523a1de7f8823365de772d0a6e7",
+      "raw_sha256": "349b92f0c14debc1207b612efd8395615264f6f2dc7bbaa1a0c188265bc8eef9"
+    },
+    {
+      "offset": 3184296,
+      "length": 96,
+      "caption": "Жёны",
+      "pointer_offset": 3184432,
+      "new_offset": 3184194,
+      "compressed_size": 98,
+      "source_sha256": "5b690193d1ab4ea53e010a94626c28582310d43f3dd895474b59ed4344f6a0af",
+      "raw_sha256": "bd5da0187b9ebbe36a691425d1be3a728d434f1f72f551a4a806c4f1879c0d2b"
+    }
+  ]
+}

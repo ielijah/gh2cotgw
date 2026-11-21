@@ -1,0 +1,112 @@
+[
+  {
+    "image": "rare/changchun-rumour.png",
+    "title": "changchun-rumour",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/changchun-invitation.png",
+    "title": "changchun-invitation",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/changchun-question.png",
+    "title": "changchun-question",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/changchun-insist.png",
+    "title": "changchun-insist",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/changchun-medicine.png",
+    "title": "changchun-medicine",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/changchun-immortality.png",
+    "title": "changchun-immortality",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/changchun-honesty.png",
+    "title": "changchun-honesty",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/changchun-apology.png",
+    "title": "changchun-apology",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/changchun-strength.png",
+    "title": "changchun-strength",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/old-age.png",
+    "title": "old-age",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/rich-harvest.png",
+    "title": "rich-harvest",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/unformatted-memory.png",
+    "title": "unformatted-memory",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/insufficient-memory.png",
+    "title": "insufficient-memory",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/birth.png",
+    "title": "birth",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/wife-death.png",
+    "title": "wife-death",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/successor.png",
+    "title": "successor",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/rebellion.png",
+    "title": "rebellion",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/epidemic.png",
+    "title": "epidemic",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/drought.png",
+    "title": "drought",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/typhoon.png",
+    "title": "typhoon",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/cold.png",
+    "title": "cold",
+    "method": "native_composed_probe"
+  },
+  {
+    "image": "rare/sandstorm.png",
+    "title": "sandstorm",
+    "method": "native_composed_probe"
+  }
+]

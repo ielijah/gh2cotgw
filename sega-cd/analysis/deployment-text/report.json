@@ -1,0 +1,33 @@
+{
+  "iso_sha256": "74ae917ea057bb51a5e85241f86d3ca946ce3cc1a208b23358f3ea5f6a57d884",
+  "old_state_sha256": "d723cd97d3e2eac31a65d71a2aff6ae1b05800cda74bced3e78d83141e5d5e77",
+  "previous_question_bytes": "f565f29cf0f42020202020202020202020202020",
+  "scenarios": [
+    {
+      "version": "fresh",
+      "kind": "army",
+      "question": "fresh-army.png",
+      "native_disc_load": true,
+      "yes": 1,
+      "no": 0,
+      "identical_restored_background": true
+    },
+    {
+      "version": "fresh",
+      "kind": "legion",
+      "question": "fresh-legion.png",
+      "native_disc_load": true,
+      "yes": 1,
+      "no": 0,
+      "identical_restored_background": true
+    }
+  ],
+  "native_disc_load": true,
+  "encounter": {
+    "entry": "6ABE0",
+    "question": "encounter.png",
+    "manual": "encounter-yes.png",
+    "automatic": "encounter-no.png"
+  },
+  "scope": "Fresh disc boot and native CD read; question callers and full encounter setup on refreshed strategic/tactical fixtures. Old whole-machine states require restarting the CUE."
+}

@@ -1,0 +1,2 @@
+PASS: all four seasons use exactly eight date cells; colour tokens and numeric price substitutions preserved
+PASS: province-turn overlay clears the final red price cell for 1..99

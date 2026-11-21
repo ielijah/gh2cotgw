@@ -1,0 +1,7 @@
+[
+  "province: long to short redraw; B returns; no province changes",
+  "merchant: long to short redraw; B returns; no province changes",
+  "buy-03: B returns",
+  "sell-03: B returns",
+  "gift-03: B returns"
+]

@@ -1,0 +1,41 @@
+{
+  "iso_sha256": "74ae917ea057bb51a5e85241f86d3ca946ce3cc1a208b23358f3ea5f6a57d884",
+  "verified_russian_fields": 217,
+  "catalogue_loaded_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "catalogue_skipped_indices": [
+    5,
+    6,
+    7
+  ],
+  "screens": [
+    "changchun-rumour",
+    "changchun-invitation",
+    "changchun-question",
+    "changchun-insist",
+    "changchun-medicine",
+    "changchun-immortality",
+    "changchun-honesty",
+    "changchun-apology",
+    "changchun-strength",
+    "old-age",
+    "rich-harvest",
+    "unformatted-memory",
+    "insufficient-memory",
+    "birth",
+    "wife-death",
+    "successor",
+    "rebellion",
+    "epidemic",
+    "drought",
+    "typhoon",
+    "cold",
+    "sandstorm"
+  ],
+  "method": "Prepared calls to current native renderer; not natural random-event playthrough"
+}

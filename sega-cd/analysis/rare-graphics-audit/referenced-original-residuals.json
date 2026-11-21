@@ -1,0 +1,4560 @@
+[
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "5C68",
+    "ja": "Nｹ",
+    "refs": [
+      "52"
+    ]
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "2322",
+    "ja": "Nｹ",
+    "refs": [
+      "5A"
+    ]
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "37E8",
+    "ja": "Nｹ",
+    "refs": [
+      "62"
+    ]
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "48C0",
+    "ja": "Nｹ",
+    "refs": [
+      "6A"
+    ]
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "DD6",
+    "ja": "Nｹ",
+    "refs": [
+      "72"
+    ]
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "6910",
+    "ja": "*ﾘ8ﾀ@ｬF廱訓tT`VLX88ﾘBﾄJｰR弖型vdbhLj8",
+    "refs": [
+      "1EFA"
+    ]
+  },
+  {
+    "file": "ENDING.PRG;1",
+    "offset": "6922",
+    "ja": "8ﾘBﾄJｰR弖型vdbhLj8",
+    "refs": [
+      "1F10"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "AB4E",
+    "ja": "Bｧa",
+    "refs": [
+      "A"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "5EA",
+    "ja": "N菱x",
+    "refs": [
+      "A2"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "EEB9",
+    "ja": "ｬHx",
+    "refs": [
+      "A60",
+      "1C52",
+      "4B12",
+      "7426",
+      "80E4",
+      "80F2",
+      "F662"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "3B4",
+    "ja": "BｧHx",
+    "refs": [
+      "3E2E"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "6A",
+    "ja": "Nｹ",
+    "refs": [
+      "4C7E"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "6E",
+    "ja": "\\秣",
+    "refs": [
+      "56FA"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "1071E",
+    "ja": "Nｹ",
+    "refs": [
+      "62C6"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "AC03",
+    "ja": "ﾀ辷 @09",
+    "refs": [
+      "6B3E"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "15E0",
+    "ja": "Nｹ",
+    "refs": [
+      "6BBA",
+      "858C"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "14D44",
+    "ja": "ﾀﾁﾂﾃﾄﾅﾆ",
+    "refs": [
+      "6D40"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "14D9C",
+    "ja": "ﾈﾉﾊ",
+    "refs": [
+      "7ED8"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "14E58",
+    "ja": "ﾀﾀﾁﾂﾃﾄﾅ",
+    "refs": [
+      "8EDA"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "14E60",
+    "ja": "ﾋﾌﾍｱ",
+    "refs": [
+      "8F60"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "A606",
+    "ja": "Nｹ",
+    "refs": [
+      "A73A"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "AD90",
+    "ja": "BｧBｧBｧBｧHx",
+    "refs": [
+      "AB62"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "F200",
+    "ja": "Nｹ",
+    "refs": [
+      "BF66"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "6FE",
+    "ja": "Nｹ",
+    "refs": [
+      "CB52",
+      "E956",
+      "F252",
+      "F2BE",
+      "F422",
+      "112E2"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "15126",
+    "ja": "ﾚﾛﾆ",
+    "refs": [
+      "F380"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "15178",
+    "ja": "ﾏﾎ",
+    "refs": [
+      "F88A"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "A280",
+    "ja": "a\\X繍@g~/\na",
+    "refs": [
+      "FC10",
+      "11EA0"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "151C6",
+    "ja": "ﾗﾘﾙ",
+    "refs": [
+      "1126A"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "A79A",
+    "ja": "BｧNｹ",
+    "refs": [
+      "11364",
+      "11F76",
+      "123B0"
+    ]
+  },
+  {
+    "file": "HEX.PRG;1",
+    "offset": "11380",
+    "ja": "Nｹ",
+    "refs": [
+      "15186"
+    ]
+  },
+  {
+    "file": "INIT.PRG;1",
+    "offset": "4BAC",
+    "ja": "平泉",
+    "refs": [
+      "280"
+    ]
+  },
+  {
+    "file": "INIT.PRG;1",
+    "offset": "4BA6",
+    "ja": "木曾",
+    "refs": [
+      "288"
+    ]
+  },
+  {
+    "file": "INIT.PRG;1",
+    "offset": "4BA0",
+    "ja": "福原",
+    "refs": [
+      "290"
+    ]
+  },
+  {
+    "file": "INIT.PRG;1",
+    "offset": "4B9A",
+    "ja": "鎌倉",
+    "refs": [
+      "298"
+    ]
+  },
+  {
+    "file": "INIT.PRG;1",
+    "offset": "1000",
+    "ja": "BｧNｹ",
+    "refs": [
+      "8FA"
+    ]
+  },
+  {
+    "file": "INIT.PRG;1",
+    "offset": "4B6A",
+    "ja": "Nｹ",
+    "refs": [
+      "1ECC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "B440",
+    "ja": "Nｹ",
+    "refs": [
+      "426"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "A700",
+    "ja": "Nｹ",
+    "refs": [
+      "74A",
+      "8B2"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "14CB9",
+    "ja": "ｧHx",
+    "refs": [
+      "7CE"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "12148",
+    "ja": "P秋y",
+    "refs": [
+      "149E",
+      "176C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "F4",
+    "ja": "@躁V",
+    "refs": [
+      "275E",
+      "27A0",
+      "27DE",
+      "2AE2",
+      "2C38",
+      "2C86",
+      "2D54",
+      "2E28",
+      "2F8A",
+      "2FE0",
+      "3094",
+      "314A",
+      "317C",
+      "31AE",
+      "31C0",
+      "32C0",
+      "333A",
+      "337E",
+      "3390",
+      "3436",
+      "3500",
+      "357C",
+      "35D0",
+      "3628",
+      "367C",
+      "36D4",
+      "36FE",
+      "37F4",
+      "3BB8",
+      "3C6E",
+      "406A",
+      "40EC",
+      "48A2",
+      "4DA0",
+      "4F06",
+      "4F64",
+      "4FCC",
+      "5026",
+      "523E",
+      "53FC",
+      "5636",
+      "5690",
+      "56AC",
+      "586C",
+      "5ECA",
+      "603A",
+      "6092",
+      "60C0",
+      "6138",
+      "6174",
+      "6500",
+      "653C",
+      "65BE",
+      "671E",
+      "6934",
+      "6A00",
+      "6D36",
+      "6D8A",
+      "6E0C",
+      "6F3E",
+      "6FA8",
+      "722A",
+      "725C",
+      "77D6",
+      "77E4",
+      "7802",
+      "7F2C",
+      "7FFE",
+      "8012",
+      "802E",
+      "80E6",
+      "863E",
+      "8706",
+      "890E",
+      "8994",
+      "8A40",
+      "8A94",
+      "8BAC",
+      "8C08",
+      "8DAA",
+      "8FF4",
+      "9036",
+      "91F6",
+      "9234",
+      "924E",
+      "925E",
+      "9276",
+      "928A",
+      "9294",
+      "92FC",
+      "9320",
+      "93C8",
+      "93E2",
+      "9434",
+      "975A",
+      "9934",
+      "A4E4",
+      "A4F2",
+      "A5C4",
+      "A6C2",
+      "AF52",
+      "B07A",
+      "D840",
+      "D84E",
+      "D970",
+      "E7C8",
+      "E90C",
+      "E9DA",
+      "EA28",
+      "EA72",
+      "EBB4",
+      "EC34",
+      "F0A0",
+      "FA40",
+      "FB10",
+      "FBA6",
+      "FD20",
+      "1013A",
+      "101A2",
+      "101CA",
+      "10EAC",
+      "10EBA",
+      "10EEA",
+      "10EF8",
+      "11478",
+      "118BA",
+      "1192A",
+      "11A4A",
+      "13208",
+      "14AEE",
+      "14B18",
+      "14BBE",
+      "1519E",
+      "156B0",
+      "158D6",
+      "15A54",
+      "15F8C",
+      "18012",
+      "18944",
+      "18A3A",
+      "18A7A",
+      "19C5E",
+      "1AE0A",
+      "1AEF6",
+      "1AF3A",
+      "1B63A",
+      "1B648",
+      "1B73A",
+      "1BA42",
+      "1BB48",
+      "1C330",
+      "1C33E",
+      "1C3A2",
+      "1C3B0",
+      "1C4D8",
+      "1C65C",
+      "20500",
+      "206F2",
+      "20A6E",
+      "212FE",
+      "21506",
+      "215E8",
+      "2163C",
+      "21984",
+      "246FC",
+      "2472A",
+      "24758",
+      "24AA4",
+      "24B40",
+      "24B76",
+      "24D86",
+      "24DB2",
+      "24E28",
+      "24E4A",
+      "24EEE",
+      "250E2",
+      "25384",
+      "2542C",
+      "2549E",
+      "25540",
+      "2554A",
+      "25606",
+      "2565E",
+      "256B0",
+      "257A6",
+      "25806",
+      "258F4",
+      "259C4",
+      "25A62",
+      "261A8",
+      "261D8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "263CA",
+    "ja": "H遐",
+    "refs": [
+      "28A2",
+      "3038",
+      "3068",
+      "35F6",
+      "36A2",
+      "5B76",
+      "5BCC",
+      "5BDE",
+      "5DB0",
+      "6C6C",
+      "7750",
+      "7772",
+      "7882",
+      "7EE4",
+      "8AE4",
+      "8E1A",
+      "90B8",
+      "AE8A",
+      "EAE2",
+      "107C2",
+      "131DA",
+      "13C94",
+      "18746",
+      "1EE1C",
+      "1EEAA",
+      "1EEB2",
+      "1EF3C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "17D40",
+    "ja": "Nｹ",
+    "refs": [
+      "335A"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "8E92",
+    "ja": "BｧHx",
+    "refs": [
+      "346E",
+      "347E",
+      "3492",
+      "34A6",
+      "34BE",
+      "538E",
+      "53EE",
+      "546C",
+      "5946",
+      "5972",
+      "59DE",
+      "EFF2",
+      "F08E",
+      "18850",
+      "188D4",
+      "189B4",
+      "1AD0C",
+      "1AD9A",
+      "1AE7A",
+      "1C600",
+      "1C64E"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "488E",
+    "ja": "BｧBｧ/<",
+    "refs": [
+      "3A80"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "140EA",
+    "ja": "Nｹ",
+    "refs": [
+      "4DDE"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "6005",
+    "ja": "Eｺn",
+    "refs": [
+      "576A"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "486B0",
+    "ja": "ｹｺ",
+    "refs": [
+      "58D4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "A604",
+    "ja": "Nｹ",
+    "refs": [
+      "59EC",
+      "D148",
+      "12784",
+      "12844",
+      "170A2",
+      "172D0",
+      "1BBF2",
+      "1F1F6",
+      "1F3AA",
+      "1F4F8",
+      "24444"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "A00C",
+    "ja": "滲 9",
+    "refs": [
+      "63CE",
+      "113D6"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "14283",
+    "ja": "ﾈ`",
+    "refs": [
+      "766A"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "24284",
+    "ja": "Nｹ",
+    "refs": [
+      "769E"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "12548",
+    "ja": "Nｹ",
+    "refs": [
+      "7798",
+      "77A8",
+      "1E69E"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "1A418",
+    "ja": "Nｹ",
+    "refs": [
+      "7872"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "25028",
+    "ja": "Nｹ",
+    "refs": [
+      "7970",
+      "79B8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "1EE",
+    "ja": "@躁V",
+    "refs": [
+      "94BC",
+      "9FC6",
+      "9FF0",
+      "A190",
+      "A1B6",
+      "A1DC",
+      "A202",
+      "A232",
+      "A270",
+      "A2A4",
+      "A2D8",
+      "A308",
+      "A33C",
+      "A36C",
+      "A3A8",
+      "A3F4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "14012",
+    "ja": "Nｹ",
+    "refs": [
+      "9780",
+      "995A",
+      "488D8",
+      "48900"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "1757C",
+    "ja": "y鶩氷汁ﾎ/\nNｹ",
+    "refs": [
+      "A472",
+      "D804",
+      "E9B6",
+      "EC10",
+      "1BA74",
+      "1BB00",
+      "1C2FA",
+      "1C366"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "384A",
+    "ja": "Nｹ",
+    "refs": [
+      "A560"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "8EA4",
+    "ja": "Bｧa",
+    "refs": [
+      "A568",
+      "A92C",
+      "AA04",
+      "B0B4",
+      "B490",
+      "B4DE",
+      "FD5C",
+      "12716",
+      "1289E",
+      "1332C",
+      "16368",
+      "16372",
+      "16470",
+      "1647A",
+      "1662A",
+      "167FC",
+      "17784",
+      "17876",
+      "1804C",
+      "1842E",
+      "185A2",
+      "190A8",
+      "19536",
+      "19556",
+      "1990A",
+      "19CCC",
+      "19D36",
+      "19EFE",
+      "1A350",
+      "1A75A",
+      "1AB4A",
+      "1B034",
+      "1B2FE",
+      "1B8D2",
+      "1B9DC",
+      "1BB74",
+      "1BBC0",
+      "1BFD8",
+      "1C0D6",
+      "1C508",
+      "1C7B0",
+      "1DFAC",
+      "206DC",
+      "2128C",
+      "21304",
+      "219CE",
+      "2434C",
+      "24C34",
+      "2509A",
+      "25AD4",
+      "262B6",
+      "26388"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "10432",
+    "ja": "Bｧa",
+    "refs": [
+      "B4FA",
+      "18B92"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "6F09",
+    "ja": "\nNｹ",
+    "refs": [
+      "B548",
+      "18DD2"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4B010",
+    "ja": "ﾝｱｲｳｴｵｶｷｸｹｺｻｼｽｾｿﾀﾁﾂﾃﾄﾅﾆﾇﾈﾉﾊﾋﾌﾍﾎﾏﾐﾑﾒﾓﾔﾕﾖﾗﾘﾙﾚﾛﾜｶｷｸｹｺｻｼｽｾｿﾀﾃﾄﾊﾋﾌﾍﾎｬｭｮｨｩ",
+    "refs": [
+      "B632",
+      "B69A"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D44",
+    "ja": "姫",
+    "refs": [
+      "BC9A"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D3E",
+    "ja": "公主",
+    "refs": [
+      "BCA8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DBE",
+    "ja": "北条",
+    "refs": [
+      "BD6C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DB8",
+    "ja": "藤原",
+    "refs": [
+      "BDC4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DB2",
+    "ja": "佐竹",
+    "refs": [
+      "BDD4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DAE",
+    "ja": "平 ",
+    "refs": [
+      "BDE4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DA8",
+    "ja": "木曾",
+    "refs": [
+      "BDF4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DA4",
+    "ja": "源 ",
+    "refs": [
+      "BE02"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D9E",
+    "ja": "河野",
+    "refs": [
+      "BE10"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D98",
+    "ja": "菊池",
+    "refs": [
+      "BE1E"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D94",
+    "ja": "源 ",
+    "refs": [
+      "BE58"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DC4",
+    "ja": "族\u001bH",
+    "refs": [
+      "BF1A"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "8E93",
+    "ja": "ｧHx",
+    "refs": [
+      "C324",
+      "C368",
+      "14614",
+      "209BE",
+      "20A60"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "1A60E",
+    "ja": "Nｹ",
+    "refs": [
+      "C49C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "6F0A",
+    "ja": "Nｹ",
+    "refs": [
+      "D22A",
+      "D868",
+      "E5C2",
+      "12110",
+      "12B12",
+      "1497C",
+      "1FDB6",
+      "22A86"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "A304",
+    "ja": "BｧNｹ",
+    "refs": [
+      "D5C8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "3D00",
+    "ja": "BｧNｹ",
+    "refs": [
+      "E800",
+      "17E4A"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "1A60C",
+    "ja": "/\nNｹ",
+    "refs": [
+      "F2BE",
+      "21FEE"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "9202",
+    "ja": "ﾈ$p",
+    "refs": [
+      "FEDC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4BDEE",
+    "ja": "杏隠雲塩音願銀郡限魂残陣寸膳村談陳鶴電曇汝認濡粘農蛮敏聞鞭凡漫眠娘面門柳夕淀覧麟類錬論腕…亜以右叡甥下企九袈個佐仕諏世曾他値津亭兎奈二濡寧乃巴卑不兵保摩味務冥模也油予羅利瑠令呂倭々賈煕熹奎崔襄弩",
+    "refs": [
+      "10DFE"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4BE48",
+    "ja": "亜以右叡甥下企九袈個佐仕諏世曾他値津亭兎奈二濡寧乃巴卑不兵保摩味務冥模也油予羅利瑠令呂倭々賈煕熹奎崔襄弩",
+    "refs": [
+      "10E12"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4BEA2",
+    "ja": "賈煕熹奎崔襄弩",
+    "refs": [
+      "10E26"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "557C",
+    "ja": "BｧHx",
+    "refs": [
+      "111BA"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26F0A",
+    "ja": "魯",
+    "refs": [
+      "111C6",
+      "1BDBE",
+      "4B564"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "66E8",
+    "ja": "Nｹ",
+    "refs": [
+      "111FE",
+      "1BFDE",
+      "1C0DC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "16F0A",
+    "ja": "N侵uNV",
+    "refs": [
+      "112D0",
+      "11B64",
+      "17078",
+      "170E6",
+      "1778E",
+      "17894",
+      "1B96E",
+      "1CC7C",
+      "20EB6",
+      "2397C",
+      "24036",
+      "24294"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "F644",
+    "ja": "Nｹ",
+    "refs": [
+      "1163E"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "A61C",
+    "ja": "Nｹ",
+    "refs": [
+      "11C12"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "16F0B",
+    "ja": "侵uNV",
+    "refs": [
+      "12882",
+      "1732A",
+      "17D0A"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "1A424",
+    "ja": "r\nNｹ",
+    "refs": [
+      "12DB8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "1A608",
+    "ja": "$ｴ/",
+    "refs": [
+      "12DE2"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "A65E",
+    "ja": "BｧNｹ",
+    "refs": [
+      "141B0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "1A010",
+    "ja": "蛻 |",
+    "refs": [
+      "154F6"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4C32A",
+    "ja": "春",
+    "refs": [
+      "1556A",
+      "155D4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4C316",
+    "ja": "平泉",
+    "refs": [
+      "155B6"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "A200",
+    "ja": "Nｹ",
+    "refs": [
+      "16E16"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "EE5C",
+    "ja": "BｧNｹ",
+    "refs": [
+      "191D0",
+      "19204",
+      "19530",
+      "1B38C",
+      "1B524"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4CE4A",
+    "ja": "遠征",
+    "refs": [
+      "199DA"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "A60E",
+    "ja": "Nｹ",
+    "refs": [
+      "1C556"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "1A604",
+    "ja": "Nｹ",
+    "refs": [
+      "1DB5C",
+      "235BA"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "24002",
+    "ja": "Nｹ",
+    "refs": [
+      "1DFA2",
+      "4D3EC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "1A024",
+    "ja": "N禰y",
+    "refs": [
+      "1DFA4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "6F08",
+    "ja": "/\nNｹ",
+    "refs": [
+      "1E650"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "A334",
+    "ja": "/\n/\nBｧNｹ",
+    "refs": [
+      "21866"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "A300",
+    "ja": "/\n/\nBｧNｹ",
+    "refs": [
+      "2381E"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "24642",
+    "ja": "4朗ｹ",
+    "refs": [
+      "24B1A",
+      "24B50"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF26",
+    "ja": "%2d番   不可",
+    "refs": [
+      "25996"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "16DB",
+    "ja": "嚢術",
+    "refs": [
+      "268BE",
+      "4D4DE"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4B8",
+    "ja": "ﾉﾂ .",
+    "refs": [
+      "268E2"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "691",
+    "ja": "ﾉ$ﾃp",
+    "refs": [
+      "26F82"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "693",
+    "ja": "ﾃp",
+    "refs": [
+      "2970A"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "24000",
+    "ja": "槓Nｹ",
+    "refs": [
+      "2D4B2",
+      "2DD2A",
+      "2DE2E",
+      "2DE62",
+      "2DEFC",
+      "2DF30",
+      "2DF64",
+      "2FD90",
+      "2FDBC",
+      "2FDF0",
+      "2FDF4",
+      "2FE94",
+      "2FEF4",
+      "2FF94",
+      "3219C",
+      "32238",
+      "32270",
+      "342D8",
+      "34304",
+      "34338",
+      "3433C",
+      "343DC",
+      "3443C",
+      "344DC",
+      "39DC4",
+      "3A744",
+      "3A764",
+      "3C6A4",
+      "3D0F6",
+      "3D824",
+      "3DC44",
+      "3DE30",
+      "42004",
+      "429C4",
+      "46304",
+      "4882C",
+      "48840",
+      "48854",
+      "488A4",
+      "488B8",
+      "48944",
+      "48958",
+      "4896C",
+      "48994",
+      "489A8",
+      "489BC",
+      "489D0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "24001",
+    "ja": "ﾈNｹ",
+    "refs": [
+      "2DFCC",
+      "2FF5C",
+      "344A4",
+      "38590",
+      "3BAB0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "24200",
+    "ja": "挾Nｹ",
+    "refs": [
+      "3033C",
+      "325E0",
+      "34884",
+      "4D670",
+      "4D682"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "1D42",
+    "ja": "Rざｹ",
+    "refs": [
+      "3079C",
+      "34CE4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "24300",
+    "ja": "Nｹ",
+    "refs": [
+      "323AA",
+      "469B0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "1B504",
+    "ja": "Nｹ",
+    "refs": [
+      "359F0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "1DFD4",
+    "ja": "Nｹ",
+    "refs": [
+      "359F8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2040E",
+    "ja": "Nｹ",
+    "refs": [
+      "359FC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "22A1C",
+    "ja": "Nｹ",
+    "refs": [
+      "35A04"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "3362",
+    "ja": "BｧHx",
+    "refs": [
+      "36720"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "1477A",
+    "ja": "4ｺ/\nNｹ",
+    "refs": [
+      "369C0",
+      "36C40"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "14502",
+    "ja": "ｴ9",
+    "refs": [
+      "36CE0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "5731",
+    "ja": "チ",
+    "refs": [
+      "378B0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C32",
+    "ja": "ｰﾗ\u001bH",
+    "refs": [
+      "37F02"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "3890",
+    "ja": "Lﾟ",
+    "refs": [
+      "38086",
+      "3D6F8",
+      "4575C",
+      "46266"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "3840",
+    "ja": "Nｹ",
+    "refs": [
+      "396E6"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "24306",
+    "ja": "Nｹ",
+    "refs": [
+      "39CB0",
+      "3F050",
+      "411D0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "3848",
+    "ja": "NuNｹ",
+    "refs": [
+      "3A086",
+      "3CA66",
+      "45C7C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "1A320",
+    "ja": "Nｹ",
+    "refs": [
+      "3A3B0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "484",
+    "ja": "ﾀﾁg",
+    "refs": [
+      "3ADE6",
+      "412C6"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "5B00",
+    "ja": "槓Nｹ",
+    "refs": [
+      "3B910"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "471A",
+    "ja": "Lﾟ",
+    "refs": [
+      "3C970"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "7E24",
+    "ja": "/\nNｹ",
+    "refs": [
+      "3CE10"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "25F11",
+    "ja": "\nNｹ",
+    "refs": [
+      "3D010"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "25E62",
+    "ja": "Nｹ",
+    "refs": [
+      "3D4B0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4701",
+    "ja": "ｲ3ﾀ",
+    "refs": [
+      "3E430",
+      "3EF70"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "24C03",
+    "ja": "滴x",
+    "refs": [
+      "3E4F0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "24202",
+    "ja": "Nｹ",
+    "refs": [
+      "3E8F0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "411E",
+    "ja": "Lﾟ",
+    "refs": [
+      "3E910"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4F70",
+    "ja": "櫚3ﾇ",
+    "refs": [
+      "3EA70"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4F04",
+    "ja": "Nｹ",
+    "refs": [
+      "3EF50",
+      "40020"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "24304",
+    "ja": ".zNｹ",
+    "refs": [
+      "40670"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "24604",
+    "ja": "Nｹ",
+    "refs": [
+      "41090"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "BF00",
+    "ja": "Nｹ",
+    "refs": [
+      "420A4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "3C10",
+    "ja": "Lﾟ",
+    "refs": [
+      "44C18"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "24405",
+    "ja": "L#ﾀ",
+    "refs": [
+      "44EF0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "3C94",
+    "ja": "Nｹ",
+    "refs": [
+      "45546"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "3C46",
+    "ja": "`,RBNｹ",
+    "refs": [
+      "463D8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "24201",
+    "ja": "pNｹ",
+    "refs": [
+      "46C90"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "24010",
+    "ja": "Nｹ",
+    "refs": [
+      "48824",
+      "48874",
+      "48914",
+      "4893C",
+      "48950"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "14017",
+    "ja": "tX繍@g@Hx",
+    "refs": [
+      "488DC",
+      "48904"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "268F0",
+    "ja": "ﾀﾞｲ\u001bH",
+    "refs": [
+      "4B054"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "268EA",
+    "ja": "ｶﾞｲ\u001bH",
+    "refs": [
+      "4B058"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "268E4",
+    "ja": "ﾄｸ\u001bH",
+    "refs": [
+      "4B05C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "268DC",
+    "ja": "･ﾍﾞｷ\u001bH",
+    "refs": [
+      "4B060"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "268D6",
+    "ja": "ｸﾙ\u001bH",
+    "refs": [
+      "4B064"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26910",
+    "ja": "ｼﾞｬﾔ\u001bH",
+    "refs": [
+      "4B068"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26908",
+    "ja": "ﾗｰｼﾞｬ\u001bH",
+    "refs": [
+      "4B06C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26902",
+    "ja": "ｸﾗ\u001bH",
+    "refs": [
+      "4B070"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "268FC",
+    "ja": "ﾄﾞﾗ\u001bH",
+    "refs": [
+      "4B074"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "268F6",
+    "ja": "ﾄｩ\u001bH",
+    "refs": [
+      "4B078"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269E6",
+    "ja": "藤原",
+    "refs": [
+      "4B07C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269E0",
+    "ja": "和田",
+    "refs": [
+      "4B080"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269DA",
+    "ja": "北条",
+    "refs": [
+      "4B084"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269D4",
+    "ja": "比企",
+    "refs": [
+      "4B088"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269D0",
+    "ja": "平 ",
+    "refs": [
+      "4B08C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269CA",
+    "ja": "佐竹",
+    "refs": [
+      "4B090"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269C4",
+    "ja": "大庭",
+    "refs": [
+      "4B094"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269BE",
+    "ja": "佐藤",
+    "refs": [
+      "4B098"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269B8",
+    "ja": "足利",
+    "refs": [
+      "4B09C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269B2",
+    "ja": "安達",
+    "refs": [
+      "4B0A0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269AC",
+    "ja": "阿野",
+    "refs": [
+      "4B0A4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269A6",
+    "ja": "九条",
+    "refs": [
+      "4B0A8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269A0",
+    "ja": "武田",
+    "refs": [
+      "4B0AC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2699A",
+    "ja": "一条",
+    "refs": [
+      "4B0B0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26994",
+    "ja": "板垣",
+    "refs": [
+      "4B0B4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2698E",
+    "ja": "新田",
+    "refs": [
+      "4B0B8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26986",
+    "ja": "佐々木",
+    "refs": [
+      "4B0BC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26980",
+    "ja": "中原",
+    "refs": [
+      "4B0C0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2697A",
+    "ja": "鎌田",
+    "refs": [
+      "4B0C4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26974",
+    "ja": "里見",
+    "refs": [
+      "4B0C8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2696C",
+    "ja": "宇都宮",
+    "refs": [
+      "4B0CC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26966",
+    "ja": "小山",
+    "refs": [
+      "4B0D0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26960",
+    "ja": "結城",
+    "refs": [
+      "4B0D4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2695A",
+    "ja": "江戸",
+    "refs": [
+      "4B0D8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26954",
+    "ja": "越智",
+    "refs": [
+      "4B0DC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2694E",
+    "ja": "曾我",
+    "refs": [
+      "4B0E0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26948",
+    "ja": "河越",
+    "refs": [
+      "4B0E4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26942",
+    "ja": "菊池",
+    "refs": [
+      "4B0E8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2693C",
+    "ja": "村上",
+    "refs": [
+      "4B0EC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26936",
+    "ja": "中山",
+    "refs": [
+      "4B0F0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26930",
+    "ja": "山本",
+    "refs": [
+      "4B0F4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2692C",
+    "ja": "源 ",
+    "refs": [
+      "4B0F8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26924",
+    "ja": "津々見",
+    "refs": [
+      "4B0FC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2691E",
+    "ja": "豊島",
+    "refs": [
+      "4B100"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26918",
+    "ja": "新田",
+    "refs": [
+      "4B104"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A38",
+    "ja": "頼",
+    "refs": [
+      "4B108"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A34",
+    "ja": "実",
+    "refs": [
+      "4B10C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A30",
+    "ja": "義",
+    "refs": [
+      "4B110"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A2C",
+    "ja": "泰",
+    "refs": [
+      "4B114"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A28",
+    "ja": "清",
+    "refs": [
+      "4B118"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A24",
+    "ja": "忠",
+    "refs": [
+      "4B11C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A20",
+    "ja": "為",
+    "refs": [
+      "4B120"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A1C",
+    "ja": "道",
+    "refs": [
+      "4B124"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A18",
+    "ja": "幸",
+    "refs": [
+      "4B128"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A14",
+    "ja": "宗",
+    "refs": [
+      "4B12C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A10",
+    "ja": "光",
+    "refs": [
+      "4B130"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A0C",
+    "ja": "兼",
+    "refs": [
+      "4B134"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A08",
+    "ja": "和",
+    "refs": [
+      "4B138"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A04",
+    "ja": "貞",
+    "refs": [
+      "4B13C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A00",
+    "ja": "国",
+    "refs": [
+      "4B140"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269FC",
+    "ja": "朝",
+    "refs": [
+      "4B144"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269F8",
+    "ja": "通",
+    "refs": [
+      "4B148"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269F4",
+    "ja": "利",
+    "refs": [
+      "4B14C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269F0",
+    "ja": "資",
+    "refs": [
+      "4B150"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "269EC",
+    "ja": "教",
+    "refs": [
+      "4B154"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A88",
+    "ja": "時",
+    "refs": [
+      "4B158"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A84",
+    "ja": "親",
+    "refs": [
+      "4B15C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A80",
+    "ja": "政",
+    "refs": [
+      "4B160"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A7C",
+    "ja": "家",
+    "refs": [
+      "4B164"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A78",
+    "ja": "高",
+    "refs": [
+      "4B168"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A74",
+    "ja": "氏",
+    "refs": [
+      "4B16C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A70",
+    "ja": "綱",
+    "refs": [
+      "4B170"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A6C",
+    "ja": "長",
+    "refs": [
+      "4B174"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A68",
+    "ja": "盛",
+    "refs": [
+      "4B178"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A64",
+    "ja": "遠",
+    "refs": [
+      "4B17C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A60",
+    "ja": "景",
+    "refs": [
+      "4B180"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A5C",
+    "ja": "季",
+    "refs": [
+      "4B184"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A58",
+    "ja": "衡",
+    "refs": [
+      "4B188"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A54",
+    "ja": "信",
+    "refs": [
+      "4B18C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A50",
+    "ja": "経",
+    "refs": [
+      "4B190"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A4C",
+    "ja": "成",
+    "refs": [
+      "4B194"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A48",
+    "ja": "平",
+    "refs": [
+      "4B198"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A44",
+    "ja": "隆",
+    "refs": [
+      "4B19C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A40",
+    "ja": "茂",
+    "refs": [
+      "4B1A0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A3C",
+    "ja": "久",
+    "refs": [
+      "4B1A4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26AA8",
+    "ja": "ﾊﾞｰﾄ\u001bH",
+    "refs": [
+      "4B1A8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26AA0",
+    "ja": "ﾍﾞｽﾄ\u001bH",
+    "refs": [
+      "4B1AC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A9A",
+    "ja": "ﾄｩｽ\u001bH",
+    "refs": [
+      "4B1B0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A94",
+    "ja": "ｽﾀﾝ\u001bH",
+    "refs": [
+      "4B1B4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26A8C",
+    "ja": "ｳﾞｨﾋ\u001bH",
+    "refs": [
+      "4B1B8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26ACA",
+    "ja": "ｼｵｽ\u001bH",
+    "refs": [
+      "4B1BC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26AC4",
+    "ja": "ﾄﾘ\u001bH",
+    "refs": [
+      "4B1C0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26ABC",
+    "ja": "ﾄﾞﾛｽ\u001bH",
+    "refs": [
+      "4B1C4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26AB6",
+    "ja": "ｽﾗﾌ\u001bH",
+    "refs": [
+      "4B1C8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26AB0",
+    "ja": "ｽｷ\u001bH",
+    "refs": [
+      "4B1CC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26AF2",
+    "ja": "\u001bKｱﾙ･",
+    "refs": [
+      "4B1D0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26AEC",
+    "ja": "\u001bKｹｲ",
+    "refs": [
+      "4B1D4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26AE6",
+    "ja": "\u001bKﾏﾌ",
+    "refs": [
+      "4B1D8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26ADE",
+    "ja": "\u001bKｲﾌﾞﾝ",
+    "refs": [
+      "4B1DC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26AD6",
+    "ja": "\u001bKｱﾌﾞﾄﾞ",
+    "refs": [
+      "4B1E0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26AD0",
+    "ja": "\u001bKﾅｰ",
+    "refs": [
+      "4B1E4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B34",
+    "ja": "李",
+    "refs": [
+      "4B1E8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B30",
+    "ja": "陳",
+    "refs": [
+      "4B1EC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B2C",
+    "ja": "王",
+    "refs": [
+      "4B1F0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B28",
+    "ja": "朱",
+    "refs": [
+      "4B1F4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B24",
+    "ja": "劉",
+    "refs": [
+      "4B1F8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B20",
+    "ja": "金",
+    "refs": [
+      "4B1FC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B1C",
+    "ja": "張",
+    "refs": [
+      "4B200"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B18",
+    "ja": "関",
+    "refs": [
+      "4B204"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B14",
+    "ja": "陸",
+    "refs": [
+      "4B208"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B10",
+    "ja": "厳",
+    "refs": [
+      "4B20C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B0C",
+    "ja": "石",
+    "refs": [
+      "4B210"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B08",
+    "ja": "楊",
+    "refs": [
+      "4B214"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B04",
+    "ja": "高",
+    "refs": [
+      "4B218"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B00",
+    "ja": "郭",
+    "refs": [
+      "4B21C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26AFC",
+    "ja": "孟",
+    "refs": [
+      "4B220"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26AF8",
+    "ja": "韓",
+    "refs": [
+      "4B224"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B72",
+    "ja": "徳",
+    "refs": [
+      "4B228"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B6E",
+    "ja": "元",
+    "refs": [
+      "4B22C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B6A",
+    "ja": "大",
+    "refs": [
+      "4B230"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B66",
+    "ja": "健",
+    "refs": [
+      "4B234"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B62",
+    "ja": "安",
+    "refs": [
+      "4B238"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B5E",
+    "ja": "文",
+    "refs": [
+      "4B23C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B5A",
+    "ja": "子",
+    "refs": [
+      "4B240"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B56",
+    "ja": "宝",
+    "refs": [
+      "4B244"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B52",
+    "ja": "克",
+    "refs": [
+      "4B248"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B4E",
+    "ja": "継",
+    "refs": [
+      "4B24C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B4A",
+    "ja": "紹",
+    "refs": [
+      "4B250"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B46",
+    "ja": "敬",
+    "refs": [
+      "4B254"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B42",
+    "ja": "宗",
+    "refs": [
+      "4B258"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B3E",
+    "ja": "承",
+    "refs": [
+      "4B25C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B3A",
+    "ja": "世",
+    "refs": [
+      "4B260"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26BB2",
+    "ja": "明",
+    "refs": [
+      "4B268"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26BAE",
+    "ja": "昭",
+    "refs": [
+      "4B26C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26BAA",
+    "ja": "順",
+    "refs": [
+      "4B270"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26BA6",
+    "ja": "融",
+    "refs": [
+      "4B274"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26BA2",
+    "ja": "惇",
+    "refs": [
+      "4B278"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B9E",
+    "ja": "広",
+    "refs": [
+      "4B27C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B9A",
+    "ja": "仁",
+    "refs": [
+      "4B280"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B96",
+    "ja": "成",
+    "refs": [
+      "4B284"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B92",
+    "ja": "貞",
+    "refs": [
+      "4B288"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B8E",
+    "ja": "信",
+    "refs": [
+      "4B28C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B8A",
+    "ja": "遠",
+    "refs": [
+      "4B290"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B86",
+    "ja": "裕",
+    "refs": [
+      "4B294"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B82",
+    "ja": "義",
+    "refs": [
+      "4B298"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B7E",
+    "ja": "民",
+    "refs": [
+      "4B29C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B7A",
+    "ja": "秀",
+    "refs": [
+      "4B2A0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26B76",
+    "ja": "真",
+    "refs": [
+      "4B2A4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26BCC",
+    "ja": "ｱﾝ\u001bH",
+    "refs": [
+      "4B2C8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26BC6",
+    "ja": "ﾙﾝ\u001bH",
+    "refs": [
+      "4B2CC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26BC0",
+    "ja": "ﾙﾃ\u001bH",
+    "refs": [
+      "4B2D0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26BBA",
+    "ja": "ﾗﾝ\u001bH",
+    "refs": [
+      "4B2D4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26BE4",
+    "ja": "ｽｶ\u001bH",
+    "refs": [
+      "4B2D8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26BDE",
+    "ja": "ｻﾝ\u001bH",
+    "refs": [
+      "4B2DC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26BD8",
+    "ja": "ｸﾝ\u001bH",
+    "refs": [
+      "4B2E0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26BD2",
+    "ja": "ｷﾅ\u001bH",
+    "refs": [
+      "4B2E4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26BFC",
+    "ja": "ｼｬﾅ\u001bH",
+    "refs": [
+      "4B2E8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26BF6",
+    "ja": "ﾊｰﾙ\u001bH",
+    "refs": [
+      "4B2EC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26BF0",
+    "ja": "ﾗｰﾀ\u001bH",
+    "refs": [
+      "4B2F0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26BEA",
+    "ja": "ﾃｨ\u001bH",
+    "refs": [
+      "4B2F4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C14",
+    "ja": "ﾃﾞｨｱ\u001bH",
+    "refs": [
+      "4B2F8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C0E",
+    "ja": "ﾘｰﾅ\u001bH",
+    "refs": [
+      "4B2FC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C08",
+    "ja": "ﾘｽ\u001bH",
+    "refs": [
+      "4B300"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C02",
+    "ja": "ﾚｯﾄ\u001bH",
+    "refs": [
+      "4B304"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C30",
+    "ja": "ﾄﾞｰﾗ\u001bH",
+    "refs": [
+      "4B308"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C2A",
+    "ja": "ｼｱ\u001bH",
+    "refs": [
+      "4B30C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C22",
+    "ja": "ﾘｰﾁｪ\u001bH",
+    "refs": [
+      "4B310"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C1C",
+    "ja": "ｱﾝﾇ\u001bH",
+    "refs": [
+      "4B314"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C4A",
+    "ja": "ｻﾞｰﾄﾞ\u001bH",
+    "refs": [
+      "4B318"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C44",
+    "ja": "ﾘｰﾝ\u001bH",
+    "refs": [
+      "4B31C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C3E",
+    "ja": "ｲﾀﾞ\u001bH",
+    "refs": [
+      "4B320"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C38",
+    "ja": "ﾃｨﾏ\u001bH",
+    "refs": [
+      "4B324"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C66",
+    "ja": "光",
+    "refs": [
+      "4B328"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C62",
+    "ja": "順",
+    "refs": [
+      "4B32C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C5E",
+    "ja": "昭",
+    "refs": [
+      "4B330"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C5A",
+    "ja": "永",
+    "refs": [
+      "4B334"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C56",
+    "ja": "慈",
+    "refs": [
+      "4B338"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C52",
+    "ja": "恭",
+    "refs": [
+      "4B33C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C7E",
+    "ja": "徳",
+    "refs": [
+      "4B340"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C7A",
+    "ja": "智",
+    "refs": [
+      "4B344"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C76",
+    "ja": "明",
+    "refs": [
+      "4B348"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C72",
+    "ja": "真",
+    "refs": [
+      "4B34C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C6E",
+    "ja": "仁",
+    "refs": [
+      "4B350"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C6A",
+    "ja": "興",
+    "refs": [
+      "4B354"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D3A",
+    "ja": "静",
+    "refs": [
+      "4B358"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D36",
+    "ja": "薫",
+    "refs": [
+      "4B35C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D32",
+    "ja": "雪",
+    "refs": [
+      "4B360"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D2E",
+    "ja": "遥",
+    "refs": [
+      "4B364"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D2A",
+    "ja": "琴",
+    "refs": [
+      "4B368"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D26",
+    "ja": "綾",
+    "refs": [
+      "4B36C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D22",
+    "ja": "茜",
+    "refs": [
+      "4B370"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D1E",
+    "ja": "霞",
+    "refs": [
+      "4B374"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D1A",
+    "ja": "鶴",
+    "refs": [
+      "4B378"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D16",
+    "ja": "巴",
+    "refs": [
+      "4B37C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D12",
+    "ja": "桂",
+    "refs": [
+      "4B380"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D0E",
+    "ja": "梓",
+    "refs": [
+      "4B384"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D0A",
+    "ja": "橘",
+    "refs": [
+      "4B388"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D06",
+    "ja": "愛",
+    "refs": [
+      "4B38C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D02",
+    "ja": "葵",
+    "refs": [
+      "4B390"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CFE",
+    "ja": "文",
+    "refs": [
+      "4B394"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CFA",
+    "ja": "桜",
+    "refs": [
+      "4B398"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CF6",
+    "ja": "乙",
+    "refs": [
+      "4B39C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CF2",
+    "ja": "織",
+    "refs": [
+      "4B3A0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CEE",
+    "ja": "渚",
+    "refs": [
+      "4B3A4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CEA",
+    "ja": "清",
+    "refs": [
+      "4B3A8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CE6",
+    "ja": "紫",
+    "refs": [
+      "4B3AC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CE2",
+    "ja": "桃",
+    "refs": [
+      "4B3B0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CDE",
+    "ja": "忍",
+    "refs": [
+      "4B3B4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CDA",
+    "ja": "妙",
+    "refs": [
+      "4B3B8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CD6",
+    "ja": "藤",
+    "refs": [
+      "4B3BC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CD2",
+    "ja": "鈴",
+    "refs": [
+      "4B3C0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CCE",
+    "ja": "鞠",
+    "refs": [
+      "4B3C4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CCA",
+    "ja": "唯",
+    "refs": [
+      "4B3C8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CC6",
+    "ja": "夕",
+    "refs": [
+      "4B3CC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CC2",
+    "ja": "弓",
+    "refs": [
+      "4B3D0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CBE",
+    "ja": "恋",
+    "refs": [
+      "4B3D4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CBA",
+    "ja": "淀",
+    "refs": [
+      "4B3D8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CB6",
+    "ja": "徳",
+    "refs": [
+      "4B3DC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CB2",
+    "ja": "月",
+    "refs": [
+      "4B3E0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CAE",
+    "ja": "菊",
+    "refs": [
+      "4B3E4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CAA",
+    "ja": "朝",
+    "refs": [
+      "4B3E8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CA6",
+    "ja": "星",
+    "refs": [
+      "4B3EC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26CA2",
+    "ja": "和",
+    "refs": [
+      "4B3F0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C9E",
+    "ja": "舞",
+    "refs": [
+      "4B3F4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C9A",
+    "ja": "泉",
+    "refs": [
+      "4B3F8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C96",
+    "ja": "恵",
+    "refs": [
+      "4B3FC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C92",
+    "ja": "涼",
+    "refs": [
+      "4B400"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C8E",
+    "ja": "香",
+    "refs": [
+      "4B404"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C88",
+    "ja": "沙羅",
+    "refs": [
+      "4B408"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26C82",
+    "ja": "瑠璃",
+    "refs": [
+      "4B40C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D68",
+    "ja": "藤原",
+    "refs": [
+      "4B430"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D62",
+    "ja": "佐竹",
+    "refs": [
+      "4B434"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D5E",
+    "ja": "平 ",
+    "refs": [
+      "4B438"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D58",
+    "ja": "木曾",
+    "refs": [
+      "4B43C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D54",
+    "ja": "源 ",
+    "refs": [
+      "4B440"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D4E",
+    "ja": "河野",
+    "refs": [
+      "4B444"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D48",
+    "ja": "菊池",
+    "refs": [
+      "4B448"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D8E",
+    "ja": "藤原",
+    "refs": [
+      "4B44C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D88",
+    "ja": "佐竹",
+    "refs": [
+      "4B450"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D84",
+    "ja": "平 ",
+    "refs": [
+      "4B454"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D7E",
+    "ja": "木曾",
+    "refs": [
+      "4B458"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D7A",
+    "ja": "源 ",
+    "refs": [
+      "4B45C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D74",
+    "ja": "河野",
+    "refs": [
+      "4B460"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26D6E",
+    "ja": "菊池",
+    "refs": [
+      "4B464"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DFE",
+    "ja": "東",
+    "refs": [
+      "4B468"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DFA",
+    "ja": "西",
+    "refs": [
+      "4B46C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DF6",
+    "ja": "南",
+    "refs": [
+      "4B470"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DF2",
+    "ja": "北",
+    "refs": [
+      "4B474"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DEE",
+    "ja": "大",
+    "refs": [
+      "4B478"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DEA",
+    "ja": "上",
+    "refs": [
+      "4B47C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DE6",
+    "ja": "下",
+    "refs": [
+      "4B480"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DE2",
+    "ja": "中",
+    "refs": [
+      "4B484"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DDE",
+    "ja": "新",
+    "refs": [
+      "4B488"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DDA",
+    "ja": "前",
+    "refs": [
+      "4B48C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DD6",
+    "ja": "赤",
+    "refs": [
+      "4B490"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DD2",
+    "ja": "白",
+    "refs": [
+      "4B494"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DCE",
+    "ja": "黒",
+    "refs": [
+      "4B498"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26DCA",
+    "ja": "青",
+    "refs": [
+      "4B49C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E3E",
+    "ja": "山",
+    "refs": [
+      "4B4A0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E3A",
+    "ja": "川",
+    "refs": [
+      "4B4A4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E36",
+    "ja": "谷",
+    "refs": [
+      "4B4A8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E32",
+    "ja": "海",
+    "refs": [
+      "4B4AC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E2E",
+    "ja": "森",
+    "refs": [
+      "4B4B0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E2A",
+    "ja": "泉",
+    "refs": [
+      "4B4B4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E26",
+    "ja": "河",
+    "refs": [
+      "4B4B8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E22",
+    "ja": "倉",
+    "refs": [
+      "4B4BC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E1E",
+    "ja": "風",
+    "refs": [
+      "4B4C0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E1A",
+    "ja": "城",
+    "refs": [
+      "4B4C4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E16",
+    "ja": "岸",
+    "refs": [
+      "4B4C8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E12",
+    "ja": "浜",
+    "refs": [
+      "4B4CC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E0E",
+    "ja": "島",
+    "refs": [
+      "4B4D0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E0A",
+    "ja": "丘",
+    "refs": [
+      "4B4D4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E06",
+    "ja": "野",
+    "refs": [
+      "4B4D8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E02",
+    "ja": "原",
+    "refs": [
+      "4B4DC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E70",
+    "ja": "幕府",
+    "refs": [
+      "4B4E0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E68",
+    "ja": "執政府",
+    "refs": [
+      "4B4E4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E62",
+    "ja": "政権",
+    "refs": [
+      "4B4E8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E5C",
+    "ja": "国府",
+    "refs": [
+      "4B4EC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E56",
+    "ja": "王国",
+    "refs": [
+      "4B4F0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E50",
+    "ja": "王朝",
+    "refs": [
+      "4B4F4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E48",
+    "ja": "武士団",
+    "refs": [
+      "4B4F8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E42",
+    "ja": "軍団",
+    "refs": [
+      "4B4FC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E84",
+    "ja": "朝",
+    "refs": [
+      "4B500"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E7E",
+    "ja": "王国",
+    "refs": [
+      "4B504"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E7A",
+    "ja": "領",
+    "refs": [
+      "4B508"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E76",
+    "ja": "国",
+    "refs": [
+      "4B50C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EA2",
+    "ja": "帝国",
+    "refs": [
+      "4B510"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E9C",
+    "ja": "王国",
+    "refs": [
+      "4B514"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E96",
+    "ja": "公国",
+    "refs": [
+      "4B518"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E90",
+    "ja": "連合",
+    "refs": [
+      "4B51C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26E8C",
+    "ja": "朝",
+    "refs": [
+      "4B520"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EC6",
+    "ja": "前",
+    "refs": [
+      "4B524"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EC2",
+    "ja": "後",
+    "refs": [
+      "4B528"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EBE",
+    "ja": "南",
+    "refs": [
+      "4B52C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EBA",
+    "ja": "北",
+    "refs": [
+      "4B530"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EB6",
+    "ja": "西",
+    "refs": [
+      "4B534"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EB2",
+    "ja": "東",
+    "refs": [
+      "4B538"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EAE",
+    "ja": "大",
+    "refs": [
+      "4B53C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26F2A",
+    "ja": "遼",
+    "refs": [
+      "4B544"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26F26",
+    "ja": "燕",
+    "refs": [
+      "4B548"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26F22",
+    "ja": "韓",
+    "refs": [
+      "4B54C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26F1E",
+    "ja": "漢",
+    "refs": [
+      "4B550"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26F1A",
+    "ja": "周",
+    "refs": [
+      "4B554"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26F16",
+    "ja": "楚",
+    "refs": [
+      "4B558"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26F12",
+    "ja": "呉",
+    "refs": [
+      "4B55C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26F0E",
+    "ja": "晋",
+    "refs": [
+      "4B560"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26F06",
+    "ja": "新",
+    "refs": [
+      "4B568"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26F02",
+    "ja": "秦",
+    "refs": [
+      "4B56C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EFE",
+    "ja": "斉",
+    "refs": [
+      "4B570"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EFA",
+    "ja": "曹",
+    "refs": [
+      "4B574"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EF6",
+    "ja": "鄭",
+    "refs": [
+      "4B578"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EF2",
+    "ja": "唐",
+    "refs": [
+      "4B57C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EEE",
+    "ja": "商",
+    "refs": [
+      "4B580"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EEA",
+    "ja": "梁",
+    "refs": [
+      "4B584"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EE6",
+    "ja": "越",
+    "refs": [
+      "4B588"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EE2",
+    "ja": "陳",
+    "refs": [
+      "4B58C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EDE",
+    "ja": "明",
+    "refs": [
+      "4B590"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26EDA",
+    "ja": "衛",
+    "refs": [
+      "4B594"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26ED6",
+    "ja": "金",
+    "refs": [
+      "4B598"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26ED2",
+    "ja": "許",
+    "refs": [
+      "4B59C"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26ECE",
+    "ja": "夏",
+    "refs": [
+      "4B5A0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26ECA",
+    "ja": "清",
+    "refs": [
+      "4B5A4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26F3E",
+    "ja": "帝国",
+    "refs": [
+      "4B5A8"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26F38",
+    "ja": "王朝",
+    "refs": [
+      "4B5AC"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26F34",
+    "ja": "朝",
+    "refs": [
+      "4B5B0"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "26F30",
+    "ja": "国",
+    "refs": [
+      "4B5B4"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27622",
+    "ja": "ｶﾞ",
+    "refs": [
+      "4BCAE"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2761E",
+    "ja": "ｷﾞ",
+    "refs": [
+      "4BCB2"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2761A",
+    "ja": "ｸﾞ",
+    "refs": [
+      "4BCB6"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27616",
+    "ja": "ｹﾞ",
+    "refs": [
+      "4BCBA"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27612",
+    "ja": "ｺﾞ",
+    "refs": [
+      "4BCBE"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2760E",
+    "ja": "ｻﾞ",
+    "refs": [
+      "4BCC2"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2760A",
+    "ja": "ｼﾞ",
+    "refs": [
+      "4BCC6"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27606",
+    "ja": "ｽﾞ",
+    "refs": [
+      "4BCCA"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "27602",
+    "ja": "ｾﾞ",
+    "refs": [
+      "4BCCE"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "275FE",
+    "ja": "ｿﾞ",
+    "refs": [
+      "4BCD2"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "275FA",
+    "ja": "ﾀﾞ",
+    "refs": [
+      "4BCD6"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "275F6",
+    "ja": "ﾁﾞ",
+    "refs": [
+      "4BCDA"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "275F2",
+    "ja": "ﾂﾞ",
+    "refs": [
+      "4BCDE"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "275EE",
+    "ja": "ﾃﾞ",
+    "refs": [
+      "4BCE2"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "275EA",
+    "ja": "ﾄﾞ",
+    "refs": [
+      "4BCE6"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "275E6",
+    "ja": "ﾊﾞ",
+    "refs": [
+      "4BCEA"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "275E2",
+    "ja": "ﾋﾞ",
+    "refs": [
+      "4BCEE"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "275DE",
+    "ja": "ﾌﾞ",
+    "refs": [
+      "4BCF2"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "275DA",
+    "ja": "ﾍﾞ",
+    "refs": [
+      "4BCF6"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "275D6",
+    "ja": "ﾎﾞ",
+    "refs": [
+      "4BCFA"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "275D2",
+    "ja": "ﾊﾟ",
+    "refs": [
+      "4BCFE"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "275CE",
+    "ja": "ﾋﾟ",
+    "refs": [
+      "4BD02"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "275CA",
+    "ja": "ﾌﾟ",
+    "refs": [
+      "4BD06"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "275C6",
+    "ja": "ﾍﾟ",
+    "refs": [
+      "4BD0A"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "275C2",
+    "ja": "ﾎﾟ",
+    "refs": [
+      "4BD0E"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "275A2",
+    "ja": "ｳﾞ",
+    "refs": [
+      "4BD4A"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "1423C",
+    "ja": "P渋",
+    "refs": [
+      "4D120"
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "24404",
+    "ja": "8L#ﾀ",
+    "refs": [
+      "4D548",
+      "4D56C"
+    ]
+  },
+  {
+    "file": "XXX.PRG;1",
+    "offset": "483C",
+    "ja": "334567:?FNV]ipx∴件髄駐酎随決』pi]VNF?:76543",
+    "refs": [
+      "2972"
+    ]
+  },
+  {
+    "file": "XXX.PRG;1",
+    "offset": "658",
+    "ja": "BｧBｧHx",
+    "refs": [
+      "45EA",
+      "460E",
+      "47D6"
+    ]
+  },
+  {
+    "file": "XXX.PRG;1",
+    "offset": "8F0",
+    "ja": "BｧBｧHx",
+    "refs": [
+      "45F6",
+      "4602",
+      "47E2"
+    ]
+  }
+]

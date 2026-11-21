@@ -1,0 +1,1 @@
+PASS: all 453 biographies translated; 7 tabbed originals; exact source bytes, shared bank capacity, 7 lines and 22 columns

@@ -1,0 +1,1 @@
+PASS: original 36-candidate saved-frame overwrite reproduced; all 0..36 candidates preserve caller frame, stack and NULL terminator after patch

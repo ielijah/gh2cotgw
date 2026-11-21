@@ -1,0 +1,17 @@
+[
+  {
+    "script": "settings",
+    "status": "pass",
+    "scope": "text/UI portion only"
+  },
+  {
+    "script": "children-limit",
+    "status": "pass",
+    "scope": "text/UI portion only"
+  },
+  {
+    "script": "turn-deployment",
+    "status": "pass",
+    "scope": "text/UI portion only"
+  }
+]

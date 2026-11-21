@@ -1,0 +1,422 @@
+[
+  {
+    "id": "SMD-0000",
+    "before": "(Д/Н)?",
+    "after": "Д/Н?",
+    "image": "smd-SMD-0000.png"
+  },
+  {
+    "id": "SMD-0017",
+    "before": "(Оруж)",
+    "after": "Оруж",
+    "image": "smd-SMD-0017.png"
+  },
+  {
+    "id": "SMD-0018",
+    "before": "(Еда)",
+    "after": "Еда",
+    "image": "smd-SMD-0018.png"
+  },
+  {
+    "id": "SMD-0019",
+    "before": "(Прян)",
+    "after": "Прян",
+    "image": "smd-SMD-0019.png"
+  },
+  {
+    "id": "SMD-0020",
+    "before": "(Ткани)",
+    "after": "Ткани",
+    "image": "smd-SMD-0020.png"
+  },
+  {
+    "id": "SMD-0021",
+    "before": "(Стек)",
+    "after": "Стек",
+    "image": "smd-SMD-0021.png"
+  },
+  {
+    "id": "SMD-0022",
+    "before": "(Керамика)",
+    "after": "Керамика",
+    "image": "smd-SMD-0022.png"
+  },
+  {
+    "id": "SMD-0023",
+    "before": "(Дерево)",
+    "after": "Дерево",
+    "image": "smd-SMD-0023.png"
+  },
+  {
+    "id": "SMD-0024",
+    "before": "(Лекар.)",
+    "after": "Лекар.",
+    "image": "smd-SMD-0024.png"
+  },
+  {
+    "id": "SMD-0025",
+    "before": "(Украш)",
+    "after": "Украш",
+    "image": "smd-SMD-0025.png"
+  },
+  {
+    "id": "SMD-0026",
+    "before": "(Сам)",
+    "after": "Сам",
+    "image": "smd-SMD-0026.png"
+  },
+  {
+    "id": "SMD-0027",
+    "before": "(Шелк)",
+    "after": "Шелк",
+    "image": "smd-SMD-0027.png"
+  },
+  {
+    "id": "SMD-0028",
+    "before": "(Мех)",
+    "after": "Мех",
+    "image": "smd-SMD-0028.png"
+  },
+  {
+    "id": "SMD-0215",
+    "before": "(Венец.)",
+    "after": "Венец.",
+    "image": "smd-SMD-0215.png"
+  },
+  {
+    "id": "SMD-0216",
+    "before": "(Ислам.)",
+    "after": "Ислам.",
+    "image": "smd-SMD-0216.png"
+  },
+  {
+    "id": "SMD-0217",
+    "before": "(Китай.)",
+    "after": "Китай.",
+    "image": "smd-SMD-0217.png"
+  },
+  {
+    "id": "SMD-0218",
+    "before": "(Уйгур.)",
+    "after": "Уйгур.",
+    "image": "smd-SMD-0218.png"
+  },
+  {
+    "id": "SMD-0219",
+    "before": "(Покорн.)",
+    "after": "Покорн.",
+    "image": "smd-SMD-0219.png"
+  },
+  {
+    "id": "SMD-0220",
+    "before": "(Мир) ",
+    "after": "Мир ",
+    "image": "smd-SMD-0220.png"
+  },
+  {
+    "id": "SMD-0221",
+    "before": "(Дань)",
+    "after": "Дань",
+    "image": "smd-SMD-0221.png"
+  },
+  {
+    "id": "SMD-0222",
+    "before": "(Поход)",
+    "after": "Поход",
+    "image": "smd-SMD-0222.png"
+  },
+  {
+    "id": "SMD-0223",
+    "before": "(Баланс)",
+    "after": "Баланс",
+    "image": "smd-SMD-0223.png"
+  },
+  {
+    "id": "SMD-0224",
+    "before": "(Баланс)",
+    "after": "Баланс",
+    "image": "smd-SMD-0224.png"
+  },
+  {
+    "id": "SMD-0225",
+    "before": "(Баланс)",
+    "after": "Баланс",
+    "image": "smd-SMD-0225.png"
+  },
+  {
+    "id": "SMD-0226",
+    "before": "(Оружие)",
+    "after": "Оружие",
+    "image": "smd-SMD-0226.png"
+  },
+  {
+    "id": "SMD-0227",
+    "before": "(Кач-во)",
+    "after": "Кач-во",
+    "image": "smd-SMD-0227.png"
+  },
+  {
+    "id": "SMD-0228",
+    "before": "(Кол-во)",
+    "after": "Кол-во",
+    "image": "smd-SMD-0228.png"
+  },
+  {
+    "id": "SMD-0229",
+    "before": "(Защита)",
+    "after": "Защита",
+    "image": "smd-SMD-0229.png"
+  },
+  {
+    "id": "SMD-0230",
+    "before": "(Поля)",
+    "after": "Поля",
+    "image": "smd-SMD-0230.png"
+  },
+  {
+    "id": "SMD-0231",
+    "before": "(Торгов.)",
+    "after": "Торгов.",
+    "image": "smd-SMD-0231.png"
+  },
+  {
+    "id": "SMD-0232",
+    "before": "(Хозяйст.)",
+    "after": "Хозяйст.",
+    "image": "smd-SMD-0232.png"
+  },
+  {
+    "id": "SMD-0233",
+    "before": "(Военный)",
+    "after": "Военный",
+    "image": "smd-SMD-0233.png"
+  },
+  {
+    "id": "SMD-0234",
+    "before": "(Внутрен.)",
+    "after": "Внутрен.",
+    "image": "smd-SMD-0234.png"
+  },
+  {
+    "id": "SMD-0235",
+    "before": "(Промыслы)",
+    "after": "Промыслы",
+    "image": "smd-SMD-0235.png"
+  },
+  {
+    "id": "SMD-0236",
+    "before": "(Дети)",
+    "after": "Дети",
+    "image": "smd-SMD-0236.png"
+  },
+  {
+    "id": "SMD-0237",
+    "before": "(Полководцы)",
+    "after": "Полководцы",
+    "image": "smd-SMD-0237.png"
+  },
+  {
+    "id": "SMD-0238",
+    "before": "(Союзы)",
+    "after": "Союзы",
+    "image": "smd-SMD-0238.png"
+  },
+  {
+    "id": "SMD-0239",
+    "before": "(Союзы)",
+    "after": "Союзы",
+    "image": "smd-SMD-0239.png"
+  },
+  {
+    "id": "SMD-0240",
+    "before": "(Войска)",
+    "after": "Войска",
+    "image": "smd-SMD-0240.png"
+  },
+  {
+    "id": "SMD-0241",
+    "before": "(Войска)",
+    "after": "Войска",
+    "image": "smd-SMD-0241.png"
+  },
+  {
+    "id": "SMD-0242",
+    "before": "(Советник)",
+    "after": "Советник",
+    "image": "smd-SMD-0242.png"
+  },
+  {
+    "id": "SMD-0243",
+    "before": "(Советник)",
+    "after": "Советник",
+    "image": "smd-SMD-0243.png"
+  },
+  {
+    "id": "SMD-0244",
+    "before": "(Правитель)",
+    "after": "Правитель",
+    "image": "smd-SMD-0244.png"
+  },
+  {
+    "id": "SMD-0245",
+    "before": "(Правитель)",
+    "after": "Правитель",
+    "image": "smd-SMD-0245.png"
+  },
+  {
+    "id": "SMD-0246",
+    "before": "(О державе)",
+    "after": "О державе",
+    "image": "smd-SMD-0246.png"
+  },
+  {
+    "id": "SMD-0247",
+    "before": "(О державе)",
+    "after": "О державе",
+    "image": "smd-SMD-0247.png"
+  },
+  {
+    "id": "SMD-0248",
+    "before": "(тихо)",
+    "after": "тихо",
+    "image": "smd-SMD-0248.png"
+  },
+  {
+    "id": "SMD-0249",
+    "before": "(средне)",
+    "after": "средне",
+    "image": "smd-SMD-0249.png"
+  },
+  {
+    "id": "SMD-0250",
+    "before": "(быст)",
+    "after": "быст",
+    "image": "smd-SMD-0250.png"
+  },
+  {
+    "id": "SMD-0251",
+    "before": "(оч. быстр)",
+    "after": "оч. быстр",
+    "image": "smd-SMD-0251.png"
+  },
+  {
+    "id": "SMD-0290",
+    "before": "(Самураи)",
+    "after": "Самураи",
+    "image": "smd-SMD-0290.png"
+  },
+  {
+    "id": "SMD-0291",
+    "before": "(Рыцари)",
+    "after": "Рыцари",
+    "image": "smd-SMD-0291.png"
+  },
+  {
+    "id": "SMD-0292",
+    "before": "(Мамлюки)",
+    "after": "Мамлюки",
+    "image": "smd-SMD-0292.png"
+  },
+  {
+    "id": "SMD-0293",
+    "before": "(Лучники)",
+    "after": "Лучники",
+    "image": "smd-SMD-0293.png"
+  },
+  {
+    "id": "SMD-0294",
+    "before": "(Монголы)",
+    "after": "Монголы",
+    "image": "smd-SMD-0294.png"
+  },
+  {
+    "id": "SMD-0295",
+    "before": "(Уланы)",
+    "after": "Уланы",
+    "image": "smd-SMD-0295.png"
+  },
+  {
+    "id": "SMD-0296",
+    "before": "(Кочев.)",
+    "after": "Кочев.",
+    "image": "smd-SMD-0296.png"
+  },
+  {
+    "id": "SMD-0297",
+    "before": "(Катапул.)",
+    "after": "Катапул.",
+    "image": "smd-SMD-0297.png"
+  },
+  {
+    "id": "SMD-0298",
+    "before": "(Слоны)",
+    "after": "Слоны",
+    "image": "smd-SMD-0298.png"
+  },
+  {
+    "id": "SMD-0299",
+    "before": "(Арбалеты)",
+    "after": "Арбалеты",
+    "image": "smd-SMD-0299.png"
+  },
+  {
+    "id": "SMD-0300",
+    "before": "(Дл. лук)",
+    "after": "Дл. лук",
+    "image": "smd-SMD-0300.png"
+  },
+  {
+    "id": "SMD-0301",
+    "before": "(Кр. лук)",
+    "after": "Кр. лук",
+    "image": "smd-SMD-0301.png"
+  },
+  {
+    "id": "SMD-0302",
+    "before": "(Артиллер.)",
+    "after": "Артиллер.",
+    "image": "smd-SMD-0302.png"
+  },
+  {
+    "id": "SMD-0303",
+    "before": "(Пики)",
+    "after": "Пики",
+    "image": "smd-SMD-0303.png"
+  },
+  {
+    "id": "SMD-0304",
+    "before": "(Тяж. пех.)",
+    "after": "Тяж. пех.",
+    "image": "smd-SMD-0304.png"
+  },
+  {
+    "id": "SMD-0305",
+    "before": "(Лег. пех.)",
+    "after": "Лег. пех.",
+    "image": "smd-SMD-0305.png"
+  },
+  {
+    "id": "SMD-0406",
+    "before": "(Без главы)",
+    "after": "Без главы",
+    "image": "smd-SMD-0406.png"
+  },
+  {
+    "id": "SMD-0585",
+    "before": "Хорошо (что-то записывает)...",
+    "after": "Хорошо, запишу...",
+    "image": "smd-SMD-0585.png"
+  },
+  {
+    "id": "SMD-0677",
+    "before": "На курултае (великом",
+    "after": "На курултае, великом",
+    "image": "smd-SMD-0677.png"
+  },
+  {
+    "id": "SMD-0678",
+    "before": "собрании) Темучину",
+    "after": "собрании, Темучину",
+    "image": "smd-SMD-0678.png"
+  }
+]

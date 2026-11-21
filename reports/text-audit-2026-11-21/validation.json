@@ -1,0 +1,13 @@
+{
+  "fields": 4890,
+  "linked_images": 3603,
+  "package_files": 4050,
+  "zip_bytes": 40301239,
+  "zip_sha256": "7263b3a538a6e82cee9c55456968f5768155f8dcc879ee10038f0525801720fa",
+  "checks": [
+    "Every linked file exists",
+    "ZIP CRC passes",
+    "Both corrected production image hashes match resolutions.json"
+  ],
+  "scope": "Baseline inventory retained; F01-F07 resolved with new screenshots; F08 informational; F09 excluded"
+}

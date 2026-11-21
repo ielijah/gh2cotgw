@@ -1,0 +1,664 @@
+[
+  {
+    "source": "(Arms)",
+    "before": "Оруж",
+    "after": "Вооружение",
+    "source_offsets": [
+      "039BCA"
+    ]
+  },
+  {
+    "source": "(Food)",
+    "before": "Еда",
+    "after": "Продовольствие",
+    "source_offsets": [
+      "039BD2"
+    ]
+  },
+  {
+    "source": "(Spice)",
+    "before": "Прян",
+    "after": "Пряности",
+    "source_offsets": [
+      "039BDA"
+    ]
+  },
+  {
+    "source": "(Textiles)",
+    "before": "Ткани",
+    "after": "Ткани",
+    "source_offsets": [
+      "039BE2"
+    ]
+  },
+  {
+    "source": "(Glass)",
+    "before": "Стек",
+    "after": "Стекло",
+    "source_offsets": [
+      "039BEE"
+    ]
+  },
+  {
+    "source": "(Ceramics)",
+    "before": "Керамика",
+    "after": "Фарфор",
+    "source_offsets": [
+      "039BF6"
+    ]
+  },
+  {
+    "source": "(Woodwork)",
+    "before": "Дерево",
+    "after": "Изделия из дерева",
+    "source_offsets": [
+      "039C02"
+    ]
+  },
+  {
+    "source": "(Medicine)",
+    "before": "Лекар.",
+    "after": "Лекарства",
+    "source_offsets": [
+      "039C0E"
+    ]
+  },
+  {
+    "source": "(Jewelry)",
+    "before": "Украш",
+    "after": "Драгоценные металлы",
+    "source_offsets": [
+      "039C1A"
+    ]
+  },
+  {
+    "source": "(Gems)",
+    "before": "Сам",
+    "after": "Драгоценности",
+    "source_offsets": [
+      "039C24"
+    ]
+  },
+  {
+    "source": "(Silk)",
+    "before": "Шелк",
+    "after": "Шёлк",
+    "source_offsets": [
+      "039C2C"
+    ]
+  },
+  {
+    "source": "(Fur)",
+    "before": "Мех",
+    "after": "Меха",
+    "source_offsets": [
+      "039C34"
+    ]
+  },
+  {
+    "source": "Arms",
+    "before": "Оруж",
+    "after": "Оружие",
+    "source_offsets": [
+      "039E8A"
+    ]
+  },
+  {
+    "source": "Food",
+    "before": "Пища",
+    "after": "Провиант",
+    "source_offsets": [
+      "039E90",
+      "03D0E2"
+    ]
+  },
+  {
+    "source": "Spice",
+    "before": "Прян.",
+    "after": "Пряности",
+    "source_offsets": [
+      "039E96"
+    ]
+  },
+  {
+    "source": "Textiles",
+    "before": "Ткани",
+    "after": "Ткани",
+    "source_offsets": [
+      "039E9C"
+    ]
+  },
+  {
+    "source": "Glass",
+    "before": "Стекл",
+    "after": "Стекло",
+    "source_offsets": [
+      "039EA6"
+    ]
+  },
+  {
+    "source": "Ceramics",
+    "before": "Керамика",
+    "after": "Фарфор",
+    "source_offsets": [
+      "039EAC"
+    ]
+  },
+  {
+    "source": "Woodwork",
+    "before": "Дерево",
+    "after": "Дерево",
+    "source_offsets": [
+      "039EB6"
+    ]
+  },
+  {
+    "source": "Medicine",
+    "before": "Лекарст.",
+    "after": "Лек-ва",
+    "source_offsets": [
+      "039EC0"
+    ]
+  },
+  {
+    "source": "Jewelry",
+    "before": "Украшен",
+    "after": "Золото",
+    "source_offsets": [
+      "039ECA"
+    ]
+  },
+  {
+    "source": "Gems",
+    "before": "Сам.",
+    "after": "Самоцветы",
+    "source_offsets": [
+      "039ED2"
+    ]
+  },
+  {
+    "source": "Silk",
+    "before": "Шелк",
+    "after": "Шёлк",
+    "source_offsets": [
+      "039ED8"
+    ]
+  },
+  {
+    "source": "Fur",
+    "before": "Мех",
+    "after": "Меха",
+    "source_offsets": [
+      "039EDE"
+    ]
+  },
+  {
+    "source": "Venetian",
+    "before": "Венец.",
+    "after": "Венеция",
+    "source_offsets": [
+      "03A022"
+    ]
+  },
+  {
+    "source": "(Venetian)",
+    "before": "Венец.",
+    "after": "Венеция",
+    "source_offsets": [
+      "039C48"
+    ]
+  },
+  {
+    "source": "Islamic",
+    "before": "Ислам.",
+    "after": "Ислам",
+    "source_offsets": [
+      "03A02C"
+    ]
+  },
+  {
+    "source": "(Islamic) ",
+    "before": "Ислам.",
+    "after": "Ислам",
+    "source_offsets": [
+      "039C54"
+    ]
+  },
+  {
+    "source": "Chinese",
+    "before": "Китай",
+    "after": "Китай",
+    "source_offsets": [
+      "03A034"
+    ]
+  },
+  {
+    "source": "(Chinese) ",
+    "before": "Китай.",
+    "after": "Китай",
+    "source_offsets": [
+      "039C60"
+    ]
+  },
+  {
+    "source": "Uighur",
+    "before": "Уйгуры",
+    "after": "Уйгуры",
+    "source_offsets": [
+      "03A03C"
+    ]
+  },
+  {
+    "source": "(Uighur)  ",
+    "before": "Уйгур.",
+    "after": "Уйгуры",
+    "source_offsets": [
+      "039C6C"
+    ]
+  },
+  {
+    "source": "(Economy) ",
+    "before": "Торгов.",
+    "after": "Экономика",
+    "source_offsets": [
+      "039D08"
+    ]
+  },
+  {
+    "source": "(Economic)",
+    "before": "Хозяйст.",
+    "after": "Казна",
+    "source_offsets": [
+      "039D20"
+    ]
+  },
+  {
+    "source": "(Military)",
+    "before": "Военный",
+    "after": "Война",
+    "source_offsets": [
+      "039D2C"
+    ]
+  },
+  {
+    "source": "(Domestic)",
+    "before": "Внутрен.",
+    "after": "Хоз-во",
+    "source_offsets": [
+      "039D38"
+    ]
+  },
+  {
+    "source": "Light Inf",
+    "before": "Лег. пех.",
+    "after": "Лёг пех",
+    "source_offsets": [
+      "039F68",
+      "03A0DA"
+    ]
+  },
+  {
+    "source": "(Light Inf)",
+    "before": "Лег. пех.",
+    "after": "Лёг пех",
+    "source_offsets": [
+      "03A016"
+    ]
+  },
+  {
+    "source": "Heavy Inf",
+    "before": "Тяж. пех.",
+    "after": "Тяж пех",
+    "source_offsets": [
+      "039F5E",
+      "03A0D0"
+    ]
+  },
+  {
+    "source": "(Heavy Inf)",
+    "before": "Тяж. пех.",
+    "after": "Тяж пех",
+    "source_offsets": [
+      "03A00A"
+    ]
+  },
+  {
+    "source": "Pikemen",
+    "before": "Пики",
+    "after": "Пики",
+    "source_offsets": [
+      "039F56"
+    ]
+  },
+  {
+    "source": "(Pikemen)",
+    "before": "Пики",
+    "after": "Пики",
+    "source_offsets": [
+      "03A000"
+    ]
+  },
+  {
+    "source": "Pikemen  ",
+    "before": "Пикинеры",
+    "after": "Пики",
+    "source_offsets": [
+      "03A0C6"
+    ]
+  },
+  {
+    "source": "Artillery",
+    "before": "Артиллер.",
+    "after": "Пушки",
+    "source_offsets": [
+      "039F4C",
+      "03A0BC"
+    ]
+  },
+  {
+    "source": "(Artillery)",
+    "before": "Артиллер.",
+    "after": "Пушки",
+    "source_offsets": [
+      "039FF4"
+    ]
+  },
+  {
+    "source": "Shortbow",
+    "before": "Кр. лук",
+    "after": "Кр лук",
+    "source_offsets": [
+      "039F42"
+    ]
+  },
+  {
+    "source": "(Shortbow)",
+    "before": "Кр. лук",
+    "after": "Кр лук",
+    "source_offsets": [
+      "039FE8"
+    ]
+  },
+  {
+    "source": "Shortbow ",
+    "before": "Кр. лук",
+    "after": "Кр лук",
+    "source_offsets": [
+      "03A0B2"
+    ]
+  },
+  {
+    "source": "Longbow",
+    "before": "Дл. лук",
+    "after": "Дл лук",
+    "source_offsets": [
+      "039F3A"
+    ]
+  },
+  {
+    "source": "(Longbow)",
+    "before": "Дл. лук",
+    "after": "Дл лук",
+    "source_offsets": [
+      "039FDE"
+    ]
+  },
+  {
+    "source": "Longbow  ",
+    "before": "Дл. лук",
+    "after": "Дл лук",
+    "source_offsets": [
+      "03A0A8"
+    ]
+  },
+  {
+    "source": "Crossbow",
+    "before": "Арбалеты",
+    "after": "Арбалеты",
+    "source_offsets": [
+      "039F30"
+    ]
+  },
+  {
+    "source": "(Crossbow)",
+    "before": "Арбалеты",
+    "after": "Арбалеты",
+    "source_offsets": [
+      "039FD2"
+    ]
+  },
+  {
+    "source": "Crossbow ",
+    "before": "Арбалеты",
+    "after": "Арбалеты",
+    "source_offsets": [
+      "03A09E"
+    ]
+  },
+  {
+    "source": "Elephants",
+    "before": "Слоны",
+    "after": "Слоны",
+    "source_offsets": [
+      "039F26",
+      "03A094"
+    ]
+  },
+  {
+    "source": "(Elephants)",
+    "before": "Слоны",
+    "after": "Слоны",
+    "source_offsets": [
+      "039FC6"
+    ]
+  },
+  {
+    "source": "Catapult",
+    "before": "Катапул.",
+    "after": "Катапул",
+    "source_offsets": [
+      "039F1C"
+    ]
+  },
+  {
+    "source": "(Catapult)",
+    "before": "Катапул.",
+    "after": "Катапул",
+    "source_offsets": [
+      "039FBA"
+    ]
+  },
+  {
+    "source": "Catapult ",
+    "before": "Катапул.",
+    "after": "Катапул",
+    "source_offsets": [
+      "03A08A"
+    ]
+  },
+  {
+    "source": "Nomads",
+    "before": "Кочев.",
+    "after": "Кочевые",
+    "source_offsets": [
+      "039F14"
+    ]
+  },
+  {
+    "source": "(Nomads)",
+    "before": "Кочев.",
+    "after": "Кочевые",
+    "source_offsets": [
+      "039FB0"
+    ]
+  },
+  {
+    "source": "Nomads   ",
+    "before": "Кочевники",
+    "after": "Кочевые",
+    "source_offsets": [
+      "03A080"
+    ]
+  },
+  {
+    "source": "Lancers",
+    "before": "Уланы",
+    "after": "Уланы",
+    "source_offsets": [
+      "039F0C"
+    ]
+  },
+  {
+    "source": "(Lancers)",
+    "before": "Уланы",
+    "after": "Уланы",
+    "source_offsets": [
+      "039FA6"
+    ]
+  },
+  {
+    "source": "Lancers  ",
+    "before": "Уланы",
+    "after": "Уланы",
+    "source_offsets": [
+      "03A076"
+    ]
+  },
+  {
+    "source": "Mongols",
+    "before": "Монголы",
+    "after": "Монголы",
+    "source_offsets": [
+      "039F04"
+    ]
+  },
+  {
+    "source": "(Mongols)",
+    "before": "Монголы",
+    "after": "Монголы",
+    "source_offsets": [
+      "039F9C"
+    ]
+  },
+  {
+    "source": "Mongols  ",
+    "before": "Монголы",
+    "after": "Монголы",
+    "source_offsets": [
+      "03A06C"
+    ]
+  },
+  {
+    "source": "Archers",
+    "before": "Лучники",
+    "after": "Лучники",
+    "source_offsets": [
+      "039EFC"
+    ]
+  },
+  {
+    "source": "(Archers)",
+    "before": "Лучники",
+    "after": "Лучники",
+    "source_offsets": [
+      "039F92"
+    ]
+  },
+  {
+    "source": "Archers  ",
+    "before": "Лучники",
+    "after": "Лучники",
+    "source_offsets": [
+      "03A062"
+    ]
+  },
+  {
+    "source": "Mamelukes",
+    "before": "Мамлюки",
+    "after": "Мамлюки",
+    "source_offsets": [
+      "039EF2",
+      "03A058"
+    ]
+  },
+  {
+    "source": "(Mamelukes)",
+    "before": "Мамлюки",
+    "after": "Мамлюки",
+    "source_offsets": [
+      "039F86"
+    ]
+  },
+  {
+    "source": "Knights",
+    "before": "Рыцари",
+    "after": "Рыцари",
+    "source_offsets": [
+      "039EEA"
+    ]
+  },
+  {
+    "source": "(Knights)",
+    "before": "Рыцари",
+    "after": "Рыцари",
+    "source_offsets": [
+      "039F7C"
+    ]
+  },
+  {
+    "source": "Knights  ",
+    "before": "Рыцари",
+    "after": "Рыцари",
+    "source_offsets": [
+      "03A04E"
+    ]
+  },
+  {
+    "source": "Samurai",
+    "before": "Самураи",
+    "after": "Самураи",
+    "source_offsets": [
+      "039EE2"
+    ]
+  },
+  {
+    "source": "(Samurai)",
+    "before": "Самураи",
+    "after": "Самураи",
+    "source_offsets": [
+      "039F72"
+    ]
+  },
+  {
+    "source": "Samurai  ",
+    "before": "Самураи",
+    "after": "Самураи",
+    "source_offsets": [
+      "03A044"
+    ]
+  },
+  {
+    "source": "Hire how many ",
+    "before": "Нанять сколько",
+    "after": "Сколько нанять ",
+    "source_offsets": [
+      "03C384"
+    ]
+  },
+  {
+    "source": " units?",
+    "before": " юнит?",
+    "after": "?",
+    "source_offsets": [
+      "03C3F6"
+    ]
+  },
+  {
+    "source": ": 1 unit costs ",
+    "before": ": цена юнита ",
+    "after": ": цена юнита ",
+    "source_offsets": [
+      "03C066"
+    ]
+  }
+]

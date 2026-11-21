@@ -1,0 +1,26 @@
+[
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF00",
+    "ru": "%1d пусто",
+    "ja": "%2d番  \u001bKﾃﾞｰﾀ\u001bHﾅｼ"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF12",
+    "ru": "%1d запись",
+    "ja": "%2d番 \u001bKｾｰﾌﾞﾃﾞｰﾀ\u001bH"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF34",
+    "ru": "%1d пусто",
+    "ja": "%2d番  \u001bKﾃﾞｰﾀ\u001bHﾅｼ"
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2AF46",
+    "ru": "%1d запись",
+    "ja": "%2d番 \u001bKｾｰﾌﾞﾃﾞｰﾀ\u001bH"
+  }
+]
