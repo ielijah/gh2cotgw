@@ -1,30 +1,14 @@
-param([Parameter(Mandatory=$true)][string]$RetroArchDir,
-      [Parameter(Mandatory=$true)][string]$SessionDir)
+param([Parameter(Mandatory=$true)][string]$BiosPath,
+      [Parameter(Mandatory=$true)][string]$SessionDir,
+      [Parameter(Mandatory=$true)][string]$Settings)
 $ErrorActionPreference = 'Stop'
 
-# Resolve the same system directory as a portable Windows RetroArch install.
-$system = Join-Path $RetroArchDir 'system'
-$config = Join-Path $RetroArchDir 'retroarch.cfg'
-if (Test-Path -LiteralPath $config) {
-    $setting = Select-String -LiteralPath $config -Pattern '^\s*system_directory\s*=\s*"([^"]*)"' | Select-Object -Last 1
-    if ($setting) {
-        $value = $setting.Matches[0].Groups[1].Value
-        if ($value -and $value -ne 'default') {
-            if ($value.StartsWith(':')) { $value = $value.Substring(1).TrimStart('\','/') }
-            $system = if ([IO.Path]::IsPathRooted($value)) { $value } else { Join-Path $RetroArchDir $value }
-        }
-    }
-}
-$bios = Join-Path $system 'bios_CD_J.bin'
-$settings = [IO.File]::ReadAllText((Join-Path $PSScriptRoot 'retroarch-mouse.cfg'))
+$system = [IO.Path]::GetDirectoryName($BiosPath)
 [void][IO.Directory]::CreateDirectory($SessionDir)
-$digest = ''
-if ([IO.File]::Exists($bios)) {
-    $rom = [IO.File]::ReadAllBytes($bios)
-    $sha = [Security.Cryptography.SHA256]::Create()
-    try { $digest = [BitConverter]::ToString($sha.ComputeHash($rom)).Replace('-','') }
-    finally { $sha.Dispose() }
-}
+$rom = [IO.File]::ReadAllBytes($BiosPath)
+$sha = [Security.Cryptography.SHA256]::Create()
+try { $digest = [BitConverter]::ToString($sha.ComputeHash($rom)).Replace('-','') }
+finally { $sha.Dispose() }
 if ($digest -eq '3AECCD967F34EBB678BBB7B3CAA232ABA11C6D6F71CE7BC21033733724C7B112') {
     # Wondermega 2 player, H40 (320 x 224). The code runs once per player
     # update. Only the Graphic Board pen inside the visible GAME tab sends Start.
@@ -81,8 +65,9 @@ if ($digest -eq '3AECCD967F34EBB678BBB7B3CAA232ABA11C6D6F71CE7BC21033733724C7B11
     }
     [void][IO.Directory]::CreateDirectory($privateSystem)
     [IO.File]::WriteAllBytes((Join-Path $privateSystem 'bios_CD_J.bin'),$rom)
-    $settings += [Environment]::NewLine + 'system_directory = "' + $privateSystem.Replace('\','/') + '"' + [Environment]::NewLine
+    $system = $privateSystem
 } else {
     Write-Warning 'GAME mouse input requires the Wondermega 2 Japanese BIOS. Use Start on this firmware.'
 }
+$settings += [Environment]::NewLine + 'system_directory = "' + $system.Replace('\','/') + '"' + [Environment]::NewLine
 [IO.File]::WriteAllText((Join-Path $SessionDir 'mouse.cfg'),$settings,[Text.UTF8Encoding]::new($false))

@@ -3,6 +3,15 @@ from pathlib import Path
 import argparse, hashlib, json, re, shutil, wave
 ROOT=Path(__file__).resolve().parents[1]
 
+def write_mouse_launcher(path):
+    tools = ROOT/'tools'
+    script = (tools/'play-with-mouse.template.cmd').read_text('utf8')
+    for marker, filename in [('# EMBED MOUSE SYSTEM', 'mouse-system.ps1'),
+                             ('# EMBED MOUSE CONFIG', 'retroarch-mouse.cfg')]:
+        assert script.count(marker) == 1
+        script = script.replace(marker, (tools/filename).read_text('utf8').rstrip())
+    path.write_bytes(script.replace('\n', '\r\n').encode('ascii'))
+
 def package(mode):
     inventory=json.loads((ROOT/'analysis/disc-inventory.json').read_text('utf8'))
     source_cue=next((ROOT/'disc').glob('*.cue')).read_text('utf-8-sig')
@@ -38,6 +47,9 @@ def package(mode):
         assert previous.parent==output
         assert len(str(previous).encode())<255, 'Move repository to a shorter path'
     (output/'tracks.json').write_text(json.dumps(records,indent=2)+'\n',encoding='utf8')
+    if mode == 'dub':
+        write_mouse_launcher(output/'play-with-mouse.cmd')
+        shutil.copyfile(output/'play-with-mouse.cmd', ROOT/'play-with-mouse.cmd')
     print(f'PASS: {mode}, all 90 tracks resolve: {cue_path}')
 
 if __name__=='__main__':

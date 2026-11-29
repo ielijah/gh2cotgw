@@ -14,11 +14,10 @@ from test_mouse_movement import ROOT, run
 def check(work):
     firmware = ROOT.parent/'.runtime'/'bios_CD_J.bin'
     original = hashlib.sha256(firmware.read_bytes()).digest()
-    (work/'retroarch.cfg').write_text(f'system_directory = "{firmware.parent.as_posix()}"\n','utf8')
     session = work/'mouse'
     subprocess.run(['powershell.exe','-NoProfile','-ExecutionPolicy','Bypass','-File',
-                    str(ROOT/'tools/mouse-system.ps1'),'-RetroArchDir',str(work),
-                    '-SessionDir',str(session)],check=True)
+                    str(ROOT/'tools/mouse-system.ps1'),'-BiosPath',str(firmware),
+                    '-SessionDir',str(session),'-Settings',(ROOT/'tools/retroarch-mouse.cfg').read_text()],check=True)
     system = session/'system'
     assert f'system_directory = "{system.as_posix()}"' in (session/'mouse.cfg').read_text('utf8')
     assert original == hashlib.sha256(firmware.read_bytes()).digest()
