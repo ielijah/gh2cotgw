@@ -49,7 +49,7 @@ def package(mode):
     (output/'tracks.json').write_text(json.dumps(records,indent=2)+'\n',encoding='utf8')
     if mode == 'dub':
         write_mouse_launcher(output/'play-with-mouse.cmd')
-        shutil.copyfile(output/'play-with-mouse.cmd', ROOT/'play-with-mouse.cmd')
+        shutil.copyfile(output/'play-with-mouse.cmd', ROOT/'dub'/'play-with-mouse.cmd')
     print(f'PASS: {mode}, all 90 tracks resolve: {cue_path}')
 
 if __name__=='__main__':

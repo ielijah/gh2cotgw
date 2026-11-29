@@ -13,7 +13,7 @@ def check(work):
     # On the Windows frontend, core remaps consume a wheel bind before
     # Genesis Plus GX can read it. The libretro harness starts after that layer.
     assert 'input_remap_binds_enable = "false"' in (ROOT/'tools/retroarch-mouse.cfg').read_text()
-    assert '--device 1:513' in (ROOT/'play-with-mouse.cmd').read_text()
+    assert '--device 1:513' in (ROOT/'dub'/'play-with-mouse.cmd').read_text()
     source = work/'campaign.state'
     refresh(ROOT/'analysis/turn-deployment/background.state',source,battle=False)
     inv = json.loads((ROOT/'analysis/disc-inventory.json').read_text('utf8'))

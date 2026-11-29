@@ -34,7 +34,7 @@ class Probe {
     env = dict(os.environ, RETROARCH_DIR=str(ra), LOCALAPPDATA=str(work/'Local AppData'))
     session = Path(env['LOCALAPPDATA'])/'GenghisKhanII-CD/mouse'
     launcher = disc/'play-with-mouse.cmd'
-    shutil.copyfile(ROOT/launcher.name,launcher)
+    shutil.copyfile(ROOT/'dub'/launcher.name,launcher)
     write_mouse_launcher(work/'expected.cmd')
     assert launcher.read_bytes() == (work/'expected.cmd').read_bytes()
     bios = ROOT.parent/'.runtime/bios_CD_J.bin'
