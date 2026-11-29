@@ -29,7 +29,7 @@ if not (O/'cold-hash.txt').exists() or (O/'cold-hash.txt').read_text()!=m['iso_s
 guard=b'OVERLAY-END-GUARD\0'
 run('disc-loaded',O/'cold.state',1800,code=qa.call(0x15f60)+qa.waitloop,
     extra=[(0x7c000,guard)])
-f=files['HEX.PRG;1'];expected=image[f['lba']*2048:(f['lba']+43)*2048]
+f=files['HEX.PRG;1'];expected=image[f['lba']*2048:(f['lba']+m['battle_overlay']['sectors'])*2048]
 # The file API may copy only its logical byte count, leaving the unused end
 # of its final sector untouched. Check the full declared extent, plus guard.
 loaded=mem('disc-loaded',0x66000,m['battle_overlay']['size'])
@@ -90,4 +90,4 @@ assert (O/'encounter-yes.png').read_bytes()!=(O/'encounter-no.png').read_bytes()
 report['encounter']={'entry':'6ABE0','question':'encounter.png','manual':'encounter-yes.png','automatic':'encounter-no.png'}
 report['scope']='Fresh disc boot and native CD read; question callers and full encounter setup on refreshed strategic/tactical fixtures. Old whole-machine states require restarting the CUE.'
 (O/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
-print('PASS: native 43-sector CD load; both deployment prompts, visible text, Yes/No, frame restoration and memory guard')
+print('PASS: native battle overlay CD load, both deployment prompts, visible text, Yes/No, frame restoration and memory guard')

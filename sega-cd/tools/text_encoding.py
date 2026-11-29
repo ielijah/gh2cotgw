@@ -39,6 +39,14 @@ def encode(text,pairs,formatted=False):
     return b''.join(value if kind=='raw' else pairs[value]
                     for kind,value in pieces(text,formatted))
 
+def encode_fragment(text, pairs):
+    """Keep the following fragment flush with an odd-width final line."""
+    if len(text.rsplit('\n',1)[-1]) % 2:
+        from single_letters import ALPHABET, code
+        tail = code(text[-1]) if text[-1] in ALPHABET else text[-1].encode('ascii')
+        return encode(text[:-1],pairs) + tail
+    return encode(text,pairs)
+
 
 STREAM_TOKEN = re.compile(r'(\x1b[CB][0-9A-F]|%[-]?[0-9]*[ds])')
 def stream_tokens(text):

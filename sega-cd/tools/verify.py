@@ -19,10 +19,16 @@ assert source[base+TABLE:base+TABLE+COUNT*2]==image[base+TABLE:base+TABLE+COUNT*
 codes=struct.unpack('>2064H',source[base+TABLE:base+TABLE+COUNT*2])
 allowed=bytearray(len(image))
 compositor=manifest['text_compositor']
+from mouse_menu import patches as mouse_patches
+mouse_changes, mouse_sizes = mouse_patches({f['path']: f for f in inventory['files']},manifest['battle_overlay']['mouse_attack'])
+for pos, old, new in mouse_changes:
+    assert source[pos:pos+len(old)] == old and image[pos:pos+len(new)] == new
+    allowed[pos:pos+len(new)] = b'\1'*len(new)
 from battle_overlay import verify as verify_battle_overlay, encode_local
 start,length=verify_battle_overlay(source,image,{f['path']:f for f in inventory['files']},compositor,manifest['battle_overlay'])
 allowed[start:start+length]=b'\1'*length
-assert manifest['harem_success']['resized_files']=={'HEX.PRG;1':manifest['battle_overlay']['size']}
+assert manifest['harem_success']['resized_files']=={'HEX.PRG;1':manifest['battle_overlay']['size'],
+    'INIT.PRG;1':compositor['selection_layout']['init_size'],**mouse_sizes}
 for region in compositor['storage']:
     start=base+region['offset'];length=region['length']
     assert FONT<=region['offset'] and region['offset']+length<=TABLE
@@ -169,6 +175,9 @@ for entry in compositor.get('relocated_texts',[]):
         # replaces them, while formatting and the other controls stay intact.
         assert stream_tokens(re.sub(r'\x1b[KH]','',entry['ja']))==stream_tokens(entry['ru'])
     encoder=encode_stream if entry.get('native_stream') else encode_prompt
+    if entry.get('join_next'):
+        from text_encoding import encode_fragment
+        encoder=encode_fragment
     encoded=encoder(entry['ru'],{k:bytes.fromhex(v) for k,v in manifest['paired_glyphs'].items()})+b'\0'
     if entry.get('kind')=='music_title':
         assert len(entry['ru'].split('\n'))<=3 and all(len(line)<=12 for line in entry['ru'].split('\n'))

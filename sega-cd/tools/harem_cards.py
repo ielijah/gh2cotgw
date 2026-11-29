@@ -63,6 +63,13 @@ def code():
  assert HELPER+len(raw)<=0x5000
  return bytes(raw)
 
+def check_extent(source,files,name,size):
+ item=files[name];start=item['lba']*2048
+ next_lba=min((f['lba'] for f in files.values() if f['lba']>item['lba']),default=len(source)//2048)
+ end=start+((size+2047)//2048)*2048
+ assert item['size']<=size and end<=next_lba*2048
+ assert not any(source[start+item['size']:end])
+
 def apply(image,source,files,resized_files=None):
  resized_files=resized_files or {}
  cards,records=bank(source,files);assert len(image)==len(source) and len(source)%2048==0
@@ -71,7 +78,7 @@ def apply(image,source,files,resized_files=None):
  for r in rows:
   name=bytes(r[33:33+r[32]]).decode('ascii')
   if name in resized_files:
-   size=resized_files[name];assert files[name]['size']<=size<=(files[name]['size']+2047)//2048*2048
+   size=resized_files[name];check_extent(source,files,name,size)
    r[10:18]=struct.pack('<I',size)+struct.pack('>I',size)
   if bytes(r[33:33+r[32]])==b'XXX.PRG;1':
    assert int.from_bytes(r[10:14],'little')==0x4e08
@@ -90,6 +97,7 @@ def apply(image,source,files,resized_files=None):
  base=files['XXX.PRG;1']['lba']*2048;helper=code()
  assert source[base+HOOK:base+HOOK+6]==bytes.fromhex('4eb900015706')
  assert not any(source[base+0x4e08:base+0x5000])
+ assert not any(image[base+HELPER:base+HELPER+len(helper)])
  image[base+HOOK:base+HOOK+6]=bytes.fromhex('4eb9')+struct.pack('>I',LOAD+HELPER)
  image[base+HELPER:base+HELPER+len(helper)]=helper
  return dict(resized_files=resized_files,resource=RESOURCE.decode(),lba=lba,size=len(cards),source_size=len(source),expanded_size=len(image),cultures=list(range(8)),groups=groups(),cards=records,helper=HELPER,helper_size=len(helper),option_address=OPTION,disabled_mask=MASK,ranges=[(pvd+80,8),(20*2048,2048),(start,len(cards)),(base+HOOK,6),(base+HELPER,len(helper))])
@@ -103,7 +111,7 @@ def verify(source,image,files,report):
   expected=bytearray(r)
   if name.decode('ascii') in report.get('resized_files',{}):
    size=report['resized_files'][name.decode('ascii')]
-   assert files[name.decode('ascii')]['size']<=size<=(files[name.decode('ascii')]['size']+2047)//2048*2048
+   check_extent(source,files,name.decode('ascii'),size)
    expected[10:18]=struct.pack('<I',size)+struct.pack('>I',size)
   if name==b'XXX.PRG;1':expected[10:18]=struct.pack('<I',0x5000)+struct.pack('>I',0x5000)
   assert new[name]==expected,name

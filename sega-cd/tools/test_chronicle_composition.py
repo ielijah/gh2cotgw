@@ -33,5 +33,5 @@ for female in (False,True):
    assert len(lines)<=5 and max(map(len,lines))<=22,lines
   assert ('Родилась дочь.' if female else 'Родился сын.') in decode(normal)
   assert 'Мать: '+name in decode(normal)
-  assert 'Скончалась.' in decode(dead)
+  assert decode(dead).rstrip().endswith('Скончалась')
 print('PASS: expanded city/season/shogunate banks, all chronicle seasons with maximum names, boy/girl birth and maternal-death message composition')

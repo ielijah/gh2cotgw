@@ -5,12 +5,29 @@ must be paged before drawing, so its existing background restore stays valid.
 """
 import struct
 from single_letters import code
-from text_encoding import encode
+from text_encoding import encode, encode_fragment
 
 NAME_COLUMNS = 14
 ROSTER_NAMES = ('Вада Ёсихиса', 'Вада ёсихиса')
 SHORT_ROSTER_NAME = 'Ёсихиса'
 TEXTS = [dict(ru=name) for name in (*ROSTER_NAMES, SHORT_ROSTER_NAME, 'ёсихиса', 'Вада')]
+MERCHANTS = ('Уйгурские купцы', 'Китайские купцы', 'Исламские купцы', 'Венецианские купцы')
+MERCHANT_STRIDE = 20
+TEXTS.extend(dict(ru=name) for name in MERCHANTS)
+ORDER_PROMPTS = (
+    ('Отдать приказ\nатаки?', 'Кому атаковать?'),
+    ('Отдать приказ о\nперемещении войск?', 'Кому переместить\nвойска?'),
+    ('Отдать приказ\nпересылки?', 'Кому переслать?'),
+    ('Отдать приказ\nдипломатии?', 'Кому приказать?'),
+)
+CARGO_PROMPTS = (
+    (0x16bfe, 0x1a810, 0, 'В этой провинции\nнет золота'),
+    (0x16c12, 0x1753e, 1, 'Куда послать\nпродовольствие?'),
+)
+TEXTS.extend(dict(ru=text) for order in ORDER_PROMPTS for text in order)
+TEXTS.extend(dict(ru=text) for _,_,_,text in CARGO_PROMPTS)
+ATTACK_GOLD = 'Недостаточно золота\nдля атаки'
+TEXTS.append(dict(ru=ATTACK_GOLD))
 
 
 def allocate(reserve, put, Code, pairs):
@@ -25,6 +42,12 @@ def allocate(reserve, put, Code, pairs):
     scout_code = scout.finish()
     scout_prompt = reserve(len(scout_code), 'scout_prompt')
     put(scout_prompt, scout_code)
+    # The generals caption is a complete sentence. Other personnel actions
+    # still append the menu's shared question suffix to their table entries.
+    c = Code(); c.emit('0c020002'); c.branch('66','append')
+    c.emit('4e75'); c.label('append'); c.emit('4ef900011ade')
+    personnel_suffix = reserve(len(c.data), 'personnel_suffix')
+    put(personnel_suffix,c.finish())
     short_name = encode(SHORT_ROSTER_NAME, pairs) + b'\0'
     short_address = reserve(len(short_name), 'roster_short_name')
     put(short_address, short_name)
@@ -57,15 +80,14 @@ def allocate(reserve, put, Code, pairs):
     data = roster.finish()
     roster_draw = reserve(len(data), 'roster_draw_name')
     put(roster_draw, data)
-    speed_initial = reserve(64, 'speed_initial_selection')
     s = Code(); s.emit('74000c430019'); s.branch('66', 'done')
     s.emit('14390007fd59020200033002d040d840')  # cursor row = top + 2*speed
     s.label('done'); s.emit('1d7c00fffffd4e75')
+    speed_initial = reserve(len(s.data), 'speed_initial_selection')
     put(speed_initial, s.finish())
     backgrounds = reserve(3 * NAME_COLUMNS * 4, 'nameplate_backgrounds')
     native = reserve(16, 'speech_native_entry')
     put(native, bytes.fromhex('48e73020242f00144ef900012ee8'))
-    helper = reserve(192, 'speech_pages')
     c = Code()
     c.emit('4e56ff8048e73030246e0010')  # frame, D2/D3/A2/A3; text argument
     c.label('page'); c.emit('47eeff804242')
@@ -84,15 +106,51 @@ def allocate(reserve, put, Code, pairs):
     c.label('draw')
     c.emit('486eff802f2e000c2f2e00084eb9'+f'{0xc000+native:08x}'+'4fef000c4e75')
     data = c.finish(); assert len(data) <= 192
+    helper = reserve(len(data), 'speech_pages')
     put(helper, data)
+    merchant_names = reserve(len(MERCHANTS)*MERCHANT_STRIDE, 'merchant_captions')
+    for index, name in enumerate(MERCHANTS):
+        # Sixteen columns between the portrait and the merchant icon column.
+        caption = name if len(name)<=16 else name.replace(' ', '\n')
+        raw = encode_fragment(caption, pairs) + b'\0'
+        assert len(raw) <= MERCHANT_STRIDE
+        put(merchant_names+index*MERCHANT_STRIDE, raw)
+    order_tables = []
+    for stage in zip(*ORDER_PROMPTS):
+        strings = [encode_fragment(line,pairs)+b'\0' for line in stage]
+        table = reserve(4*len(stage)+sum((len(raw)+1)&~1 for raw in strings),'order_prompts')
+        pos = table+4*len(stage)
+        for index,raw in enumerate(strings):
+            put(table+4*index,struct.pack('>I',0xc000+pos))
+            put(pos,raw); pos+=(len(raw)+1)&~1
+        order_tables.append(table)
+    cargo_hooks = []
+    for _,draw_address,mode,line in CARGO_PROMPTS:
+        raw = encode_fragment(line,pairs)+b'\0'
+        prompt = reserve(len(raw),'cargo_prompt'); put(prompt,raw)
+        c = Code(); c.emit('0c02'+f'{mode:04x}'); c.branch('66','draw')
+        c.emit('2f7c'+f'{0xc000+prompt:08x}'+'0004')
+        c.label('draw'); c.emit('4ef9'+f'{draw_address:08x}')
+        hook = reserve(len(c.data),'cargo_draw'); put(hook,c.finish())
+        cargo_hooks.append(hook)
+    raw = encode_fragment(ATTACK_GOLD,pairs)+b'\0'
+    prompt = reserve(len(raw),'attack_gold_text'); put(prompt,raw)
+    # The refusal normally appends an order name to its reason. Replace the
+    # composition only for reason 2 and the attack label in the live table.
+    c = Code(); c.emit('0c3900020005a116'); c.branch('66','append')
+    c.emit('202f0004b0b90005930c'); c.branch('66','append')
+    c.emit('2f7c'+f'{0xc000+prompt:08x}'+'00044ef900011ac6')
+    c.label('append'); c.emit('4ef900011ade')
+    attack_gold = reserve(len(c.data),'attack_gold_reason'); put(attack_gold,c.finish())
     return dict(name_columns=NAME_COLUMNS, speed_initial=speed_initial, backgrounds=backgrounds,
                 background_bytes=3*NAME_COLUMNS*4, speech_pages=helper,
                 speech_pages_size=len(data), speech_native=native,
                 speech_lines=2, speech_page_buffer=128,
                 prisoner_frame=[14, 7, 16, 8], prisoner_columns=14,
                 roster_draw=roster_draw, policy_format=policy_format,
-                policy_columns=16, scout_prompt=scout_prompt,
-                character_card_y=17, action_cost_color=1)
+                policy_columns=16, scout_prompt=scout_prompt, personnel_suffix=personnel_suffix,
+                character_card_y=17, action_cost_color=1, merchant_names=merchant_names,
+                order_tables=order_tables, cargo_hooks=cargo_hooks, attack_gold=attack_gold)
 
 
 def patches(data):
@@ -110,8 +168,25 @@ def patches(data):
         (0x4b8d4, '100e0e11', '08080808'),
         (0xf6e2, '000331fe', f'{0xc000+data["policy_format"]:08x}'),
         (0x1c9d2, '4eb90001a7e8', '4eb9'+f'{0xc000+data["scout_prompt"]:08x}'),
-        # Merchant captions were assembled from a bare opening parenthesis.
-        (0x27150, '2800', '0000'),
+        (0x1857c, '4eb900011ade', '4eb9'+f'{0xc000+data["personnel_suffix"]:08x}'),
+        # D4 is the merchant ID. Give the measured speech frame the entire
+        # caption and bypass the native region-name/suffix concatenation.
+        (0xf61c, '4879000331504eb900011ac670001004',
+         '70001004c0fc'+f'{MERCHANT_STRIDE:04x}'+'0680'+f'{0xc000+data["merchant_names"]:08x}'+'6020'),
+        (0xf65c, '4fef0014', '4fef000c'),
+        # D2 indexes the four orders. Pass complete sentences directly to
+        # the original speech and map selectors, retaining their other args.
+        (0x16e56, '207c00058692', '207c'+f'{0xc000+data["order_tables"][0]:08x}'),
+        (0x16e5c, '2f3000004eb900011ac6', '2070000060104e714e71'),
+        (0x16e7e, '487900059ec8', '2f084e714e71'),
+        (0x16e92, '4fef0014', '4fef000c'),
+        (0x168e4, '487900034058', '600a4e714e71'),
+        (0x168f6, '207c00058692', '207c'+f'{0xc000+data["order_tables"][1]:08x}'),
+        (0x16900, '4eb900011ade', '60164e714e71'),
+        (0x1691e, '4fef0010', '4fef0004'),
+        (0x16a4a, '4eb900017460', '4eb900017436'),
+        (0x16dca, '4eb900017460', '4eb900017436'),
+        (0xd35a, '4eb900011ade', '4eb9'+f'{0xc000+data["attack_gold"]:08x}'),
         # Alliance expiry is already identified by the advisor and country.
         # Start an empty composition instead of prepending the ruler's name.
         (0x12408, '2f2a00164eb90001a63a', '423900059ec84e714e71'),
@@ -155,6 +230,8 @@ def patches(data):
         (0x120a2, '00057f7c', '00057f7b'),
         (0x120dc, '00057f7c', '00057f7b'),
     ]
+    for (site,native,_,_),hook in zip(CARGO_PROMPTS,data['cargo_hooks']):
+        result.append((site,'4eb9'+f'{native:08x}','4eb9'+f'{0xc000+hook:08x}'))
     for offset in (0x7200, 0x7288, 0x7356):
         result.append((offset, 'c0fc0028', 'c0fc0038'))
     for offset in (0x7206, 0x728e, 0x735c):

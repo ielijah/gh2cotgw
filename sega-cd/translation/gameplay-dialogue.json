@@ -24,7 +24,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "280E4",
     "ja": "ﾓｳ少ｼｺﾞ成長ﾅｻｯﾃ\nｶﾗﾉ方ｶﾞﾖﾛｼｲｶﾄ…",
-    "ru": "Пусть ещё\nнемного подрастёт.",
+    "ru": "Пусть ещё\nнемного подрастёт",
     "kind": "gameplay_dialogue"
   },
   {
@@ -59,7 +59,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "28188",
     "ja": "ｺﾉ私ｶﾞ戻ｯﾀｶﾗﾆﾊ\nﾓｳ安心ﾃﾞｽｿﾞ",
-    "ru": "Я вернулся!\nНе бойтесь.",
+    "ru": "Я вернулся!\nНе бойтесь",
     "kind": "gameplay_dialogue"
   },
   {
@@ -73,7 +73,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "281DE",
     "ja": "ﾏﾂﾘｺﾞﾄﾊ私ﾒﾉ\n専門ﾆｺﾞｻﾞｲﾏｽ",
-    "ru": "Я знаток\nуправления.",
+    "ru": "Я знаток\nуправления",
     "kind": "gameplay_dialogue"
   },
   {
@@ -94,7 +94,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "28240",
     "ja": "私ﾓｺﾚﾃﾞ骨休ﾒｶﾞ\nﾃﾞｷﾙﾄｲｳﾓﾉﾃﾞｽ",
-    "ru": "Теперь и я\nсмогу отдохнуть.",
+    "ru": "Теперь и я\nсмогу отдохнуть",
     "kind": "gameplay_dialogue"
   },
   {
@@ -108,7 +108,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2829A",
     "ja": "非力ﾅﾚﾄﾞ全力ｦ\n尽ｸｼﾏｼｮｳ…",
-    "ru": "Сделаю\nвсё, что смогу.",
+    "ru": "Сделаю\nвсё, что смогу",
     "kind": "gameplay_dialogue"
   },
   {
@@ -171,7 +171,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "283A2",
     "ja": "私ﾓﾔｯﾄ一人前ﾆ\nﾅｯﾀ思ｲｶﾞｲﾀｼﾏｽ",
-    "ru": "Теперь я\nсовсем взрослый.",
+    "ru": "Теперь я\nсовсем взрослый",
     "kind": "gameplay_dialogue"
   },
   {
@@ -192,7 +192,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2843A",
     "ja": "ｵ任ｾｸﾀﾞｻﾚ､決ｼﾃ\n不幸ﾅ思ｲﾊｻｾﾏｾﾇ",
-    "ru": "Верьте мне.\nЯ её не обижу.",
+    "ru": "Верьте мне.\nЯ её не обижу",
     "kind": "gameplay_dialogue"
   },
   {
@@ -283,7 +283,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "286EA",
     "ja": "輸送ﾃﾞｷﾙ国ﾊ\nﾄﾞｺﾆﾓｺﾞｻﾞｲﾏｾﾝ",
-    "ru": "Некуда\nотправить груз.",
+    "ru": "Некуда\nотправить груз",
     "kind": "gameplay_dialogue"
   },
   {
@@ -321,7 +321,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2879E",
     "ja": "ｺﾚ以上ﾉ訓練ﾊ\n不必要ｶﾄ存ｼﾞﾏｽ",
-    "ru": "Обучать дальше\nне нужно.",
+    "ru": "Обучать дальше\nне нужно",
     "kind": "gameplay_dialogue"
   },
   {
@@ -356,7 +356,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2888C",
     "ja": "住民\u001bKﾓﾗﾙ\u001bHｶﾞ\nｻｶﾞｯﾃｼﾏｲﾏｼﾀｿﾞ",
-    "ru": "Народ стал\nменее доволен.",
+    "ru": "Народ стал\nменее доволен",
     "kind": "gameplay_dialogue"
   },
   {
@@ -412,7 +412,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2895E",
     "ja": "ｺﾚ以上､ｺﾉ品物ｦ\n売ﾙｺﾄﾊﾃﾞｷﾏｾﾝ",
-    "ru": "Больше продать\nневозможно.",
+    "ru": "Больше продать\nневозможно",
     "kind": "gameplay_dialogue"
   },
   {
@@ -426,7 +426,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "289AA",
     "ja": "買ｳﾆﾊ金ｶﾞ少々\n足ﾘﾅｲﾖｳﾃﾞｽｶﾞ…",
-    "ru": "Для покупки\nмало золота.",
+    "ru": "Для покупки\nмало золота",
     "kind": "gameplay_dialogue"
   },
   {
@@ -762,7 +762,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2952C",
     "ja": "ｿﾉ国ﾄﾊ既ﾆ最長ﾉ\n同盟ｶﾞｻﾚﾃｲﾏｽ",
-    "ru": "Срок союза\nуже предельный.",
+    "ru": "Срок союза\nуже предельный",
     "kind": "diplomacy_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -798,7 +798,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "29598",
     "ja": "貢物ｦ要求ﾃﾞｷﾙ国ﾄ\n隣接ｼﾃｵﾘﾏｾﾇ",
-    "ru": "Дань требовать\nне у кого.",
+    "ru": "Дань требовать\nне у кого",
     "kind": "diplomacy_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1221,7 +1221,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27802",
     "ja": "ｺﾉﾜｼﾓﾄﾞｳﾔﾗ\n先ｶﾞ長ｸﾅｲﾖｳﾀﾞ",
-    "ru": "Мне недолго жить.",
+    "ru": "Мне недолго жить",
     "kind": "governance_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1239,7 +1239,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2787C",
     "ja": "ｿﾚﾃﾞﾊ将軍ﾉ中ｶﾗ\nｵ選ﾋﾞｸﾀﾞｻｲ",
-    "ru": "Выберите\nиз генералов.",
+    "ru": "Выберите\nиз генералов",
     "kind": "governance_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1257,7 +1257,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2795E",
     "ja": "ｵｶｹﾞ様ﾃﾞ\n体ﾉ調子ｶﾞﾖｸﾅﾘﾏｼﾀ",
-    "ru": "Спасибо.\nМне стало лучше.",
+    "ru": "Спасибо.\nМне стало лучше",
     "kind": "governance_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1365,7 +1365,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27834",
     "ja": "年ﾉｾｲｶ､近頃ﾊ\n体ｶﾞ思ｳﾖｳﾆ動ｶﾇ",
-    "ru": "Старею.\nТело не слушается.",
+    "ru": "Старею.\nТело не слушается",
     "kind": "governance_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1401,7 +1401,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27576",
     "ja": "子ｶﾞ父ﾖﾘ先ﾆ逝ｯﾃｼﾏｳﾄﾊ…\nｺﾚﾎﾄﾞ悲ｼｲｺﾄｶﾞ他ﾆｱﾛｳｶ",
-    "ru": "Сын умер раньше отца\nНет горя страшнее.",
+    "ru": "Сын умер раньше отца\nНет горя страшнее",
     "kind": "policy_and_advice_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1419,7 +1419,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27AAC",
     "ja": "\n支給ｽﾙ食糧ｶﾞ足ﾘﾏｾﾝﾃﾞｼﾀ",
-    "ru": "Не хватило провизии.",
+    "ru": "Не хватило провизии",
     "kind": "policy_and_advice_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1437,7 +1437,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27B12",
     "ja": "仕方ｶﾞｱﾘﾏｾﾝﾅ\nｺﾚｶﾞｿﾉ薬ﾃﾞｽ",
-    "ru": "Что ж, вот лекарство.",
+    "ru": "Что ж, вот лекарство",
     "kind": "policy_and_advice_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1464,7 +1464,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27B74",
     "ja": "申ｼ訳ｺﾞｻﾞｲﾏｾﾝ…\n噂ｦ信ｼﾞﾀ私ｶﾞ愚ｶﾃﾞｼﾀ",
-    "ru": "Простите! Зря я\nповерил слухам.",
+    "ru": "Простите! Зря я\nповерил слухам",
     "kind": "policy_and_advice_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1581,7 +1581,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "28E04",
     "ja": "残念ﾅｶﾞﾗ我ｶﾞ方ﾆ勝算ﾊｱﾘﾏｾﾇ\n民草ﾉﾀﾒ､ｺﾞ帰順ﾅｻﾚﾏｾ",
-    "ru": "Шансов нет. Покоритесь\nради нашего народа.",
+    "ru": "Шансов нет. Покоритесь\nради нашего народа",
     "kind": "policy_and_advice_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1599,7 +1599,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "28E5A",
     "ja": "ｺｺﾊ貢物ﾃﾞｺﾉ場ｦｼﾉｷﾞﾏｼｮｳ\nﾜｶﾞ国ｦ攻ﾒﾙｺﾄﾊｵｿﾗｸｱﾘﾏｽﾏｲ",
-    "ru": "Пошлём дань.\nЭто убережёт от войны.",
+    "ru": "Пошлём дань.\nЭто убережёт от войны",
     "kind": "policy_and_advice_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -1608,7 +1608,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "28E8A",
     "ja": "相手ﾉ力ｦ甘ｸ見ﾃﾊﾅﾘﾏｾﾇｿﾞ\nｺｺﾊ貢物ﾃﾞ機嫌ｦ取ﾘﾏｼｮｳ",
-    "ru": "Враг силён.\nУмиротворим его данью.",
+    "ru": "Враг силён.\nУмиротворим его данью",
     "kind": "policy_and_advice_dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -2888,7 +2888,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2684C",
     "ja": "ｵ疲ﾚﾉｺﾞ様子…\n今ﾊｵ休ﾐﾅｻﾚｲ",
-    "ru": "Вы устали.\nОтдохните.",
+    "ru": "Вы устали.\nОтдохните",
     "kind": "interface_followup",
     "max_columns": 22,
     "max_lines": 2
@@ -13789,7 +13789,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4AF6C",
     "ja": "我ｶﾞ国ﾆ商人ｶﾞ\n来ﾃｲﾙﾖｳﾃﾞｽ",
-    "ru": "К нам прибыли купцы.",
+    "ru": "К нам прибыли купцы",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -13816,7 +13816,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4B9EA",
     "ja": "ｿﾉ国ﾊ他勢力ﾉ\n支配下ﾆｱﾘﾏｽ",
-    "ru": "Это чужая земля.",
+    "ru": "Это чужая земля",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -13888,7 +13888,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C60C",
     "ja": "ｽﾃﾞﾆ私ﾒﾆ\n委任ｻﾚﾃｵﾘﾏｽｶﾞ…",
-    "ru": "Уже поручено мне.",
+    "ru": "Уже поручено мне",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -13906,7 +13906,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C6B4",
     "ja": "ｿﾉ国ﾊｽﾃﾞﾆ\n命令ｶﾞ終了ｼﾃｲﾏｽ",
-    "ru": "Приказы уже выполнены.",
+    "ru": "Приказы уже выполнены",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -13915,7 +13915,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C6E0",
     "ja": "遠征先ﾊﾄﾞｺﾃﾞ\nｺﾞｻﾞｲﾏｽｶ",
-    "ru": "Куда идём в поход?",
+    "ru": "Кого атаковать?",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -13933,7 +13933,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C74E",
     "ja": "ｿﾉ国ﾉ部隊ﾊ\nｽﾃﾞﾆ一杯ﾃﾞｽ",
-    "ru": "Войск уже достаточно.",
+    "ru": "Войск уже достаточно",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14086,7 +14086,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CD40",
     "ja": "ｿﾉ国ﾉ国庫ﾊ\nﾓｳｲｯﾊﾟｲﾃﾞｽ",
-    "ru": "Казна уже полна.",
+    "ru": "Казна уже полна",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14113,7 +14113,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CF14",
     "ja": "民ﾊ困窮ｼﾃｵﾘﾏｽ\n何ﾓ徴収ﾃﾞｷﾏｾﾇ…",
-    "ru": "Народ беден.\nНечего взыскать.",
+    "ru": "Народ беден.\nНечего взыскать",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14167,7 +14167,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4AFA0",
     "ja": "ｿﾚﾃﾞﾊ私ﾒﾆ\nｵ任ｾｸﾀﾞｻｲ",
-    "ru": "Доверьтесь мне.",
+    "ru": "Доверьтесь мне",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14203,7 +14203,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C4CA",
     "ja": "政治顧問ﾉｲﾅｲ国ﾊ\n投資ﾊ実行ﾃﾞｷﾏｾﾝ",
-    "ru": "Без советника\nнет вложений.",
+    "ru": "Без советника\nнет вложений",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14221,7 +14221,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C574",
     "ja": "ｺﾉ国ﾍﾊ命令書ﾊ\n出ｻﾚﾃｵﾘﾏｾﾇ…",
-    "ru": "Приказ ещё не послан.",
+    "ru": "Приказ ещё не послан",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14248,7 +14248,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C5BE",
     "ja": "ﾃﾞｷｱｶﾞﾘﾏｼﾀ\nﾄﾞｳｿﾞｺﾞ覧ｸﾀﾞｻｲ",
-    "ru": "Готово.\nПрошу взглянуть.",
+    "ru": "Готово.\nПрошу взглянуть",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14257,7 +14257,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C6F6",
     "ja": "畏ﾚﾅｶﾞﾗｿﾉ国ﾆﾊ\n遠征ﾃﾞｷﾏｾﾇ",
-    "ru": "Туда нельзя в поход.",
+    "ru": "Туда нельзя в поход",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14266,7 +14266,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C734",
     "ja": "畏ﾚﾅｶﾞﾗｿﾉ国ﾆﾊ\n移動ﾃﾞｷﾏｾﾇ",
-    "ru": "Туда не перейти.",
+    "ru": "Туда не перейти",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14275,7 +14275,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C766",
     "ja": "移動元ﾉ国ﾆﾊ\n部隊ｶﾞｱﾘﾏｾﾇ",
-    "ru": "Здесь нет войск.",
+    "ru": "Здесь нет войск",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14284,7 +14284,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C7BE",
     "ja": "畏ﾚﾅｶﾞﾗｿﾉ国ﾆﾊ\n輸送ﾃﾞｷﾏｾﾇ",
-    "ru": "Туда не отправить.",
+    "ru": "Туда не отправить",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14293,7 +14293,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C822",
     "ja": "畏ﾚﾅｶﾞﾗｿﾉ国ﾆﾊ\n外交ﾃﾞｷﾏｾﾇ",
-    "ru": "Переговоры невозможны.",
+    "ru": "Переговоры невозможны",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14302,7 +14302,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C8CC",
     "ja": "本国ﾍﾊ領主ﾊ\n派遣ﾃﾞｷﾏｾﾇ",
-    "ru": "В столицу нельзя.",
+    "ru": "В столицу нельзя",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14311,7 +14311,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C912",
     "ja": "ｺｺﾊ私ﾒｦ\n任命ｼﾃﾊ頂ｹﾏｾﾇｶ",
-    "ru": "Назначьте меня.",
+    "ru": "Назначьте меня",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14320,7 +14320,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C996",
     "ja": "王族ﾉ者ﾊ\n顧問ﾆﾊﾅﾚﾏｾﾇ",
-    "ru": "Родня не советники.",
+    "ru": "Родня не советники",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14329,7 +14329,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C9AC",
     "ja": "ｿﾉ国ﾆ政治顧問ﾊ\nｵﾘﾏｾﾇ",
-    "ru": "Советника нет.",
+    "ru": "Советника нет",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14338,7 +14338,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C9C2",
     "ja": "将軍ﾊｺﾚ以上\n増ﾔｾﾏｾﾇ",
-    "ru": "Лимит полководцев.",
+    "ru": "Лимит полководцев",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14347,7 +14347,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CB0A",
     "ja": "ｿﾉ将軍ﾄﾊ\n婚姻ﾃﾞｷﾏｾﾇ",
-    "ru": "Брак невозможен.",
+    "ru": "Брак невозможен",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14356,7 +14356,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CB5A",
     "ja": "ｿﾛｿﾛｵ相手ｦ\nｵ迎ｴﾅｻｲﾏｾ",
-    "ru": "Пора найти супругу.",
+    "ru": "Пора найти супругу",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14365,7 +14365,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CB84",
     "ja": "ｵ疲ﾚ様ﾃﾞ\nｺﾞｻﾞｲﾏｼﾀ",
-    "ru": "Пора отдохнуть.",
+    "ru": "Пора отдохнуть",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14374,7 +14374,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CC3C",
     "ja": "他ﾉ国ｦ\n指定ｼﾃ下ｻｲ",
-    "ru": "Выберите другую.",
+    "ru": "Выберите другую",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14383,7 +14383,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CC4E",
     "ja": "ｿﾉ国ﾄﾊ\n隣接ｼﾃｵﾘﾏｾﾝ",
-    "ru": "Нет общей границы.",
+    "ru": "Нет общей границы",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14392,7 +14392,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CCAE",
     "ja": "ｺﾚ以上ﾉ部隊ﾊ\n移動ﾃﾞｷﾏｾﾇ",
-    "ru": "Больше не перевести.",
+    "ru": "Больше не перевести",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14401,7 +14401,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CCC6",
     "ja": "金ｶﾞ\n足ﾘﾏｾﾇｿﾞ",
-    "ru": "Мало золота.",
+    "ru": "Мало золота",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14410,7 +14410,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CD0C",
     "ja": "ﾓｳｺﾚ以上ﾊ\n移動ﾃﾞｷﾏｾﾇｿﾞ",
-    "ru": "Больше не перевести.",
+    "ru": "Больше не перевести",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14419,7 +14419,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CD70",
     "ja": "移動ﾃﾞｷﾙ国ｶﾞ\nｺﾞｻﾞｲﾏｾﾝ…",
-    "ru": "Некуда переходить.",
+    "ru": "Некуда переходить",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14428,7 +14428,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CD88",
     "ja": "本国ﾆﾊ兵ｶﾞ一人ﾓ\nｵﾘﾏｾﾇｶﾞ…",
-    "ru": "В столице нет войск.",
+    "ru": "В столице нет войск",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14437,7 +14437,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CDD6",
     "ja": "残念ﾅｶﾞﾗ効果ﾊ\nｱﾘﾏｾﾝﾃﾞｼﾀ",
-    "ru": "Увы, без результата.",
+    "ru": "Увы, без результата",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14446,7 +14446,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CEB4",
     "ja": "住民ﾉ\u001bKﾓﾗﾙ\u001bHｶﾞ\n上昇ｼﾏｼﾀｿﾞ",
-    "ru": "Народ стал довольнее.",
+    "ru": "Народ стал довольнее",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14455,7 +14455,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CECE",
     "ja": "施ｼﾀ量ｶﾞ\n少ﾅｽｷﾞﾏｼﾀﾅ",
-    "ru": "Слишком мало дали.",
+    "ru": "Слишком мало дали",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14464,7 +14464,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CF58",
     "ja": "商人ﾊ\n来ﾃｵﾘﾏｾﾇ",
-    "ru": "Купцов нет.",
+    "ru": "Купцов нет",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14473,7 +14473,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4D008",
     "ja": "売ﾚﾙﾓﾉｶﾞ何一ﾂ\nｺﾞｻﾞｲﾏｾﾝ…",
-    "ru": "Нечего продавать.",
+    "ru": "Нечего продавать",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14482,7 +14482,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4D022",
     "ja": "国庫ﾉ金ﾊ少ｼﾓ\n残ｯﾃｵﾘﾏｾﾝ",
-    "ru": "Казна пуста.",
+    "ru": "Казна пуста",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14491,7 +14491,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4D03A",
     "ja": "ｺﾚ以上､部隊ﾉ数ﾊ\n増ﾔｾﾏｾﾝ",
-    "ru": "Войск уже достаточно.",
+    "ru": "Войск уже достаточно",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14509,7 +14509,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4D476",
     "ja": "我ｶﾞ国ﾉ部隊ﾊ\nﾓｳｵﾘﾏｾﾝ",
-    "ru": "Войск больше нет.",
+    "ru": "Войск больше нет",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14518,7 +14518,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4D4A0",
     "ja": "余分ﾅ金ﾊ\nｱﾘﾏｾﾇ",
-    "ru": "Нет излишков.",
+    "ru": "Нет излишков",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14527,7 +14527,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4D4FE",
     "ja": "遠征ｦ行ｳﾆﾊ\n金ｶﾞ足ﾘﾏｾﾇ",
-    "ru": "Нет денег на поход.",
+    "ru": "Нет денег на поход",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14536,7 +14536,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4D514",
     "ja": "国ﾆ兵隊ｶﾞ\nｵﾘﾏｾﾇｶﾞ…",
-    "ru": "У нас нет войск.",
+    "ru": "У нас нет войск",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14545,7 +14545,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4D5C4",
     "ja": "\u001bKﾗｯﾁ様\u001bHﾊ勝手ﾆ\n\u001bKｵﾙﾄﾞ\u001bHﾆ入ﾗﾚﾏｼﾀ",
-    "ru": "Лачи сама\nвошла в гарем.",
+    "ru": "Лачи сама\nвошла в гарем",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14554,7 +14554,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C456",
     "ja": "ﾏｽﾞ本国ﾉ政治顧問ｦ\n任命ｼﾃｸﾀﾞｻｲﾏｾ",
-    "ru": "Назначьте\nсоветника столице.",
+    "ru": "Назначьте\nсоветника столице",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14572,7 +14572,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C6A2",
     "ja": "本国ﾆﾊ\n指示ﾃﾞｷﾏｾﾝ",
-    "ru": "Столице нельзя.",
+    "ru": "Столице нельзя",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14590,7 +14590,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C860",
     "ja": "指示ｦ出ｾﾙ\n属国ｶﾞｱﾘﾏｾﾝ",
-    "ru": "Нет вассалов.",
+    "ru": "Нет вассалов",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14599,7 +14599,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C890",
     "ja": "属国ｶﾞﾋﾄﾂﾓ\nｱﾘﾏｾﾇｶﾞ…",
-    "ru": "Нет вассалов.",
+    "ru": "Нет вассалов",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14635,7 +14635,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CAB2",
     "ja": "ｵ戯ﾚｦ… 姫様ﾊ\nｲﾗｯｼｬｲﾏｾﾝ",
-    "ru": "У вас нет дочерей.",
+    "ru": "У вас нет дочерей",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14644,7 +14644,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CB42",
     "ja": "今､ｵ后様ﾊ誰ﾓ\nｲﾗｯｼｬｲﾏｾﾝ",
-    "ru": "У вас нет супруг.",
+    "ru": "У вас нет супруг",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14662,7 +14662,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CDC2",
     "ja": "訓練度ｶﾞ\n上昇ｼﾏｼﾀｿﾞ",
-    "ru": "Выучка возросла.",
+    "ru": "Выучка возросла",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14680,7 +14680,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CEFE",
     "ja": "住民ﾊ一人ﾓ\nｵﾘﾏｾﾇｶﾞ…",
-    "ru": "Жителей нет.",
+    "ru": "Жителей нет",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14689,7 +14689,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4CFE8",
     "ja": "残念ﾅｶﾞﾗｺﾉ国ﾆﾊ\n交易商人ｶﾞｵﾘﾏｾﾇ",
-    "ru": "В этой земле\nнет торговца.",
+    "ru": "В этой земле\nнет торговца",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14717,15 +14717,6 @@
     "offset": "28578",
     "ja": "ｺﾞ子息様ｦ将軍ﾆ\nｵ立ﾃﾅｻ",
     "ru": "Сын - полководец",
-    "kind": "dialogue",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "2858E",
-    "ja": "将軍ﾉ人事ｦ\n行ﾜﾚ",
-    "ru": "Кадры войска",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14869,7 +14860,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "28F30",
     "ja": "様ﾓｵ人ｶﾞ悪ｲ…\n私ﾉ考ｴﾊｱﾅﾀ様ﾄ同ｼﾞﾃﾞｺﾞｻﾞｲﾏｽ",
-    "ru": "Вы лукавите...\nЯ с вами согласен.",
+    "ru": "Вы лукавите...\nЯ с вами согласен",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14878,7 +14869,7 @@
     "file": "HEX.PRG;1",
     "offset": "13ADE",
     "ja": "敵ｶﾞ見ｱﾀﾘﾏｾﾝ",
-    "ru": "Врага нет.",
+    "ru": "Врага нет",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14923,7 +14914,7 @@
     "file": "HEX.PRG;1",
     "offset": "13B70",
     "ja": "軍団ﾃﾞ\n脱落者ｶﾞ出ﾃｲﾏｽ",
-    "ru": "В легионе\nдезертиры.",
+    "ru": "В легионе\nдезертиры",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -14932,7 +14923,7 @@
     "file": "HEX.PRG;1",
     "offset": "13C20",
     "ja": "軍団ﾊ\n退却ﾆ失敗ｼﾏｼﾀ",
-    "ru": "\nОтход не удался.",
+    "ru": "\nОтход не удался",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -15344,15 +15335,6 @@
   },
   {
     "file": "SMAIN.PRG;1",
-    "offset": "288A8",
-    "ja": "金額",
-    "ru": "Злат",
-    "kind": "dialogue",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
     "offset": "2752E",
     "ja": "\n悲ｼｲｵ知ﾗｾﾃﾞｽ…",
     "ru": "Дурная весть",
@@ -15382,7 +15364,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "297E0",
     "ja": "ﾃﾞ､軍ﾉ\n補給率ﾊ最大ﾆﾅﾘﾏｽ",
-    "ru": " продовольствия.",
+    "ru": " продовольствия",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -15400,7 +15382,7 @@
     "file": "HEX.PRG;1",
     "offset": "13B46",
     "ja": "軍団ﾊ\n隣接国ﾆ退却ｼﾏｼﾀ",
-    "ru": "\nОтход к соседям.",
+    "ru": "\nОтход к соседям",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -16040,7 +16022,7 @@
     "file": "INIT.PRG;1",
     "offset": "4BBA",
     "ja": "ﾊ\n諸制度ｦ整ｴ武士ﾆﾖﾙ支配体制ｦ\n確立､新ﾀﾅ野望ｦ実現ｽﾙﾀﾒ\n広大ﾅ世界ﾍ乗ﾘ出ｼﾀ",
-    "ru": "\nУкрепил власть\nсамураев. Теперь\nего цель - весь мир.",
+    "ru": "\nУкрепил власть\nсамураев. Теперь\nего цель - весь мир",
     "kind": "narrative",
     "max_columns": 22,
     "max_lines": 4
@@ -16049,7 +16031,7 @@
     "file": "INIT.PRG;1",
     "offset": "4C00",
     "ja": "ﾊ\n諸制度ｦ整ｴ\u001bKﾓﾝｺﾞﾙ高原\u001bHｦ統一国家\nﾄｼﾃ完成､新ﾀﾅ野望ｦ実現ｽﾙﾀﾒ\n広大ﾅ世界ﾍ乗ﾘ出ｼﾀ",
-    "ru": "\nОбъединил Монголию,\nукрепил державу.\nТеперь его цель - мир.",
+    "ru": "\nОбъединил Монголию,\nукрепил державу.\nТеперь его цель - мир",
     "kind": "narrative",
     "max_columns": 22,
     "max_lines": 4
@@ -16058,7 +16040,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27C58",
     "ja": " ｼｶｼ､日本ﾊ統一ｻﾚﾙﾉｶﾞ余ﾘﾆﾓ\n遅ｽｷﾞﾀ…\n 強大ﾅ力ｦ蓄ｴﾀ諸外国ｦ前ﾆ､\nｺﾉ極東ﾉ小国ﾊ属国ﾄｼﾃ生ｷﾙ\nﾎｶ選ﾌﾞ道ﾊ､ﾅｶｯﾀﾉﾃﾞｱﾙ",
-    "ru": "Но Япония слишком\nпоздно объединилась.\nСильные соседи\nоставили ей лишь\nучасть вассала.",
+    "ru": "Но Япония слишком\nпоздно объединилась.\nСильные соседи\nоставили ей лишь\nучасть вассала",
     "max_columns": 22,
     "max_lines": 5
   },
@@ -16066,7 +16048,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27CC0",
     "ja": " ｼｶｼ､\u001bKﾓﾝｺﾞﾙ高原\u001bHﾉ統一ﾊ余ﾘﾆﾓ\n遅ｽｷﾞﾀ…\n 強大ﾅ力ｦ蓄ｴﾀ諸外国ｦ前ﾆｼ､\nｺﾉ新興国家ﾊ属国ﾄｼﾃ生ｷ残ﾙ\n道ｦ選ﾌﾞﾎｶﾊ､ﾅｶｯﾀﾉﾃﾞｱﾙ",
-    "ru": "Но Монголия слишком\nпоздно объединилась.\nПеред мощью соседей\nновой державе осталось\nстать их вассалом.",
+    "ru": "Но Монголия слишком\nпоздно объединилась.\nПеред мощью соседей\nновой державе осталось\nстать их вассалом",
     "max_columns": 22,
     "max_lines": 5
   },
@@ -16074,7 +16056,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27D3E",
     "ja": " 全\u001bKﾓﾝｺﾞﾙ\u001bHｦ統治ｽﾙ\u001bKﾊ-ﾝ(大汗)\u001bHﾆ\n推戴ｻﾚﾀ\u001bKﾃﾑｼﾞﾝ\u001bHﾆ､\u001bK｢ﾁﾝｷﾞｽ･ﾊ-ﾝ｣\u001bHﾉ\n称号ｶﾞ奉ｼﾞﾗﾚﾀ",
-    "ru": "Темучина избрали\nвеликим ханом всех\nмонголов и нарекли\nЧингисханом.",
+    "ru": "Темучина избрали\nвеликим ханом всех\nмонголов и нарекли\nЧингисханом",
     "max_columns": 22,
     "max_lines": 5
   },
@@ -16157,7 +16139,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2753E",
     "ja": "ｶﾞ\nｵ亡ｸﾅﾘﾆﾅﾘﾏｼﾀ",
-    "ru": "\nСкончался.",
+    "ru": "\nСкончался",
     "kind": "composite_event",
     "max_columns": 22,
     "max_lines": 2
@@ -16166,7 +16148,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "277C0",
     "ja": "様ｶﾞｵ亡ｸﾅﾘﾆ…",
-    "ru": "\nСкончалась.",
+    "ru": "\nСкончалась",
     "kind": "composite_event",
     "max_columns": 22,
     "max_lines": 2
@@ -16184,7 +16166,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "278C4",
     "ja": "様ｶﾞ亡ｸﾅﾗﾚﾏｼﾀ",
-    "ru": "\nСкончался.",
+    "ru": "\nСкончался",
     "kind": "composite_event",
     "max_columns": 22,
     "max_lines": 2
@@ -16202,7 +16184,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27978",
     "ja": "ﾉ病ｶﾞ治ﾗﾚﾏｼﾀ",
-    "ru": "\nЗдоров.",
+    "ru": "\nЗдоров",
     "kind": "composite_event",
     "max_columns": 22,
     "max_lines": 2
@@ -16211,7 +16193,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "27A36",
     "ja": "病ﾆ倒ﾗﾚﾏｼﾀ",
-    "ru": " заболел.",
+    "ru": " заболел",
     "kind": "interface",
     "max_columns": 22,
     "max_lines": 2
@@ -16454,7 +16436,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "298AE",
     "ja": "ﾊ\n戦死ｼﾏｼﾀ",
-    "ru": "\nПогиб.",
+    "ru": "\nПогиб",
     "kind": "composite_event",
     "max_columns": 22,
     "max_lines": 2
@@ -19958,6 +19940,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "296B2",
     "ja": "購入ｼﾏｽ\n実行ｼﾃ",
+    "continues_dialogue": true,
     "ru": "\nКупить. ",
     "kind": "dialogue_fragment",
     "max_columns": 22,
@@ -20301,7 +20284,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C260",
     "ja": "\u001bCE\u001bB0%4d[%s%sﾉ%sﾊ\n\u001bKﾓﾝｺﾞﾙ高原\u001bHﾆ割拠ｼﾃｲﾀ諸部族ｦ\nｺｺﾆ統一､\u001bKｵﾉﾝ河\u001bHﾉ上流ﾆ\u001bKｸﾘﾙﾀｲ\n(大集会)\u001bHｦ召集ｼﾀ",
-    "ru": "\u001bCE\u001bB0%4d г %s\n%s\n%s объединил\nплемена Монголии\nи созвал курултай\nв верховьях Онона.",
+    "ru": "\u001bCE\u001bB0%4d г %s\n%s\n%s объединил\nплемена Монголии\nи созвал курултай\nв верховьях Онона",
     "kind": "unification_chronicle",
     "native_stream": true,
     "max_lines": 6
@@ -20310,7 +20293,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C2C2",
     "ja": "   \u001bCE\u001bB0%4d[%s､%sﾊ\n日本各地ﾆ割拠ｼﾃｲﾀ諸勢力ｦ\nｺｺﾆ統一､征夷大将軍ﾆ任命ｻﾚ\n%s幕府ｦ開ｲﾀ",
-    "ru": "\u001bCE\u001bB0%4d г %s\n%s объединил\nЯпонию и основал\nсёгунат %s.",
+    "ru": "\u001bCE\u001bB0%4d г %s\n%s объединил\nЯпонию и основал\nсёгунат %s",
     "kind": "unification_chronicle",
     "native_stream": true,
     "max_lines": 6
@@ -20399,7 +20382,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C710",
     "ja": "遠征ﾉ指示ﾊ\nｺﾚﾃﾞ",
-    "ru": "Поход:\nготово",
+    "ru": "Утвердите?",
     "kind": "descriptor_fragment",
     "max_columns": 22,
     "max_lines": 2
@@ -20417,7 +20400,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "4C83C",
     "ja": "外交ﾉ指示ﾊ\nｺﾚﾃﾞ",
-    "ru": "Диплом:\nготово",
+    "ru": "Утвердите?",
     "kind": "descriptor_fragment",
     "max_columns": 22,
     "max_lines": 2
@@ -20507,7 +20490,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "26F44",
     "ja": "ｶﾞ\n脅迫ﾆ屈伏ｼﾃｼﾏｲﾏｼﾀ",
-    "ru": "\nуступил угрозам.",
+    "ru": "\nуступил угрозам",
     "max_columns": 22,
     "max_lines": 4,
     "kind": "dialogue_fragment"
@@ -21048,7 +21031,7 @@
     "file": "HEX.PRG;1",
     "offset": "13C60",
     "ja": "ｼﾃｲﾏｽ",
-    "ru": ".",
+    "ru": "",
     "kind": "battle_dialogue",
     "max_columns": 22,
     "max_lines": 4,
@@ -21068,7 +21051,7 @@
     "file": "HEX.PRG;1",
     "offset": "13C86",
     "ja": "奪ｯﾃｲﾏｽ",
-    "ru": ".",
+    "ru": "",
     "kind": "battle_dialogue",
     "max_columns": 22,
     "max_lines": 4,
@@ -21198,7 +21181,7 @@
     "file": "HEX.PRG;1",
     "offset": "14188",
     "ja": "被害ｶﾞ発生ｼﾏｼﾀ",
-    "ru": "потери.",
+    "ru": "потери",
     "kind": "battle_dialogue",
     "max_columns": 22,
     "max_lines": 4,
@@ -21238,7 +21221,7 @@
     "file": "HEX.PRG;1",
     "offset": "14294",
     "ja": "%s軍\n第%d部隊ｶﾞ\n%sｼﾏｼﾀ",
-    "ru": "%s:\nюнит %d\n%s.",
+    "ru": "%s:\nюнит %d\n%s",
     "kind": "battle_dialogue",
     "max_columns": 22,
     "max_lines": 4,
@@ -21306,7 +21289,7 @@
     "file": "HEX.PRG;1",
     "offset": "13F60",
     "ja": "ﾆ投降ｼﾏｼﾀ",
-    "ru": ".",
+    "ru": "",
     "kind": "battle_dialogue",
     "max_columns": 22,
     "max_lines": 4
@@ -21557,7 +21540,7 @@
     "file": "HEX.PRG;1",
     "offset": "13AF4",
     "ja": "%2d]^",
-    "ru": "%2dд",
+    "ru": "%2d д",
     "kind": "battle_day_counter",
     "native_decimal_format": true,
     "max_lines": 1

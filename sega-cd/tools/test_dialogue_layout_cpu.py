@@ -80,7 +80,7 @@ for off in (0x120a2,0x120dc):
  assert decode(cstr(0x57f7b)).startswith('Сами назовёте')
 add('death',[b'10:',encode('Кинай',pairs),raw(0x278fe),long,raw(0x278f0)])
 for n in (0,1,1071,9999):
- for suffix in (0x2894c,0x289f0):add('price',[raw(0x28954),str(n).encode(),raw(suffix),raw(0x268c0)])
+ for suffix in (0x2894c,0x289f0):add('price',[raw(0x28954),str(n).encode(),raw(suffix)])
 for lines in range(1,9):add('pages-'+str(lines),[b'\n'.join(code('Я')*22 for _ in range(lines))])
 for name,value in cases:
  pages.clear();waits.clear();u.mem_write(0x80000,value+b'\0SOURCEGUARD')
@@ -107,7 +107,7 @@ for slot in range(2):
 # Battle text is composed separately from portrait bubbles.
 for n in range(1,6):
  s=decode(raw(0x13b68,'HEX.PRG;1')+raw(0x13b5c,'HEX.PRG;1')+str(n).encode()+raw(0x13b46,'HEX.PRG;1'))
- assert s.rstrip()==f'Защита {n}\nОтход к соседям.'
+ assert s.rstrip()==f'Защита {n}\nОтход к соседям'
 for suffix in (0x14304,0x13b30):
  s=decode(long+raw(suffix,'HEX.PRG;1'));assert len(s.splitlines())==(3 if suffix==0x14304 else 2) and max(map(len,s.splitlines()))<=22
 assert int.from_bytes(files['HEX.PRG;1'][0xf92:0xf94],'big')-2==22

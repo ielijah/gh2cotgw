@@ -18,10 +18,10 @@ MAGIC=0x43483136
 EXT=0x8dd62
 EXT_SIZE=468
 BLOCKS=125
-TEXTS=[dict(ru=t) for t in ('Дети','Далее','Назад')]
+TEXTS=[dict(ru='Дети')]
 
 
-def allocate(reserve,put,pairs,Code):
+def allocate(reserve,put,pairs,Code,roster):
     d=dict(count=COUNT,record_bytes=STRIDE,families=2,save_blocks=BLOCKS,
            extension_offset=0x1d62,extension_bytes=EXT_SIZE,rows_per_page=5)
     for key,size in (('pool0',352),('pool1',352),('backup0',352),('backup1',352),('state',32)):
@@ -141,59 +141,40 @@ def allocate(reserve,put,pairs,Code):
     c=Code();c.emit('2f2f00082f2f0008');call(c,0xf794);c.emit('508f2f00')
     call(c,a('validate'));c.emit('4a80');c.branch('66','good');c.emit('0a6f00010002')
     c.label('good');c.emit('201f4e75');save('load_checksum',c)
-    # A private 20-column highlight preserves the native 16-column stack bound.
-    # Filled by apply() from the original all-absolute-call function.
-    d['highlight']=reserve(160,'children_highlight')
-    d['selector']=reserve(368,'children_selector')
-    strings={}
-    for key,value in (('title','Дети'),('next','Далее'),('prev','Назад')):
-        p=reserve(32,'children_'+key);put(p,encode_stream(value,pairs)+b'\0');strings[key]=LOAD+p
+    from mouse_menu import PAGE_PRESS
+    d['selector']=reserve(408,'children_selector')
+    title=reserve(8,'children_title');put(title,encode_stream('Дети',pairs)+b'\0')
     fmt=reserve(32,'children_format');put(fmt,b'%s %d\0%d/%d\0');fmt+=LOAD
-    # Tile border matches the game's native frame tiles, with transparent fill.
-    frame=[]
-    for values in ([0x24]+[0x25]*22+[0x26],[0x29]+[0x2a]*22+[0x2b],[0x27]*18,[0x28]*18):
-        p=reserve(len(values)*2,'children_frame');put(p,struct.pack('>'+str(len(values))+'H',*[0x8000|v for v in values]));frame.append(LOAD+p)
-    d['frame']=frame
-    # (count, child-pointer array, unused native prompt). Five full names per
-    # page; two explicit navigation rows; C chooses, B cancels as before.
-    c=Code();c.emit('4e56f88048e73f3c2c2e00080286000000ff286e000c7400')
-    call(c,0x12e7a,0);call(c,0x14ea4)
-    for plane,offset in ((0,-1920),(1,-960)):
-        c.emit('486e'+f'{offset&0xffff:04x}')
-        for v in (20,24,7,8,plane,0x1c):c.emit('2f3c'+f'{v:08x}')
-        call(c,0xc0f4);c.emit('4fef001c')
+    # The roster helpers save both planes in the caller's stack frame, draw
+    # the native shadow sprites once, and restore the map on either exit.
+    x,y,w,h=roster['roster_frame']
+    locals_size=roster['roster_local_bytes']
+    c=Code();c.emit('4e56'+f'{-locals_size&0xffff:04x}'+'48e73f3c2c2e00080286000000ff286e000c7400')
+    c.emit('4a46');c.branch('66','open');c.emit('70ff');c.branch('60','return')
+    c.label('open');c.emit('4239'+f'{PAGE_PRESS:08x}')
+    call(c,0x12e7a,0);call(c,LOAD+roster['roster_save'])
+    call(c,LOAD+roster['roster_frame_draw'])
     c.label('page')
-    call(c,0x12058,8,7,24,20)
-    for part,x,y,w,h in ((0,8,7,24,1),(1,8,26,24,1),(2,8,8,1,18),(3,31,8,1,18)):
-        call(c,0xc0f4,0x1b,0,x,y,w,h,frame[part])
-    call(c,0xc0f4,0x1a,1,8,7,24,20,0x8000)
+    call(c,0x12058,x+1,y+1,w-2,h-2)
     call(c,0x106e2,60,175)
-    call(c,0x1047c,9,8);call(c,0x10af8,strings['title'])
-    call(c,0x1047c,26,8)
+    call(c,0x1047c,x+1,y+1);call(c,0x10af8,LOAD+title)
+    call(c,0x1047c,x+w-5,y+1)
     c.emit('20065380720580c102800000ffff52802f00200280c102800000ffff52802f00')
     call(c,0x11034,fmt+6);c.emit('508f')
     c.emit('360696420c430005');c.branch('63','count');c.emit('7605')
     c.label('count');c.emit('7800')
-    c.label('row');c.emit('2004d0400640000a2f0048780009');call(c,0x1047c);c.emit('508f')
+    c.label('row');c.emit('2004d0400640'+f'{y+3:04x}'+'2f004878'+f'{x+1:04x}');call(c,0x1047c);c.emit('508f')
     c.emit('2002d044e548267400007000102b00102f002f0b')
     call(c,0x11034,fmt);c.emit('508f5244b843');c.branch('65','row')
-    c.emit('2003d0400640000a2f0048780009');call(c,0x1047c);c.emit('508f')
-    call(c,0x10af8,strings['next'])
-    c.emit('2003d0400640000c2f0048780009');call(c,0x1047c);c.emit('508f')
-    call(c,0x10af8,strings['prev'])
-    c.emit('48780001200354802f00487800144878000a48780009');call(c,a('selector'));c.emit('4fef0014')
-    c.emit('0280000000ff0c4000ff');c.branch('67','finish')
-    c.emit('b043');c.branch('65','chosen');c.branch('66','previous')
+    # Flag 1 allows B. Flag 2 also enables A when another page exists.
+    c.emit('70010c460005');c.branch('63','select');c.emit('7002')
+    c.label('select');c.emit('2f002f034878'+f'{w-2:04x}'+'4878'+f'{y+3:04x}'+'4878'+f'{x+1:04x}')
+    call(c,a('selector'));c.emit('4fef00140280000000ff0c4000ff');c.branch('67','finish')
+    c.emit('0c4000fe');c.branch('66','chosen')
     c.emit('5a42b446');c.branch('65','page');c.emit('7400');c.branch('60','page')
-    c.label('previous');c.emit('5542 5742') # subtract 5, in two native quick ops
-    c.branch('6a','page');c.emit('20065380720580c1c0fc00053400');c.branch('60','page')
     c.label('chosen');c.emit('d042')
-    c.label('finish');c.emit('3a00')
-    for plane,offset in ((1,-960),(0,-1920)):
-        c.emit('486e'+f'{offset&0xffff:04x}')
-        for v in (20,24,7,8,plane,0x1b):c.emit('2f3c'+f'{v:08x}')
-        call(c,0xc0f4);c.emit('4fef001c')
-    c.emit('20054cee3cfcf8584e5e4e75');save('picker',c)
+    c.label('finish');c.emit('2a00');call(c,LOAD+roster['roster_restore']);c.emit('2005')
+    c.label('return');c.emit('4cee3cfc'+f'{(-locals_size-40)&0xffff:04x}'+'4e5e4e75');save('picker',c)
     c=Code();c.emit('42a7486effc0700010032f00');call(c,a('picker'))
     c.emit('4fef000c4ef90002789c');save('info',c)
     return d
@@ -263,15 +244,23 @@ def succession_patches(source,files):
 
 def apply(image,source,files,d):
     base=files['SMAIN.PRG;1']['lba']*2048
-    # Clone the native selector with a larger, private highlight scratch area.
-    highlight=bytearray(source[base+0x8a04:base+0x8aa2])
-    for pos,old,new in ((2,'ffc0','ffb0'),(0x1a,'ffc0','ffb0'),(0x98,'ffa4','ff94')):
-        assert highlight[pos:pos+2]==bytes.fromhex(old),(hex(pos),highlight[pos:pos+2].hex())
-        highlight[pos:pos+2]=bytes.fromhex(new)
-    image[base+d['highlight']:base+d['highlight']+len(highlight)]=highlight
-    selector=bytearray(source[base+0x519a:base+0x5304])
-    assert selector[0x14:0x1a]==bytes.fromhex('247c00014a04')
-    selector[0x16:0x1a]=struct.pack('>I',LOAD+d['highlight'])
+    # Extend only this copy of the finished mouse-aware selector. Its native
+    # key dispatch has already handled B, C and directions before this branch.
+    from text_compositor import Code
+    from mouse_menu import PAGE_PRESS
+    start=0x519a
+    c=Code();c.data.extend(image[base+start:base+0x5304])
+    other=0x5274-start
+    assert c.data[other:other+4]==bytes.fromhex('6000ff7c')
+    c.labels.update(idle=0x51f2-start,done=0x52fa-start)
+    c.refs.append((other+2,'page_key'));c.label('page_key')
+    c.emit('4a39'+f'{PAGE_PRESS:08x}');c.branch('66','pressed')
+    c.emit('0c400040');c.branch('66','idle')
+    c.label('pressed');c.emit('4239'+f'{PAGE_PRESS:08x}')
+    c.emit('0c6e0002001a');c.branch('66','idle')
+    c.emit('70fe');c.branch('60','done')
+    selector=c.finish()
+    assert len(selector)<=408
     image[base+d['selector']:base+d['selector']+len(selector)]=selector
     for file,off,before,after in patches(d)+succession_patches(source,files):
         at=files[file]['lba']*2048+off;old=bytes.fromhex(before);new=bytes.fromhex(after)

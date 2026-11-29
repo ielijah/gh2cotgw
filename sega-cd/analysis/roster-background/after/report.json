@@ -1,0 +1,48 @@
+{
+  "iso_sha256": "f70b9aa7ed8408982f2f341228e5bc71f2861a32e3dc564bd4788239bb2fd9e6",
+  "before": false,
+  "names": [
+    "Хасар",
+    "Бельгутэй",
+    "Хачиун",
+    "Тэмэгэ",
+    "Джэлмэ",
+    "Чимбэ",
+    "Чилаун",
+    "Бильгэ-беки",
+    "Константин XII",
+    "Ваньянь Фусин"
+  ],
+  "checks": [
+    "cold boot of production CUE",
+    "real selector with 7 and 10 entries",
+    "exact native shadow colour",
+    "shadow covers all five sprite columns",
+    "outside window unchanged",
+    "highlight round trips",
+    "second page and return",
+    "C returns selected index",
+    "B returns cancellation",
+    "both exits restore exact background",
+    "all character records preserved"
+  ],
+  "screenshots": {
+    "background.png": "8a0ef238b3c13709d1bb432f05aeb5e5ba3264e99cbec98f3095630ff33c4b2d",
+    "cold.png": "f4964292c41052b06df6a88b6e4f8c602e6d2ce0a1d273885ed5bd10d7b9748e",
+    "empty-frame.png": "b178a4f5876d86e71327cc92721c253401eab7ee32e307296910c77d40afb812",
+    "native-shadow.png": "b4338caf55ba52fe0e533a58b9c5e08f0bf7c897e6cf2633154e9719880cf87c",
+    "next-page-confirm.png": "8a0ef238b3c13709d1bb432f05aeb5e5ba3264e99cbec98f3095630ff33c4b2d",
+    "next-page-return.png": "a6ded9c4df153f93105bc8baad17a9fdf21ac4e731be0c2fc170cbbfa13db8e0",
+    "next-page.png": "f1845a53bd03f50e33bd886adb48807055e9474011d4cfb67830f2c5431a36df",
+    "roster-10-cancel.png": "8a0ef238b3c13709d1bb432f05aeb5e5ba3264e99cbec98f3095630ff33c4b2d",
+    "roster-10-confirm.png": "8a0ef238b3c13709d1bb432f05aeb5e5ba3264e99cbec98f3095630ff33c4b2d",
+    "roster-10-return.png": "a6ded9c4df153f93105bc8baad17a9fdf21ac4e731be0c2fc170cbbfa13db8e0",
+    "roster-10-selected.png": "7a4db8bfde6dfee468607f5fdd2bcea3d0f591f264aea1189e3336b7079e0f28",
+    "roster-10.png": "a6ded9c4df153f93105bc8baad17a9fdf21ac4e731be0c2fc170cbbfa13db8e0",
+    "roster-7-cancel.png": "8a0ef238b3c13709d1bb432f05aeb5e5ba3264e99cbec98f3095630ff33c4b2d",
+    "roster-7-confirm.png": "8a0ef238b3c13709d1bb432f05aeb5e5ba3264e99cbec98f3095630ff33c4b2d",
+    "roster-7-return.png": "58dfd92d5ed72314a2d90eedb9adeb6815fda61274fa47930c7aa0602f94b9d9",
+    "roster-7-selected.png": "f4f5660533bf5b06136261a444483f227050f4f849d0715425f470cf03f10df0",
+    "roster-7.png": "58dfd92d5ed72314a2d90eedb9adeb6815fda61274fa47930c7aa0602f94b9d9"
+  }
+}

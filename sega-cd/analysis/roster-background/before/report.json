@@ -1,0 +1,29 @@
+{
+  "iso_sha256": "eb8747fdfbaaee7020d3f6d09c35d94fe8ca6bdf59dbd96967db40b6c2ba4a98",
+  "before": true,
+  "names": [
+    "Хасар",
+    "Бельгутэй",
+    "Хачиун",
+    "Тэмэгэ",
+    "Джэлмэ",
+    "Чимбэ",
+    "Чилаун",
+    "Бильгэ-беки",
+    "Константин XII",
+    "Ваньянь Фусин"
+  ],
+  "checks": [
+    "cold boot of production CUE",
+    "real selector with 7 and 10 entries"
+  ],
+  "screenshots": {
+    "background.png": "8a0ef238b3c13709d1bb432f05aeb5e5ba3264e99cbec98f3095630ff33c4b2d",
+    "cold.png": "f4964292c41052b06df6a88b6e4f8c602e6d2ce0a1d273885ed5bd10d7b9748e",
+    "native-shadow.png": "b4338caf55ba52fe0e533a58b9c5e08f0bf7c897e6cf2633154e9719880cf87c",
+    "roster-10-selected.png": "daa02176678d213815b5dcc8d34215cef3605c21494f2e5e2577b5071ee05f39",
+    "roster-10.png": "43ef0e2d41cdd5cf708dcd503f5562574bf4d61a5fcf08d938b150c640f24190",
+    "roster-7-selected.png": "8f465b2cf9fdfb2ecb23041c8a225820edee58fd50e6ab034af9a809a6e1c6a3",
+    "roster-7.png": "9f4fd212e48ce16276b75225823e31b549b7043dc841c5e3554dee495c595190"
+  }
+}

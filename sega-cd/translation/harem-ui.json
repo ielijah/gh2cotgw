@@ -136,7 +136,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "29DF8",
     "ja": "ﾊ\n… … ﾄ､ﾄﾃﾓﾖｲ子ﾃﾞｽﾜ",
-    "ru": "\nХороший ребёнок.",
+    "ru": "\nХороший ребёнок",
     "kind": "harem_dialogue_suffix",
     "max_columns": 22,
     "max_lines": 2
@@ -145,7 +145,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "29E0E",
     "ja": "ﾊ目ﾀﾞﾁﾀｶﾞﾗﾅｲ\nﾖｲ性格ﾉ子ﾃﾞｽ",
-    "ru": "\nСкромный ребёнок.",
+    "ru": "\nСкромный ребёнок",
     "kind": "harem_dialogue_suffix",
     "max_columns": 22,
     "max_lines": 2
@@ -154,7 +154,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "29E28",
     "ja": "\nﾄ女ﾀﾁﾉ間ﾃﾞ評判ﾆｺﾞｻﾞｲﾏｽ",
-    "ru": "\nТак говорят женщины.",
+    "ru": "\nТак говорят женщины",
     "kind": "harem_dialogue_suffix",
     "max_columns": 22,
     "max_lines": 2

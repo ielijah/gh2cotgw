@@ -1,7 +1,7 @@
 """Russian ordering of surrender reports; both actors retain their original names."""
 from text_encoding import encode_stream
 TEXTS=[dict(ru='сдался.\nПобедитель:\n')]
-AMBUSH_ERROR = 'Здесь нельзя\nустроить засаду.'
+AMBUSH_ERROR = 'Здесь нельзя\nустроить засаду'
 TEXTS.append(dict(ru=AMBUSH_ERROR))
 
 def allocate(reserve,put,pairs,Code):

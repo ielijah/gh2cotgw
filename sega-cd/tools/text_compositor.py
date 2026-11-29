@@ -20,10 +20,18 @@ def pair_code(index):
 
 
 class Code:
-    def __init__(self):
+    def __init__(self, base=None):
         self.data = bytearray()
         self.labels = {}
         self.refs = []
+        self.base = base
+    def transfer(self, address, call=False):
+        if self.base is not None:
+            displacement = address - (self.base + len(self.data) + 2)
+            if -32768 <= displacement <= 32767:
+                self.emit(('6100' if call else '6000') + struct.pack('>h',displacement).hex())
+                return
+        self.emit(('4eb9' if call else '4ef9') + f'{address:08x}')
     def emit(self, value):
         self.data.extend(bytes.fromhex(value))
     def label(self, name):
@@ -71,8 +79,10 @@ def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=()):
     # blank half of a Cyrillic pair, after drawing and before restoring the map.
     padded_codes = [pair_code(i).hex() for i,p in enumerate(pairs) if p[1]==' ' and p[0]!=' ']
     hook = reserve(224, 'compositor')
+    from selection_layout import allocate as allocate_selection_layout
+    selection_layout=allocate_selection_layout(reserve,put,Code)
     from children_limit import allocate as allocate_children_limit
-    children_limit=allocate_children_limit(reserve,put,{p:pair_code(i) for i,p in enumerate(pairs)},Code)
+    children_limit=allocate_children_limit(reserve,put,{p:pair_code(i) for i,p in enumerate(pairs)},Code,selection_layout)
     from single_letters import prepare as prepare_singles, finish as finish_singles
     singles = prepare_singles(reserve)
     from music_titles import allocate as allocate_music
@@ -87,8 +97,6 @@ def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=()):
     dialogue_layout=allocate_dialogue_layout(reserve,put,Code,{p:pair_code(i) for i,p in enumerate(pairs)})
     from campaign_text import allocate as allocate_campaign_text
     campaign_text=allocate_campaign_text(reserve,put,{p:pair_code(i) for i,p in enumerate(pairs)},Code)
-    from selection_layout import allocate as allocate_selection_layout
-    selection_layout=allocate_selection_layout(reserve,put,Code)
     from tactical_input import allocate as allocate_tactical_input
     tactical_input=allocate_tactical_input(reserve,put,Code)
     from attack_speed import allocate as allocate_attack_speed
@@ -172,8 +180,10 @@ def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=()):
     relocated_records = []
     text_tails = []
     for entry in relocated:
-        from text_encoding import encode, encode_stream
+        from text_encoding import encode, encode_fragment, encode_stream
         encoder = encode_stream if entry.get('native_stream') else encode
+        if entry.get('join_next'):
+            encoder = encode_fragment
         data = encoder(entry['ru'], {pair:pair_code(i) for i,pair in enumerate(pairs)}) + b'\0'
         # Share unused tails of glyph cells between immutable text records.
         # Keep each string even-aligned, independently terminated and bounded.

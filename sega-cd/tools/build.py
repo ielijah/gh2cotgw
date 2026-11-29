@@ -114,6 +114,10 @@ from save_summary import TEXTS as SAVE_SUMMARY_TEXTS, apply as apply_save_summar
 from children_limit import TEXTS as CHILDREN_TEXTS, apply as apply_children_limit
 from campaign_text import TEXTS as CAMPAIGN_TEXTS, apply as apply_campaign_text
 for entry in translations + [prompt] + relocated + CHRONICLE_TEXTS + BATTLE_TEXTS + DIALOGUE_LAYOUT_TEXTS + HAREM_OPTIONS_TEXTS + RECRUITMENT_TEXTS + SAVE_SUMMARY_TEXTS + CHILDREN_TEXTS + CAMPAIGN_TEXTS + [{'ru':t} for t in women_trait_texts()]:
+    # A fragment followed by another sentence may end with an internal stop.
+    # Biography cards are catalogue prose, separate from the dialogue.
+    if entry.get('kind') != 'biography' and not entry.get('continues_dialogue'):
+        assert not re.search(r'(?<!\.)\.\s*\Z', entry['ru']), ('Final full stop', entry)
     formatted=entry.get('native_decimal_format',False)
     if entry.get('native_stream'):
         oldstream=re.sub(r'\x1b[KH]','',entry['ja'])
@@ -236,17 +240,23 @@ from portrait_cache import apply as apply_portrait_cache
 apply_portrait_cache(image,source,files,compositor['portrait_cache'])
 apply_recruitment_text(image,source,files,compositor['recruitment_text'])
 apply_save_summary(image,source,files,compositor['save_summary'])
-apply_children_limit(image,source,files,compositor['children_limit'])
 apply_campaign_text(image,source,files,compositor['campaign_text'])
 from selection_layout import apply as apply_selection_layout
 apply_selection_layout(image,source,files,compositor['selection_layout'])
+from mouse_menu import patches as mouse_patches
+mouse_changes, mouse_sizes = mouse_patches(files, battle_overlay['mouse_attack'])
+for pos, old, new in mouse_changes:
+    assert len(old) == len(new) and image[pos:pos+len(old)] == old, hex(pos)
+    image[pos:pos+len(new)] = new
+apply_children_limit(image,source,files,compositor['children_limit'])
 apply_battle_overlay(image,source,files,compositor,battle_overlay)
 
 apply_harem_options(image,source,files,compositor['harem_options'])
 from map_labels import apply as apply_map_labels
 apply_map_labels(image,source,files,compositor['map_labels'])
 from harem_cards import apply as apply_harem_success
-harem_success=apply_harem_success(image,source,files,resized_files={battle_overlay['file']:battle_overlay['size']})
+harem_success=apply_harem_success(image,source,files,resized_files={
+    battle_overlay['file']:battle_overlay['size'],'INIT.PRG;1':compositor['selection_layout']['init_size'],**mouse_sizes})
 
 patch = bytearray(b'PATCH')
 pos = 0

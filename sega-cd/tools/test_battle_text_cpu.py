@@ -48,7 +48,7 @@ assert question_text=='\nРасставите легионы\nсамостоят
 for name in ('Хидэхира','Ваньянь Фусин','Константин'):
  lines=(name+','+question_text).splitlines()
  assert len(lines)==3 and max(map(len,lines))<=22
-for command, expected in [(2, 'Сюда нельзя\nидти маршем.'), (3, 'Здесь нельзя\nустроить засаду.')]:
+for command, expected in [(2, 'Сюда нельзя\nидти маршем'), (3, 'Здесь нельзя\nустроить засаду')]:
  captured.clear()
  u.reg_write(UC_M68K_REG_D3, command)
  u.mem_write(0x59ec8, b'stale name,%s:?\0')
@@ -71,7 +71,7 @@ def assemble(items):
   else:call(0x11ac6 if n==0 else 0x11ade,[ptr(item)])
  return decode(cstr(0x59ec8))
 for verb,expected in [(0x13c66,'пополняет запасы'),(0x13c6c,'охотится')]:
- assert assemble([0x13c78,(5,),0x13c72,verb,0x13c60]).rstrip()==f'Легион 5:\n{expected}.'
+ assert assemble([0x13c78,(5,),0x13c72,verb,0x13c60]).rstrip()==f'Легион 5:\n{expected}'
 for off in (0x13ce2,0x13cea,0x13cf2,0x13cf8,0x13d00):
  out=assemble([0x13d0c,off,0x13d06]).rstrip();assert out.count('?')==1 and ' ?' not in out and len(out)<=22,out
 for prefix,suffix in [(0x13bc2,0x13bb2),(0x13c00,0x13bf0)]:
@@ -86,7 +86,7 @@ for reg,val in keep.items():u.reg_write(reg,val)
 call(0xc000+m['text_compositor']['battle_text']['helper'],[])
 assert all(u.reg_read(reg)==val for reg,val in keep.items()) and u.reg_read(UC_M68K_REG_A0)==0x80500
 call(0x11ade,[0x80000]);call(0x11ade,[ptr(0x13f60)])
-out=decode(cstr(0x59ec8));assert out.rstrip()=='Боорчу\nсдался.\nПобедитель:\nКонстантин.',repr(out)
+out=decode(cstr(0x59ec8));assert out.rstrip()=='Боорчу\nсдался.\nПобедитель:\nКонстантин',repr(out)
 print(f'PASS: {len(wave)} native battle formats, numeric/name substitutions, legion reports, destination questions, end-turn confirmation and surrender bridge; stack guards intact')
 
 # The march HUD owns only six font tiles: one digit plus the original suffix.
@@ -98,7 +98,7 @@ assert tactical_format=='%2d' and 2*2<=10,repr(tactical_format)
 for day in (1,9,10,30):
  u.mem_write(0x80200,struct.pack('>I',day));captured.clear()
  call(0x10214,[ptr(0x13af4),0x80200,0x82000]);out=decode(b''.join(captured))
- assert out==f'{day:2d}д ' and len(out)==4,(day,out)
+ assert out==f'{day:2d} д' and len(out)==4,(day,out)
 assert files['HEX.PRG;1'][0x19fc:0x19fe]==bytes.fromhex('0006')
 assert files['HEX.PRG;1'][0x1a00:0x1a02]==bytes.fromhex('0003')
 # Reserve 17 columns for province number/name, then a separate defence field.

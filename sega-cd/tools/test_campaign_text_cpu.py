@@ -65,7 +65,7 @@ for direct,flag,arg in ((1,0,0x80000),(0,0,0x80100),(1,1,0x80100)):
 for n in (1,9,99,1200,9999,65535):
     captured.clear();quantity.clear();call(0x2d40c,0,1,n)
     text='\n'.join(x.rstrip() for x in captured[0].splitlines())
-    assert text==f'Для полного снабжения\n{n} продовольствия.',repr(text)
+    assert text==f'Для полного снабжения\n{n} продовольствия',repr(text)
     assert max(map(len,text.splitlines()))<=22
     assert quantity==[(0,n,'Продовольствие')]
 # Run the production three-command composition block to its shared display.

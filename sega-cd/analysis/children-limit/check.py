@@ -26,7 +26,7 @@ if __name__=='__main__':
     run('list-1',code=closed+qa.call(0x27786,country,0)+qa.waitloop,extra=[(A('pool0'),children)])
     prev='list-1'
     for page in (2,3,4):
-        taps=[[30+60*i,42+60*i,5] for i in range(5)]+[[360,372,8]]
+        taps=[[30,42,1]]  # controller A advances a page
         run('list-'+str(page),prev,700,inputs=taps);prev='list-'+str(page)
     run('list-back',prev,400,inputs=[[30,42,0]])
     assert mem('list-back',A('pool0'),352)==children

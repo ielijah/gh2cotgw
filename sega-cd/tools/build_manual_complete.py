@@ -1,4 +1,4 @@
-"""64-page Russian manual, original artwork/layout, one body size per page.
+"""Russian manual with the original artwork/layout and a mouse supplement.
 
 All text rectangles are planned before painting. The smallest fitting size is applied
 to every body paragraph on a page; headings/captions have their own fixed styles.
@@ -23,7 +23,13 @@ raw=(ROOT/'docs/manuals/manual-ru.md').read_text('utf8')
 parts=re.split(r'^### (\d+) \| (.+)\n',raw,flags=re.M)
 T={int(parts[i]):parts[i+2].strip().split('\n\n') for i in range(1,len(parts),3)}
 titles={int(parts[i]):parts[i+1] for i in range(1,len(parts),3)}
-plans={i:[] for i in range(64)};page=0
+# Source IDs remain stable for the original scans and manuscript. The two new
+# leaves are bound between the music chapter (printed page 60) and support.
+mouse_controls, mouse_field = 64, 65
+page_order = [*range(62), mouse_controls, mouse_field, 62, 63]
+folio = {key: pos-1 for pos,key in enumerate(page_order)}
+titles.update({mouse_controls:'Управление мышью', mouse_field:'Количество, карта и бой'})
+plans={i:[] for i in page_order};page=0
 sources={}
 def src(i):
     if i not in sources:
@@ -71,6 +77,7 @@ def command_rows(rows):
         if iy is not None:I(iy,y+40)
         B(par,y+40,end-y-48)
 def chapter(i):
+    if i in (mouse_controls, mouse_field):return 'Управление мышью','#356c75','#b6d4d3'
     if i<11:return 'Мир «Тайной истории Юань»','#8c5739','#d8bd91'
     if i<21:return 'Перед началом игры','#3e87ad','#a7c9d7'
     if i<34:return 'Стратегические команды','#548358','#bfd0a7'
@@ -104,8 +111,10 @@ for j,(title,detail,num) in enumerate([
 ('Сценарии','Исторические вступления пяти сценариев',54),
 ('Доступные правители','Державы и правители для выбора в каждом сценарии',59),
 ('Музыка игры','Музыкальный мир игры и композитор Митиру Осима',60),
-('Поддержка','Обслуживание и выходные данные оригинального издания',61)]):
-    y=180+j*82;L(title,115,y,810,35,24,0);L(str(num),940,y,60,35,24,2);B(detail,y+36,40,135,830)
+('Управление мышью','Кнопки, колёсико, ввод количества, движение и атака',folio[mouse_controls]),
+('Поддержка','Обслуживание и выходные данные оригинального издания',folio[62])]):
+    y=158+j*80;L(title,115,y,810,35,24,0);L(str(num),940,y,60,35,24,2);B(detail,y+36,40,135,830)
+    put('contents_link',target=page_order[num+1],box=[110,y,900,72])
 page=3
 H('Мир «Тайной истории Юань»',80,'ribbon');B('\n\n'.join(T[3]),190,550)
 H('Пять сценариев и конечная цель',770,'band')
@@ -334,6 +343,44 @@ B('\n\n'.join(T[62][:3]),200,600,x=135,w=830);B('\n\n'.join(T[62][3:]),850,180,x
 page=63
 put('backcover')
 
+def mouse_screen(name, crop_box, x, y, width, pointer=None):
+    height=width*(crop_box[3]-crop_box[1])/(crop_box[2]-crop_box[0])
+    put('mouse_screen',file=name,crop=crop_box,box=[x,y,width,height],pointer=pointer)
+
+page=mouse_controls
+H('Управление мышью',80,'ribbon')
+H('Кнопки мыши',212,w=875)
+put('mouse_buttons')
+for y, key, action in [
+    (285,'C','Левая кнопка (ЛКМ) выбирает пункт под курсором или подтверждает текущий выбор.'),
+    (382,'B','Правая кнопка (ПКМ) отменяет действие или возвращает на предыдущий экран.'),
+    (479,'A','Нажатие колёсика (СКМ) действует как A. В списке детей так перелистывают страницы.'),
+]:
+    L(key,416,y+4,40,40,25)
+    B(action,y,78,x=480,w=517)
+H('Наведение и прокрутка',598,w=875)
+mouse_screen('orders.png',(114,55,249,133),120,670,344,pointer=(151,89))
+B('Наведите курсор на пункт, чтобы его подсветить. Чтобы листать колесом, отведите курсор на свободное место. Вниз выбирает следующий пункт, вверх — предыдущий.',661,160,x=495,w=500)
+B('В меню с несколькими колонками выбор идёт сверху вниз по одной колонке, затем переходит к началу следующей. В конце списка он возвращается к первому пункту. Вверх порядок обратный.',840,169,x=495,w=500)
+L('Свободное место слева от меню',118,890,352,65,17)
+
+page=mouse_field
+H('Количество, карта и бой',80,'ribbon')
+H('Золото, провизия и сборы в поход',189,w=875)
+mouse_screen('tens.png',(110,53,244,123),120,253,338,pointer=(140,112))
+L('Одно деление над десятками',116,441,348,29,17)
+L('0000 → 0010',116,473,348,38,23)
+B('Наведите указатель на нужную цифру. Одно деление колёсика меняет число на 1, 10, 100 или 1000. Вверх прибавляет, вниз вычитает. Вне поля цифр шаг равен 1.',246,153,x=490,w=505)
+B('За верхней границей счётчик переходит на ноль, ниже нуля — на максимум. ЛКМ подтверждает сумму, ПКМ отменяет ввод.',406,108,x=490,w=505)
+H('Карта и поле боя',534,w=875)
+B('На карте кампании щёлкните по номеру провинции назначения. В сведениях о чужой территории колесо переключает два окна сводки. В походе выберите легион, нажмите «Ход» и укажите клетку.',583,107,x=120,w=875)
+mouse_screen('deployment.png',(13,83,130,179),120,713,191)
+mouse_screen('movement.png',(39,90,156,186),324,713,191)
+L('Расстановка',120,877,191,32,17)
+L('Движение',324,877,191,32,17)
+B('При расстановке ведите рамку по доступной полосе и ставьте отряд левой кнопкой. В бою выберите «Ход». Отряд пойдёт за курсором по доступным клеткам. ЛКМ подтверждает позицию, ПКМ отменяет перемещение.',708,197,x=550,w=445)
+B('Для удара выберите «Атака» и щёлкните по вражескому отряду. Вид атаки можно выбрать вручную перед указанием цели. При наборе состава легиона ЛКМ по значку войск добавляет один отряд.',925,107,x=120,w=875)
+
 # Restore compact illustrated spreads. Captions are a separate type, not body text.
 def R(s,x,y,w,h,size=17):put('text',s=s,box=[x,y,w,h],role='caption',size=size,align=0)
 page=22;plans[page]=[]
@@ -440,8 +487,9 @@ for pn,ops in plans.items():
 def para(s,size,role='body',align=0,color='#111111'):
     s=re.sub('[\u2010-\u2015]','-',s)
     return Paragraph(escape(s).replace('\n','<br/>'),ParagraphStyle('p',fontName='Body' if role in ['body','caption'] else 'Bold',fontSize=size,leading=size*1.26,textColor=color,alignment=align))
-selected=[int(x) for x in sys.argv[1].split(',')] if len(sys.argv)>1 else list(range(64))
-OUTPUT=OUT/('Genchou-Hishi-Mega-CD-Manual-RU.pdf' if len(selected)==64 else 'manual-layout-check.pdf')
+selected=[int(x) for x in sys.argv[1].split(',')] if len(sys.argv)>1 else page_order
+full_manual=selected==page_order
+OUTPUT=OUT/('Genchou-Hishi-Mega-CD-Manual-RU.pdf' if full_manual else 'manual-layout-check.pdf')
 C=canvas.Canvas(str(OUTPUT),pagesize=(600,600));C.setTitle('Серый волк и белая лань - Тайная история Юань. Руководство Mega-CD');C.setAuthor('KOEI / русский перевод')
 report=[]
 def img(im,box):x,y,w,h=box;C.drawImage(ImageReader(im),x,1100-y-h,w,h)
@@ -460,18 +508,43 @@ for page in selected:
         fs-=.25
     if fs<14:raise ValueError(('Page body does not fit',page))
     C.saveState();C.scale(600/1100,600/1100)
-    if 3<=page<=61:
-        background=src(page).copy();ImageDraw.Draw(background).rectangle((156,120,2086,2092),fill='white');img(background,[0,0,1100,1100])
+    if 3<=page<=61 or page in (mouse_controls, mouse_field):
+        if page<=61:
+            background=src(page).copy();ImageDraw.Draw(background).rectangle((156,120,2086,2092),fill='white');img(background,[0,0,1100,1100])
         title,color,pale=chapter(page);sx=55 if page%2 else 997
         rect([sx,550,45,490],pale,stroke='#797466')
         rect([sx,490,45,60],'white')
-        drawtext(str(page-1),[sx,505,45,42],28,'label',1)
+        drawtext(str(folio[page]),[sx,505,45,42],28,'label',1)
         C.saveState();C.translate(sx+22,530);C.rotate(-90);C.setFont('Bold',19);C.setFillColor('#111111');C.drawString(0,-7,title);C.restoreState()
         C.setStrokeColor('#68665d');C.setLineWidth(.75);C.line(105 if page%2 else 78,1040,1022 if page%2 else 997,1040);C.line(105 if page%2 else 78,60,1022 if page%2 else 997,60)
     C.bookmarkPage(f'page{page}');C.addOutlineEntry(titles[page],f'page{page}')
     for op in ops:
         k=op['kind']
         if k=='text':drawtext(op['s'],op['box'],fs if op['role']=='body' else op['size'],op['role'],op.get('align',0))
+        elif k=='contents_link' and op['target'] in selected:
+            x,y,w,h=op['box']
+            C.linkRect('',f"page{op['target']}",(x,1100-y-h,x+w,1100-y),relative=1,thickness=0)
+        elif k=='mouse_buttons':
+            C.saveState();C.translate(204,1100-518)
+            C.setLineWidth(2.5);C.setStrokeColor('#356c75');C.setFillColor('#e4eeee')
+            C.roundRect(0,0,135,220,62,fill=1,stroke=1)
+            C.line(2,105,133,105);C.line(67.5,105,67.5,220)
+            C.setFillColor('#356c75');C.roundRect(53,127,29,55,13,fill=1,stroke=1)
+            C.setFont('Bold',22);C.setFillColor('#193e46')
+            C.drawCentredString(28,139,'C');C.drawCentredString(105,139,'B')
+            C.setFont('Bold',18);C.setFillColor('white');C.drawCentredString(67.5,148,'A')
+            C.restoreState()
+        elif k=='mouse_screen':
+            with Image.open(ROOT/'docs/manuals/mouse'/op['file']) as source:
+                im=source.convert('RGB').crop(op['crop'])
+            x,y,w,h=op['box']
+            img(im.resize((im.width*3,im.height*3),Image.Resampling.NEAREST),op['box'])
+            if op['pointer']:
+                px,py=op['pointer'];cx=x+(px-op['crop'][0])*w/im.width;cy=1100-y-(py-op['crop'][1])*h/im.height
+                C.saveState();C.translate(cx,cy);C.setFillColor('white');C.setStrokeColor('#17282b');C.setLineWidth(1.8)
+                p=C.beginPath();p.moveTo(0,0)
+                for dx,dy in [(3,-22),(9,-17),(15,-25),(20,-22),(14,-14),(22,-13)]:p.lineTo(dx,dy)
+                p.close();C.drawPath(p,fill=1,stroke=1);C.restoreState()
         elif k=='crop':
             b=op['box'];img(crop(src(op['source']),b),op['target'] or [b[0],b[1],b[2]-b[0],b[3]-b[1]])
         elif k=='screen':
@@ -600,10 +673,15 @@ for page in selected:
             rect([278,1015,305,55],'black')
         elif k=='backcover':
             img(src(63),[0,0,1100,1100]);rect([180,800,920,300],'#050707');drawtext('Серый волк и белая лань\nТайная история Юань',[200,820,840,75],26,'label',color='white');drawtext('\n'.join(T[63][1:]),[200,920,850,155],15,'body',color='white')
-    report.append({'source_page':page,'printed_page':page-1,'body_font':fs,'body_blocks':len(main),'elements':len(ops)})
+    report.append({'source_page':page if page<64 else None,'printed_page':folio[page],'body_font':fs,'body_blocks':len(main),'elements':len(ops)})
     C.restoreState();C.showPage()
 C.save()
 r=PdfReader(OUTPUT);assert len(r.pages)==len(selected)
 assert not re.search(r'[\u3040-\u30ff\u3400-\u9fff]',''.join(p.extract_text() for p in r.pages))
-(OUT/('manual-full-layout-validation.json' if len(selected)==64 else 'manual-layout-check.json')).write_text(json.dumps({'status':'render_review_pending','pages':report,'sha256':hashlib.sha256(OUTPUT.read_bytes()).hexdigest()},ensure_ascii=False,indent=2),'utf8')
+if full_manual:
+    items=[op for op in plans[2] if op['kind']=='contents_link']
+    targets=[link.get_object()['/Dest'][0] for link in r.pages[2]['/Annots']]
+    assert targets==[r.pages[page_order.index(op['target'])].indirect_reference for op in items]
+    assert [r.get_destination_page_number(entry) for entry in r.outline]==list(range(len(page_order)))
+(OUT/('manual-full-layout-validation.json' if full_manual else 'manual-layout-check.json')).write_text(json.dumps({'status':'render_review_pending','pages':report,'sha256':hashlib.sha256(OUTPUT.read_bytes()).hexdigest()},ensure_ascii=False,indent=2),'utf8')
 print(OUTPUT)
