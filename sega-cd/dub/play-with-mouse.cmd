@@ -94,6 +94,8 @@ input_remap_binds_enable = "false"
 input_auto_mouse_grab = "false"
 input_overlay_show_mouse_cursor = "true"
 video_fullscreen = "false"
+# Use linear scaling after native-resolution pattern blending when xBRZ is unavailable.
+video_smooth = "true"
 savestate_auto_load = "false"
 config_save_on_exit = "false"
 '@
@@ -126,19 +128,354 @@ function Find-RetroArch {
     throw 'Install RetroArch for Windows x64, or set RETROARCH_DIR to the folder containing retroarch.exe.'
 }
 
-function Get-RetroDirectory([string]$folder, [string]$key, [string]$default) {
+function Get-RetroSetting([string]$folder, [string]$key) {
     $cfg = Join-Path $folder 'retroarch.cfg'
     if ([IO.File]::Exists($cfg)) {
         $match = Select-String -LiteralPath $cfg -Pattern ('^\s*' + $key + '\s*=\s*"([^"]+)"') | Select-Object -Last 1
-        if ($match) {
-            $value = $match.Matches[0].Groups[1].Value
-            if ($value -ne 'default') {
-                if ($value.StartsWith(':')) { $value = $value.Substring(1).TrimStart('\','/') }
-                return [IO.Path]::GetFullPath([IO.Path]::Combine($folder,$value))
+        if ($match) { return $match.Matches[0].Groups[1].Value }
+    }
+}
+
+function Get-RetroDirectory([string]$folder, [string]$key, [string]$default) {
+    $value = Get-RetroSetting $folder $key
+    if ($value -and $value -ne 'default') {
+        if ($value.StartsWith(':')) { $value = $value.Substring(1).TrimStart('\','/') }
+        return [IO.Path]::GetFullPath([IO.Path]::Combine($folder,$value))
+    }
+    return Join-Path $folder $default
+}
+
+function Publish-ShaderFile([string]$stage, [string]$path) {
+    try { [IO.File]::Move($stage,$path) }
+    catch [IO.IOException] {
+        if (![IO.File]::Exists($path)) { throw }
+        [IO.File]::Replace($stage,$path,[System.Management.Automation.Language.NullString]::Value)
+    }
+}
+
+function Test-ShaderHash([string]$path, [string]$expected) {
+    if (![IO.File]::Exists($path)) { return $false }
+    $sha = [Security.Cryptography.SHA256]::Create()
+    try { return [BitConverter]::ToString($sha.ComputeHash([IO.File]::ReadAllBytes($path))).Replace('-','') -eq $expected }
+    finally { $sha.Dispose() }
+}
+
+function Write-ShaderText([string]$path, [string]$text, [string]$stage) {
+    if (![IO.File]::Exists($path) -or [IO.File]::ReadAllText($path) -cne $text) {
+        [IO.File]::WriteAllText($stage,$text,[Text.UTF8Encoding]::new($false))
+        Publish-ShaderFile $stage $path
+    }
+}
+
+function Get-GameShader([string]$ra, [string]$driver, [string]$cache) {
+    if ($driver -in 'd3d10','d3d11','d3d12','glcore','vulkan') {
+        $format = 'slang'
+        $revision = '02bf134555c4595bd6b69be89feaff923da83754'
+        $digest = '5899B4F6A4C66ACB228B49CE59925B41215FCEBAFF78DAF5668EADE9B9C23844'
+        $category = 'edge-smoothing/xbrz'
+        $blendShader = @'
+#version 450
+layout(std140, set = 0, binding = 0) uniform UBO { mat4 MVP; vec4 SourceSize; } global;
+#pragma stage vertex
+layout(location = 0) in vec4 Position;
+layout(location = 1) in vec2 TexCoord;
+layout(location = 0) out vec2 uv;
+void main() { gl_Position = global.MVP * Position; uv = TexCoord; }
+
+#pragma stage fragment
+layout(location = 0) in vec2 uv;
+layout(location = 0) out vec4 FragColor;
+layout(set = 0, binding = 2) uniform sampler2D Source;
+vec3 pixel(vec2 offset) { return textureLod(Source, uv + offset * global.SourceSize.zw, 0.0).rgb; }
+// Work at the console's native resolution, before the upscaler changes the palette.
+bool repeatPair(vec2 start, vec2 stepUV, vec3 a, vec3 b)
+{
+    vec3 p = pixel(start), q = pixel(start + stepUV);
+    return (p == a && q == b) || (p == b && q == a);
+}
+
+bool fourTexels(vec2 start, vec2 axis, vec3 a, vec3 b)
+{
+    return pixel(start) == a && pixel(start + axis) == b &&
+           pixel(start + 2.0 * axis) == a && pixel(start + 3.0 * axis) == b;
+}
+
+bool longRow(vec2 start, vec2 axis, vec3 a, vec3 b)
+{
+    vec3 first = pixel(start), second = first == a ? b : a;
+    if (first != a && first != b) return false;
+    return fourTexels(start, axis, first, second) &&
+           fourTexels(start + 4.0 * axis, axis, first, second) &&
+           fourTexels(start + 8.0 * axis, axis, first, second);
+}
+
+bool paletteMatch(vec3 c, vec3 rgb8)
+{
+    // Allow for channel rounding when the emulator supplies an RGB565 frame.
+    return all(lessThanEqual(abs(c * 255.0 - rgb8), vec3(4.0)));
+}
+
+bool inkColor(vec3 c)
+{
+    return paletteMatch(c, vec3(33.0, 239.0, 99.0)) ||  // active menu item
+           paletteMatch(c, vec3(239.0, 207.0, 99.0)) || // gold command button lettering
+           paletteMatch(c, vec3(239.0, 101.0, 66.0)) || // red counter digits and minus sign
+           max(c.r, max(c.g, c.b)) < 0.14 || min(c.r, min(c.g, c.b)) > 0.83;
+}
+
+bool provinceDot(vec3 c)
+{
+    return paletteMatch(c, vec3(206.0, 207.0, 66.0)) ||
+           paletteMatch(c, vec3(98.0, 101.0, 32.0));
+}
+
+bool broadInkPattern(vec2 start, vec2 axis, vec2 side, vec3 a, vec3 b)
+{
+    // A glyph and the edge of its neighbour can alternate for eight pixels.
+    // Require six complete cycles across three rows before blending text ink.
+    if (fourTexels(start - 4.0 * axis, axis, a, b)) start -= 4.0 * axis;
+    if (fourTexels(start - 4.0 * axis, axis, a, b)) start -= 4.0 * axis;
+    if (!longRow(start, axis, a, b)) return false;
+    bool above = longRow(start - side, axis, a, b);
+    bool below = longRow(start + side, axis, a, b);
+    return (above && below) || (above && longRow(start - 2.0 * side, axis, a, b)) ||
+           (below && longRow(start + 2.0 * side, axis, a, b));
+}
+
+bool stripePair(vec2 axis, vec2 side, vec3 center, out vec3 partner)
+{
+    if (pixel(axis) == center && pixel(-axis) == center) return false;
+    // Slide the four-pixel window to include the first and last rows of a fill.
+    for (int i = 0; i < 4; ++i) {
+        vec2 start = -float(i) * axis;
+        vec3 a = pixel(start), b = pixel(start + axis);
+        if (a == b || pixel(start + 2.0 * axis) != a || pixel(start + 3.0 * axis) != b) continue;
+        if (!repeatPair(start - side, axis, a, b) && !repeatPair(start + side, axis, a, b)) continue;
+        if ((inkColor(a) || inkColor(b)) && !broadInkPattern(start, axis, side, a, b)) continue;
+        partner = center == a ? b : a;
+        return true;
+    }
+    return false;
+}
+
+vec4 blendPatterns()
+{
+    vec2 x = vec2(1.0, 0.0), y = vec2(0.0, 1.0);
+    vec3 center = pixel(vec2(0.0)), partner;
+    // A province fill repeats one ochre dot every four columns, staggered by
+    // two on the next row. Sample the ground: faction and shadow palettes vary.
+    vec3 east = pixel(x), west = pixel(-x), south = pixel(y), north = pixel(-y);
+    if ((east != center || west != center || south != center || north != center) &&
+        !inkColor(center) && (provinceDot(center) || provinceDot(east) || provinceDot(west) ||
+                              provinceDot(south) || provinceDot(north))) {
+        for (int i = 0; i < 4; ++i) {
+            vec2 start = -float(i) * x;
+            vec3 a = pixel(start), b = pixel(start+x), c = pixel(start+2.0*x), d = pixel(start+3.0*x);
+            vec3 base, dotColor;
+            if (a == b && a == c && a != d) { base = a; dotColor = d; }
+            else if (a == b && a == d && a != c) { base = a; dotColor = c; }
+            else if (a == c && a == d && a != b) { base = a; dotColor = b; }
+            else if (b == c && b == d && a != b) { base = b; dotColor = a; }
+            else continue;
+            if (!provinceDot(dotColor) || inkColor(base)) continue;
+            for (int k = -1; k <= 1; k += 2) {
+                vec2 next = start + float(k) * y;
+                if (pixel(next) == c && pixel(next+x) == d &&
+                    pixel(next+2.0*x) == a && pixel(next+3.0*x) == b)
+                    return vec4(mix(base, dotColor, 0.25), 1.0);
             }
         }
     }
-    return Join-Path $folder $default
+    if (stripePair(y, x, center, partner)) return vec4((center + partner) * 0.5, 1.0);
+    if (stripePair(x, y, center, partner)) return vec4((center + partner) * 0.5, 1.0);
+    return vec4(center, 1.0);
+}
+void main() { FragColor = blendPatterns(); }
+'@
+    } elseif ($driver -eq 'gl') {
+        $format = 'glsl'
+        $revision = 'a35069864b4bf30f8c8e740d57206543fb7e745e'
+        $digest = '4AF7E0AF2D65F6F93E622EC86FB6E46E66F23BA6E4C400421FF4D62C2C3835E5'
+        $category = 'xbrz'
+        $blendShader = @'
+#if defined(VERTEX)
+#if __VERSION__ >= 130
+in vec4 VertexCoord, TexCoord;
+out vec2 uv;
+#else
+attribute vec4 VertexCoord, TexCoord;
+varying vec2 uv;
+#endif
+uniform mat4 MVPMatrix;
+void main() { gl_Position = MVPMatrix * VertexCoord; uv = TexCoord.xy; }
+
+#elif defined(FRAGMENT)
+#ifdef GL_ES
+precision highp float;
+#endif
+#if __VERSION__ >= 130
+in vec2 uv;
+out vec4 FragColor;
+#define SAMPLE texture
+#else
+varying vec2 uv;
+#define FragColor gl_FragColor
+#define SAMPLE texture2D
+#endif
+uniform sampler2D Texture;
+uniform vec2 TextureSize;
+vec3 pixel(vec2 offset) { return SAMPLE(Texture, uv + offset / TextureSize).rgb; }
+// Work at the console's native resolution, before the upscaler changes the palette.
+bool repeatPair(vec2 start, vec2 stepUV, vec3 a, vec3 b)
+{
+    vec3 p = pixel(start), q = pixel(start + stepUV);
+    return (p == a && q == b) || (p == b && q == a);
+}
+
+bool fourTexels(vec2 start, vec2 axis, vec3 a, vec3 b)
+{
+    return pixel(start) == a && pixel(start + axis) == b &&
+           pixel(start + 2.0 * axis) == a && pixel(start + 3.0 * axis) == b;
+}
+
+bool longRow(vec2 start, vec2 axis, vec3 a, vec3 b)
+{
+    vec3 first = pixel(start), second = first == a ? b : a;
+    if (first != a && first != b) return false;
+    return fourTexels(start, axis, first, second) &&
+           fourTexels(start + 4.0 * axis, axis, first, second) &&
+           fourTexels(start + 8.0 * axis, axis, first, second);
+}
+
+bool paletteMatch(vec3 c, vec3 rgb8)
+{
+    // Allow for channel rounding when the emulator supplies an RGB565 frame.
+    return all(lessThanEqual(abs(c * 255.0 - rgb8), vec3(4.0)));
+}
+
+bool inkColor(vec3 c)
+{
+    return paletteMatch(c, vec3(33.0, 239.0, 99.0)) ||  // active menu item
+           paletteMatch(c, vec3(239.0, 207.0, 99.0)) || // gold command button lettering
+           paletteMatch(c, vec3(239.0, 101.0, 66.0)) || // red counter digits and minus sign
+           max(c.r, max(c.g, c.b)) < 0.14 || min(c.r, min(c.g, c.b)) > 0.83;
+}
+
+bool provinceDot(vec3 c)
+{
+    return paletteMatch(c, vec3(206.0, 207.0, 66.0)) ||
+           paletteMatch(c, vec3(98.0, 101.0, 32.0));
+}
+
+bool broadInkPattern(vec2 start, vec2 axis, vec2 side, vec3 a, vec3 b)
+{
+    // A glyph and the edge of its neighbour can alternate for eight pixels.
+    // Require six complete cycles across three rows before blending text ink.
+    if (fourTexels(start - 4.0 * axis, axis, a, b)) start -= 4.0 * axis;
+    if (fourTexels(start - 4.0 * axis, axis, a, b)) start -= 4.0 * axis;
+    if (!longRow(start, axis, a, b)) return false;
+    bool above = longRow(start - side, axis, a, b);
+    bool below = longRow(start + side, axis, a, b);
+    return (above && below) || (above && longRow(start - 2.0 * side, axis, a, b)) ||
+           (below && longRow(start + 2.0 * side, axis, a, b));
+}
+
+bool stripePair(vec2 axis, vec2 side, vec3 center, out vec3 partner)
+{
+    if (pixel(axis) == center && pixel(-axis) == center) return false;
+    // Slide the four-pixel window to include the first and last rows of a fill.
+    for (int i = 0; i < 4; ++i) {
+        vec2 start = -float(i) * axis;
+        vec3 a = pixel(start), b = pixel(start + axis);
+        if (a == b || pixel(start + 2.0 * axis) != a || pixel(start + 3.0 * axis) != b) continue;
+        if (!repeatPair(start - side, axis, a, b) && !repeatPair(start + side, axis, a, b)) continue;
+        if ((inkColor(a) || inkColor(b)) && !broadInkPattern(start, axis, side, a, b)) continue;
+        partner = center == a ? b : a;
+        return true;
+    }
+    return false;
+}
+
+vec4 blendPatterns()
+{
+    vec2 x = vec2(1.0, 0.0), y = vec2(0.0, 1.0);
+    vec3 center = pixel(vec2(0.0)), partner;
+    // A province fill repeats one ochre dot every four columns, staggered by
+    // two on the next row. Sample the ground: faction and shadow palettes vary.
+    vec3 east = pixel(x), west = pixel(-x), south = pixel(y), north = pixel(-y);
+    if ((east != center || west != center || south != center || north != center) &&
+        !inkColor(center) && (provinceDot(center) || provinceDot(east) || provinceDot(west) ||
+                              provinceDot(south) || provinceDot(north))) {
+        for (int i = 0; i < 4; ++i) {
+            vec2 start = -float(i) * x;
+            vec3 a = pixel(start), b = pixel(start+x), c = pixel(start+2.0*x), d = pixel(start+3.0*x);
+            vec3 base, dotColor;
+            if (a == b && a == c && a != d) { base = a; dotColor = d; }
+            else if (a == b && a == d && a != c) { base = a; dotColor = c; }
+            else if (a == c && a == d && a != b) { base = a; dotColor = b; }
+            else if (b == c && b == d && a != b) { base = b; dotColor = a; }
+            else continue;
+            if (!provinceDot(dotColor) || inkColor(base)) continue;
+            for (int k = -1; k <= 1; k += 2) {
+                vec2 next = start + float(k) * y;
+                if (pixel(next) == c && pixel(next+x) == d &&
+                    pixel(next+2.0*x) == a && pixel(next+3.0*x) == b)
+                    return vec4(mix(base, dotColor, 0.25), 1.0);
+            }
+        }
+    }
+    if (stripePair(y, x, center, partner)) return vec4((center + partner) * 0.5, 1.0);
+    if (stripePair(x, y, center, partner)) return vec4((center + partner) * 0.5, 1.0);
+    return vec4(center, 1.0);
+}
+void main() { FragColor = blendPatterns(); }
+#endif
+'@
+    } else { return }
+
+    $filename = "xbrz-freescale.$format"
+    $folder = Get-RetroDirectory $ra 'video_shader_dir' 'shaders'
+    $relative = "$category/shaders/$filename"
+    $source = Join-Path $folder "shaders_$format/$relative"
+    if (![IO.File]::Exists($source)) { $source = Join-Path $folder $relative }
+    $stage = Join-Path $cache ([Guid]::NewGuid().ToString('N') + '.tmp')
+    try {
+        [void][IO.Directory]::CreateDirectory($cache)
+        if (![IO.File]::Exists($source)) {
+            $source = Join-Path $cache $filename
+            if (!(Test-ShaderHash $source $digest)) {
+                Write-Host "Downloading xBRZ ($format) from Libretro..."
+                [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
+                $ProgressPreference = 'SilentlyContinue'
+                $url = "https://raw.githubusercontent.com/libretro/$format-shaders/$revision/$relative"
+                try {
+                    Invoke-WebRequest -UseBasicParsing -Uri $url -OutFile $stage -TimeoutSec 15 -MaximumRedirection 0
+                    if (!(Test-ShaderHash $stage $digest)) { throw 'Unexpected shader checksum.' }
+                    Publish-ShaderFile $stage $source
+                } catch {
+                    Write-Warning "xBRZ unavailable. Using the built-in pattern filter with bilinear scaling. $($_.Exception.Message)"
+                    $source = $null
+                }
+            }
+        }
+        $blendName = "dedither.$format"
+        Write-ShaderText (Join-Path $cache $blendName) $blendShader $stage
+        $passes = @("shader0 = `"$blendName`"", 'filter_linear0 = "false"',
+                    'wrap_mode0 = "clamp_to_edge"', 'scale_type0 = "source"', 'scale0 = "1.0"')
+        $count = 1
+        if ($source) {
+            $count = 2
+            $passes += @(('shader1 = "' + $source.Replace('\','/') + '"'), 'filter_linear1 = "false"',
+                         'wrap_mode1 = "clamp_to_edge"', 'scale_type1 = "source"', 'scale1 = "2.0"')
+        }
+        $preset = Join-Path $cache "sega-cd-smooth.${format}p"
+        Write-ShaderText $preset ((@("shaders = `"$count`"") + $passes) -join [Environment]::NewLine) $stage
+        return $preset
+    } catch {
+        Write-Warning "Game shaders unavailable. Using bilinear smoothing for this launch. $($_.Exception.Message)"
+    } finally {
+        if ([IO.File]::Exists($stage)) { [IO.File]::Delete($stage) }
+    }
 }
 
 function Get-GenesisCore([string]$coreDir, [string]$userDir) {
@@ -197,7 +534,24 @@ try {
     foreach ($track in $tracks) {
         $groups = $track.Matches[0].Groups
         $file = $groups[1].Value + $groups[2].Value
-        if (![IO.File]::Exists([IO.Path]::Combine($disc,$file))) { throw "Missing disc file: $file" }
+        $target = [IO.Path]::Combine($disc,$file)
+        if ($file -match '^track(?:01\.iso|[0-9]{2}\.wav)$') {
+            $pending = Join-Path $disc ('.gh2-next-' + $file)
+            if ([IO.File]::Exists($pending)) {
+                try {
+                    if ([IO.File]::Exists($target)) {
+                        [IO.File]::Replace($pending,$target,[System.Management.Automation.Language.NullString]::Value)
+                    } else {
+                        [IO.File]::Move($pending,$target)
+                    }
+                } catch [IO.FileNotFoundException] {
+                    if (![IO.File]::Exists($target) -or [IO.File]::Exists($pending)) { throw }
+                } catch [IO.IOException] {
+                    throw "Cannot update $file. Close the running game and launch again. $($_.Exception.Message)"
+                }
+            }
+        }
+        if (![IO.File]::Exists($target)) { throw "Missing disc file: $file" }
     }
     $ra = Find-RetroArch
     $bios = Join-Path $disc 'bios_CD_J.bin'
@@ -205,10 +559,35 @@ try {
     if (![IO.File]::Exists($bios)) { throw 'Place your Japanese bios_CD_J.bin beside the CUE or in the RetroArch system directory.' }
     $userDir = Join-Path $env:LOCALAPPDATA 'GenghisKhanII-CD'
     $session = Join-Path $userDir 'mouse'
+    if ($env:GH2_TOUCH_SCREEN -eq '1') {
+        $session = Join-Path $userDir 'touch'
+        $overlay = Join-Path $disc 'touch-contact.cfg'
+        if (![IO.File]::Exists($overlay)) { throw 'Place touch-contact.cfg beside the CUE.' }
+        $profileText += [Environment]::NewLine + (@(
+            'input_driver = "dinput"'
+            'input_overlay_enable = "true"'
+            'input_overlay_hide_when_gamepad_connected = "false"'
+            'input_overlay_pointer_enable = "false"'
+            'input_overlay_auto_scale = "false"'
+            'input_overlay_scale_landscape = "1.0"'
+            ('input_overlay = "' + $overlay.Replace('\','/') + '"')
+        ) -join [Environment]::NewLine)
+    }
     $core = Get-GenesisCore (Get-RetroDirectory $ra 'libretro_directory' 'cores') $userDir
+    $driver = Get-RetroSetting $ra 'video_driver'
+    if (!$driver -or $driver -eq 'default') {
+        $driver = 'd3d11'
+        $profileText += [Environment]::NewLine + 'video_driver = "d3d11"'
+    }
+    $shader = Get-GameShader $ra $driver (Join-Path $userDir 'shaders')
+    $shaderArg = ''
+    if ($shader) {
+        $profileText += [Environment]::NewLine + 'video_shader_enable = "true"'
+        $shaderArg = ' --set-shader "' + $shader + '"'
+    }
     Set-MouseSystem -BiosPath $bios -SessionDir $session -Settings $profileText
     $config = Join-Path $session 'mouse.cfg'
-    $arguments = '--appendconfig "{0}" --device 1:513 --device 2:262 -L "{1}" "{2}"' -f $config,$core,$cue
+    $arguments = '--appendconfig "{0}"{1} --device 1:513 --device 2:262 -L "{2}" "{3}"' -f $config,$shaderArg,$core,$cue
     Start-Process -FilePath (Join-Path $ra 'retroarch.exe') -WorkingDirectory $ra -ArgumentList $arguments -ErrorAction Stop
 } catch {
     [Console]::Error.WriteLine($_.Exception.Message)

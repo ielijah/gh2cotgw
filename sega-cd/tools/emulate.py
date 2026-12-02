@@ -84,7 +84,8 @@ if __name__=='__main__':
     core.retro_load_game.argtypes=[C.POINTER(Game)]; core.retro_load_game.restype=C.c_bool
     if not core.retro_load_game(C.byref(game)): raise RuntimeError('load failed')
     if mouse_events is not None:
-        core.retro_set_controller_port_device(0, 0x201)  # six-button MD pad
+        pad1 = int(os.getenv('EMULATOR_PAD1_DEVICE', '0x201'), 0)
+        core.retro_set_controller_port_device(0, pad1)
         core.retro_set_controller_port_device(1, 0x106)  # MS Graphic Board
     core.retro_serialize_size.restype=C.c_size_t
     core.retro_serialize.argtypes=[C.c_void_p,C.c_size_t]; core.retro_serialize.restype=C.c_bool

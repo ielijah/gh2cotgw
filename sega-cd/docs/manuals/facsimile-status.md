@@ -1,6 +1,6 @@
 # Русский мануал в оформлении оригинала
 
-Полное русское руководство содержит 66 страниц, включая обложки. После печатной страницы 60 добавлены две страницы об управлении мышью. [Скачать PDF](https://raw.githubusercontent.com/ielijah/gh2cotgw/master/sega-cd/output/pdf/Genchou-Hishi-Mega-CD-Manual-RU.pdf)
+Полное русское руководство содержит 67 страниц, включая обложки. После печатной страницы 60 добавлены две страницы об управлении мышью и страница о сенсорном управлении на Android. [Скачать PDF](https://raw.githubusercontent.com/ielijah/gh2cotgw/master/sega-cd/output/pdf/Genchou-Hishi-Mega-CD-Manual-RU.pdf)
 
 ## Файлы
 

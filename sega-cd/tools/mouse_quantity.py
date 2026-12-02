@@ -3,15 +3,22 @@ from mouse_movement import ShortCode
 from text_compositor import Code
 
 
-def sample_wheel(c):
+def sample_wheel(c, shared_input=False):
     # The BIOS just read A/B/C from port one and left TH high. Finish its
     # six-button handshake. The final ID nibble excludes a three-button pad.
     c.emit('45f900a10003')
+    if shared_input:
+        c.emit('50e90007')  # Three-button pad: Android releases to the neutral coordinates.
     c.emit('14bc000014bc004014bc00004e714e7110120200000f')
     c.branch('66','wheel_idle')
     c.emit('14bc00404e714e71121214bc00004e714e7110120200000f0c00000f')
     c.branch('66','wheel_idle')
-    c.emit('4601020100050c010004'); c.branch('66','wheel_down')
+    c.emit('460102010005')
+    if shared_input:
+        c.emit('42290007 0c010005'); c.branch('66','single_wheel')
+        c.emit('52290007'); c.branch('60','wheel_idle')  # L+R overlay signals finger down.
+        c.label('single_wheel')
+    c.emit('0c010004'); c.branch('66','wheel_down')
     c.emit('52290001'); c.branch('60','wheel_idle')
     c.label('wheel_down'); c.emit('0c010001'); c.branch('66','wheel_idle')
     c.emit('53290001')

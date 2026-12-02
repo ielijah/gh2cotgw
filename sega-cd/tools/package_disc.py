@@ -1,7 +1,45 @@
 """Build flat CUE packages: every FILE resolves independently in Genesis Plus GX."""
 from pathlib import Path
-import argparse, hashlib, json, re, shutil, wave
+import argparse, hashlib, json, re, shutil, tempfile, wave
 ROOT=Path(__file__).resolve().parents[1]
+
+def atomic_write(path, data):
+    temp = tempfile.NamedTemporaryFile(dir=path.parent, prefix='.gh2-', delete=False)
+    stage = Path(temp.name)
+    try:
+        with temp:
+            temp.write(data)
+        stage.replace(path)
+    finally:
+        stage.unlink(missing_ok=True)
+
+def write_if_changed(path, data):
+    if not path.is_file() or path.read_bytes() != data:
+        atomic_write(path, data)
+
+def install_track(source, target, digest):
+    pending = target.with_name('.gh2-next-' + target.name)
+    if not pending.exists() and target.is_file():
+        try:
+            with target.open('rb') as f:
+                if hashlib.file_digest(f, 'sha256').hexdigest() == digest:
+                    return
+        except PermissionError as exc:
+            if getattr(exc, 'winerror', None) not in (32, 33):
+                raise
+    data = source.read_bytes()
+    if hashlib.sha256(data).hexdigest() != digest:
+        raise ValueError(f'Track changed during packaging: {source}')
+    atomic_write(pending, data)
+    try:
+        pending.replace(target)
+    except FileNotFoundError:
+        if not target.is_file():  # The launcher can install the same pending track first.
+            raise
+    except PermissionError as exc:
+        if getattr(exc, 'winerror', None) not in (5, 32, 33) or not target.is_file():
+            raise
+        print(f'{target.name} is in use. The launcher will install the update before play.')
 
 def write_mouse_launcher(path):
     tools = ROOT/'tools'
@@ -10,7 +48,24 @@ def write_mouse_launcher(path):
                              ('# EMBED MOUSE CONFIG', 'retroarch-mouse.cfg')]:
         assert script.count(marker) == 1
         script = script.replace(marker, (tools/filename).read_text('utf8').rstrip())
-    path.write_bytes(script.replace('\n', '\r\n').encode('ascii'))
+    shader_dir = tools/'shaders'
+    fragment = (shader_dir/'dedither.inc').read_text('ascii').rstrip()
+    for fmt in ('slang','glsl'):
+        marker = '# EMBED DEDITHER ' + fmt.upper()
+        shader = (shader_dir/f'dedither.{fmt}').read_text('ascii').rstrip()
+        include = '#include "dedither.inc"'
+        assert shader.count(include) == 1 and script.count(marker) == 1
+        script = script.replace(marker, shader.replace(include, fragment))
+    write_if_changed(path, script.replace('\n', '\r\n').encode('ascii'))
+    for filename in ('play-with-touch.cmd', 'touch-contact.cfg'):
+        content = (tools/filename).read_text('ascii').replace('\n', '\r\n')
+        write_if_changed(path.parent/filename, content.encode('ascii'))
+    write_if_changed(path.parent/'touch-contact.png', (tools/'touch-contact.png').read_bytes())
+
+def sync_dub_image(source, digest):
+    dub = ROOT/'dub'
+    write_mouse_launcher(dub/'play-with-mouse.cmd')
+    install_track(source, dub/'track01.iso', digest)
 
 def package(mode):
     inventory=json.loads((ROOT/'analysis/disc-inventory.json').read_text('utf8'))
@@ -49,7 +104,17 @@ def package(mode):
     (output/'tracks.json').write_text(json.dumps(records,indent=2)+'\n',encoding='utf8')
     if mode == 'dub':
         write_mouse_launcher(output/'play-with-mouse.cmd')
-        shutil.copyfile(output/'play-with-mouse.cmd', ROOT/'dub'/'play-with-mouse.cmd')
+        dub = ROOT/'dub'
+        sync_dub_image(output/'track01.iso', records[0]['sha256'])
+        audio_records = []
+        for record in records[1:]:
+            track = output/record['file']
+            install_track(track, dub/track.name, record['sha256'])
+            number = record['track']
+            audio_records.append(dict(file=track.name, bytes=track.stat().st_size,
+                                      sha256=record['sha256'], translated=number <= 79 or number == 90))
+        write_if_changed(dub/'game.cue', cue_path.read_bytes())
+        write_if_changed(dub/'tracks.json', (json.dumps(audio_records, indent=2)+'\n').encode('utf8'))
     print(f'PASS: {mode}, all 90 tracks resolve: {cue_path}')
 
 if __name__=='__main__':

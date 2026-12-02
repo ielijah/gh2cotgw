@@ -1,4 +1,4 @@
-"""Russian manual with the original artwork/layout and a mouse supplement.
+"""Russian manual with the original artwork/layout and control supplements.
 
 All text rectangles are planned before painting. The smallest fitting size is applied
 to every body paragraph on a page; headings/captions have their own fixed styles.
@@ -16,6 +16,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.platypus import Paragraph
 from pypdf import PdfReader
+from manual_touch_figure import draw_touch_figure
 
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'output/pdf';OUT.mkdir(exist_ok=True,parents=True)
 for name,file in [('Body','arial.ttf'),('Bold','arialbd.ttf')]:pdfmetrics.registerFont(TTFont(name,str(Path('C:/Windows/Fonts')/file)))
@@ -23,12 +24,12 @@ raw=(ROOT/'docs/manuals/manual-ru.md').read_text('utf8')
 parts=re.split(r'^### (\d+) \| (.+)\n',raw,flags=re.M)
 T={int(parts[i]):parts[i+2].strip().split('\n\n') for i in range(1,len(parts),3)}
 titles={int(parts[i]):parts[i+1] for i in range(1,len(parts),3)}
-# Source IDs remain stable for the original scans and manuscript. The two new
-# leaves are bound between the music chapter (printed page 60) and support.
-mouse_controls, mouse_field = 64, 65
-page_order = [*range(62), mouse_controls, mouse_field, 62, 63]
+# Keep the original scan IDs stable when inserting the control supplements.
+mouse_controls, mouse_field, touch_controls = 64, 65, 66
+page_order = [*range(62), mouse_controls, mouse_field, touch_controls, 62, 63]
 folio = {key: pos-1 for pos,key in enumerate(page_order)}
-titles.update({mouse_controls:'Управление мышью', mouse_field:'Количество, карта и бой'})
+titles.update({mouse_controls:'Управление мышью', mouse_field:'Количество, карта и бой',
+               touch_controls:'Сенсорное управление'})
 plans={i:[] for i in page_order};page=0
 sources={}
 def src(i):
@@ -77,6 +78,7 @@ def command_rows(rows):
         if iy is not None:I(iy,y+40)
         B(par,y+40,end-y-48)
 def chapter(i):
+    if i==touch_controls:return titles[i],'#356c75','#b6d4d3'
     if i in (mouse_controls, mouse_field):return 'Управление мышью','#356c75','#b6d4d3'
     if i<11:return 'Мир «Тайной истории Юань»','#8c5739','#d8bd91'
     if i<21:return 'Перед началом игры','#3e87ad','#a7c9d7'
@@ -112,8 +114,9 @@ for j,(title,detail,num) in enumerate([
 ('Доступные правители','Державы и правители для выбора в каждом сценарии',59),
 ('Музыка игры','Музыкальный мир игры и композитор Митиру Осима',60),
 ('Управление мышью','Кнопки, колёсико, ввод количества, движение и атака',folio[mouse_controls]),
+('Сенсорное управление','Касание, свайпы и прокрутка меню на Android',folio[touch_controls]),
 ('Поддержка','Обслуживание и выходные данные оригинального издания',folio[62])]):
-    y=158+j*80;L(title,115,y,810,35,24,0);L(str(num),940,y,60,35,24,2);B(detail,y+36,40,135,830)
+    y=146+j*75;L(title,115,y,810,35,24,0);L(str(num),940,y,60,35,24,2);B(detail,y+36,39,135,830)
     put('contents_link',target=page_order[num+1],box=[110,y,900,72])
 page=3
 H('Мир «Тайной истории Юань»',80,'ribbon');B('\n\n'.join(T[3]),190,550)
@@ -382,6 +385,18 @@ L('Движение',324,877,191,32,17)
 B('При расстановке ведите рамку по доступной полосе и ставьте отряд левой кнопкой. В бою выберите «Ход». Отряд пойдёт за курсором по доступным клеткам. ЛКМ подтверждает позицию, ПКМ отменяет перемещение.',708,197,x=550,w=445)
 B('Для удара выберите «Атака» и щёлкните по вражескому отряду. Вид атаки можно выбрать вручную перед указанием цели. При наборе состава легиона ЛКМ по значку войск добавляет один отряд.',925,107,x=120,w=875)
 
+page=touch_controls
+H(titles[page],80,'ribbon')
+B('На заставке MEGA-CD нажмите Start. Касайтесь игрового изображения одним пальцем. Стрелки на схеме показывают направления свайпов.',186,82,x=120,w=855)
+put('touch_figure')
+L('AYANEO Pocket AIR Mini',135,593,840,31,20)
+H('Касание и свайпы',644,w=875)
+B('Касание — C. Коснитесь пункта и отпустите палец, чтобы выбрать его. Свайп влево — A, например перелистнуть список детей. Свайп вправо — B, отмена или возврат.',694,115,x=120,w=870)
+H('Как прокрутить меню приказов',819,w=875)
+mouse_screen('orders.png',(114,55,249,133),120,868,219)
+L('Карта слева от меню',118,1003,226,30,16)
+B('Начните на свободном месте карты слева от меню. Свайп вверх выбирает предыдущий приказ, вниз — следующий. Один свайп равен одному делению колеса. Коснитесь свободного места, чтобы подтвердить выбор.',864,166,x=378,w=608)
+
 # Restore compact illustrated spreads. Captions are a separate type, not body text.
 def R(s,x,y,w,h,size=17):put('text',s=s,box=[x,y,w,h],role='caption',size=size,align=0)
 page=22;plans[page]=[]
@@ -509,7 +524,7 @@ for page in selected:
         fs-=.25
     if fs<14:raise ValueError(('Page body does not fit',page))
     C.saveState();C.scale(600/1100,600/1100)
-    if 3<=page<=61 or page in (mouse_controls, mouse_field):
+    if 3<=page<=61 or page in (mouse_controls, mouse_field, touch_controls):
         if page<=61:
             background=src(page).copy();ImageDraw.Draw(background).rectangle((156,120,2086,2092),fill='white');img(background,[0,0,1100,1100])
         title,color,pale=chapter(page);sx=55 if page%2 else 997
@@ -525,6 +540,8 @@ for page in selected:
         elif k=='contents_link' and op['target'] in selected:
             x,y,w,h=op['box']
             C.linkRect('',f"page{op['target']}",(x,1100-y-h,x+w,1100-y),relative=1,thickness=0)
+        elif k=='touch_figure':
+            draw_touch_figure(C,198,1100-586,714)
         elif k=='mouse_buttons':
             C.saveState();C.translate(204,1100-518)
             C.setLineWidth(2.5);C.setStrokeColor('#356c75');C.setFillColor('#e4eeee')

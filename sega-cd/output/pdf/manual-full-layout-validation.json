@@ -1,5 +1,5 @@
 {
-  "status": "updated_pages_visually_reviewed",
+  "status": "render_review_pending",
   "pages": [
     {
       "source_page": 0,
@@ -19,8 +19,8 @@
       "source_page": 2,
       "printed_page": 1,
       "body_font": 23,
-      "body_blocks": 11,
-      "elements": 45
+      "body_blocks": 12,
+      "elements": 49
     },
     {
       "source_page": 3,
@@ -450,22 +450,26 @@
       "elements": 15
     },
     {
-      "source_page": 62,
+      "source_page": null,
       "printed_page": 63,
+      "body_font": 23,
+      "body_blocks": 3,
+      "elements": 10
+    },
+    {
+      "source_page": 62,
+      "printed_page": 64,
       "body_font": 23,
       "body_blocks": 2,
       "elements": 3
     },
     {
       "source_page": 63,
-      "printed_page": 64,
+      "printed_page": 65,
       "body_font": 23,
       "body_blocks": 0,
       "elements": 1
     }
   ],
-  "sha256": "1f1a1a8a1fbd03d38d04d61586dcfdcc23c1a1ffec1fa583acb0cf83930f577e",
-  "reviewed_printed_pages": [
-    61
-  ]
+  "sha256": "0331c526c02504df3fa82fcb29bb4b48e6c157d0a35b7024d4321df2cc55179c"
 }

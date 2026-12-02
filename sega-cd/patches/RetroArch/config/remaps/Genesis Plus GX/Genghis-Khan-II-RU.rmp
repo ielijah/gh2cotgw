@@ -1,0 +1,4 @@
+input_libretro_device_p1 = "257"
+input_libretro_device_p2 = "262"
+input_remap_port_p1 = "0"
+input_remap_port_p2 = "1"

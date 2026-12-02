@@ -43,19 +43,107 @@ function Find-RetroArch {
     throw 'Install RetroArch for Windows x64, or set RETROARCH_DIR to the folder containing retroarch.exe.'
 }
 
-function Get-RetroDirectory([string]$folder, [string]$key, [string]$default) {
+function Get-RetroSetting([string]$folder, [string]$key) {
     $cfg = Join-Path $folder 'retroarch.cfg'
     if ([IO.File]::Exists($cfg)) {
         $match = Select-String -LiteralPath $cfg -Pattern ('^\s*' + $key + '\s*=\s*"([^"]+)"') | Select-Object -Last 1
-        if ($match) {
-            $value = $match.Matches[0].Groups[1].Value
-            if ($value -ne 'default') {
-                if ($value.StartsWith(':')) { $value = $value.Substring(1).TrimStart('\','/') }
-                return [IO.Path]::GetFullPath([IO.Path]::Combine($folder,$value))
-            }
-        }
+        if ($match) { return $match.Matches[0].Groups[1].Value }
+    }
+}
+
+function Get-RetroDirectory([string]$folder, [string]$key, [string]$default) {
+    $value = Get-RetroSetting $folder $key
+    if ($value -and $value -ne 'default') {
+        if ($value.StartsWith(':')) { $value = $value.Substring(1).TrimStart('\','/') }
+        return [IO.Path]::GetFullPath([IO.Path]::Combine($folder,$value))
     }
     return Join-Path $folder $default
+}
+
+function Publish-ShaderFile([string]$stage, [string]$path) {
+    try { [IO.File]::Move($stage,$path) }
+    catch [IO.IOException] {
+        if (![IO.File]::Exists($path)) { throw }
+        [IO.File]::Replace($stage,$path,[System.Management.Automation.Language.NullString]::Value)
+    }
+}
+
+function Test-ShaderHash([string]$path, [string]$expected) {
+    if (![IO.File]::Exists($path)) { return $false }
+    $sha = [Security.Cryptography.SHA256]::Create()
+    try { return [BitConverter]::ToString($sha.ComputeHash([IO.File]::ReadAllBytes($path))).Replace('-','') -eq $expected }
+    finally { $sha.Dispose() }
+}
+
+function Write-ShaderText([string]$path, [string]$text, [string]$stage) {
+    if (![IO.File]::Exists($path) -or [IO.File]::ReadAllText($path) -cne $text) {
+        [IO.File]::WriteAllText($stage,$text,[Text.UTF8Encoding]::new($false))
+        Publish-ShaderFile $stage $path
+    }
+}
+
+function Get-GameShader([string]$ra, [string]$driver, [string]$cache) {
+    if ($driver -in 'd3d10','d3d11','d3d12','glcore','vulkan') {
+        $format = 'slang'
+        $revision = '02bf134555c4595bd6b69be89feaff923da83754'
+        $digest = '5899B4F6A4C66ACB228B49CE59925B41215FCEBAFF78DAF5668EADE9B9C23844'
+        $category = 'edge-smoothing/xbrz'
+        $blendShader = @'
+# EMBED DEDITHER SLANG
+'@
+    } elseif ($driver -eq 'gl') {
+        $format = 'glsl'
+        $revision = 'a35069864b4bf30f8c8e740d57206543fb7e745e'
+        $digest = '4AF7E0AF2D65F6F93E622EC86FB6E46E66F23BA6E4C400421FF4D62C2C3835E5'
+        $category = 'xbrz'
+        $blendShader = @'
+# EMBED DEDITHER GLSL
+'@
+    } else { return }
+
+    $filename = "xbrz-freescale.$format"
+    $folder = Get-RetroDirectory $ra 'video_shader_dir' 'shaders'
+    $relative = "$category/shaders/$filename"
+    $source = Join-Path $folder "shaders_$format/$relative"
+    if (![IO.File]::Exists($source)) { $source = Join-Path $folder $relative }
+    $stage = Join-Path $cache ([Guid]::NewGuid().ToString('N') + '.tmp')
+    try {
+        [void][IO.Directory]::CreateDirectory($cache)
+        if (![IO.File]::Exists($source)) {
+            $source = Join-Path $cache $filename
+            if (!(Test-ShaderHash $source $digest)) {
+                Write-Host "Downloading xBRZ ($format) from Libretro..."
+                [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
+                $ProgressPreference = 'SilentlyContinue'
+                $url = "https://raw.githubusercontent.com/libretro/$format-shaders/$revision/$relative"
+                try {
+                    Invoke-WebRequest -UseBasicParsing -Uri $url -OutFile $stage -TimeoutSec 15 -MaximumRedirection 0
+                    if (!(Test-ShaderHash $stage $digest)) { throw 'Unexpected shader checksum.' }
+                    Publish-ShaderFile $stage $source
+                } catch {
+                    Write-Warning "xBRZ unavailable. Using the built-in pattern filter with bilinear scaling. $($_.Exception.Message)"
+                    $source = $null
+                }
+            }
+        }
+        $blendName = "dedither.$format"
+        Write-ShaderText (Join-Path $cache $blendName) $blendShader $stage
+        $passes = @("shader0 = `"$blendName`"", 'filter_linear0 = "false"',
+                    'wrap_mode0 = "clamp_to_edge"', 'scale_type0 = "source"', 'scale0 = "1.0"')
+        $count = 1
+        if ($source) {
+            $count = 2
+            $passes += @(('shader1 = "' + $source.Replace('\','/') + '"'), 'filter_linear1 = "false"',
+                         'wrap_mode1 = "clamp_to_edge"', 'scale_type1 = "source"', 'scale1 = "2.0"')
+        }
+        $preset = Join-Path $cache "sega-cd-smooth.${format}p"
+        Write-ShaderText $preset ((@("shaders = `"$count`"") + $passes) -join [Environment]::NewLine) $stage
+        return $preset
+    } catch {
+        Write-Warning "Game shaders unavailable. Using bilinear smoothing for this launch. $($_.Exception.Message)"
+    } finally {
+        if ([IO.File]::Exists($stage)) { [IO.File]::Delete($stage) }
+    }
 }
 
 function Get-GenesisCore([string]$coreDir, [string]$userDir) {
@@ -114,7 +202,24 @@ try {
     foreach ($track in $tracks) {
         $groups = $track.Matches[0].Groups
         $file = $groups[1].Value + $groups[2].Value
-        if (![IO.File]::Exists([IO.Path]::Combine($disc,$file))) { throw "Missing disc file: $file" }
+        $target = [IO.Path]::Combine($disc,$file)
+        if ($file -match '^track(?:01\.iso|[0-9]{2}\.wav)$') {
+            $pending = Join-Path $disc ('.gh2-next-' + $file)
+            if ([IO.File]::Exists($pending)) {
+                try {
+                    if ([IO.File]::Exists($target)) {
+                        [IO.File]::Replace($pending,$target,[System.Management.Automation.Language.NullString]::Value)
+                    } else {
+                        [IO.File]::Move($pending,$target)
+                    }
+                } catch [IO.FileNotFoundException] {
+                    if (![IO.File]::Exists($target) -or [IO.File]::Exists($pending)) { throw }
+                } catch [IO.IOException] {
+                    throw "Cannot update $file. Close the running game and launch again. $($_.Exception.Message)"
+                }
+            }
+        }
+        if (![IO.File]::Exists($target)) { throw "Missing disc file: $file" }
     }
     $ra = Find-RetroArch
     $bios = Join-Path $disc 'bios_CD_J.bin'
@@ -122,10 +227,35 @@ try {
     if (![IO.File]::Exists($bios)) { throw 'Place your Japanese bios_CD_J.bin beside the CUE or in the RetroArch system directory.' }
     $userDir = Join-Path $env:LOCALAPPDATA 'GenghisKhanII-CD'
     $session = Join-Path $userDir 'mouse'
+    if ($env:GH2_TOUCH_SCREEN -eq '1') {
+        $session = Join-Path $userDir 'touch'
+        $overlay = Join-Path $disc 'touch-contact.cfg'
+        if (![IO.File]::Exists($overlay)) { throw 'Place touch-contact.cfg beside the CUE.' }
+        $profileText += [Environment]::NewLine + (@(
+            'input_driver = "dinput"'
+            'input_overlay_enable = "true"'
+            'input_overlay_hide_when_gamepad_connected = "false"'
+            'input_overlay_pointer_enable = "false"'
+            'input_overlay_auto_scale = "false"'
+            'input_overlay_scale_landscape = "1.0"'
+            ('input_overlay = "' + $overlay.Replace('\','/') + '"')
+        ) -join [Environment]::NewLine)
+    }
     $core = Get-GenesisCore (Get-RetroDirectory $ra 'libretro_directory' 'cores') $userDir
+    $driver = Get-RetroSetting $ra 'video_driver'
+    if (!$driver -or $driver -eq 'default') {
+        $driver = 'd3d11'
+        $profileText += [Environment]::NewLine + 'video_driver = "d3d11"'
+    }
+    $shader = Get-GameShader $ra $driver (Join-Path $userDir 'shaders')
+    $shaderArg = ''
+    if ($shader) {
+        $profileText += [Environment]::NewLine + 'video_shader_enable = "true"'
+        $shaderArg = ' --set-shader "' + $shader + '"'
+    }
     Set-MouseSystem -BiosPath $bios -SessionDir $session -Settings $profileText
     $config = Join-Path $session 'mouse.cfg'
-    $arguments = '--appendconfig "{0}" --device 1:513 --device 2:262 -L "{1}" "{2}"' -f $config,$core,$cue
+    $arguments = '--appendconfig "{0}"{1} --device 1:513 --device 2:262 -L "{2}" "{3}"' -f $config,$shaderArg,$core,$cue
     Start-Process -FilePath (Join-Path $ra 'retroarch.exe') -WorkingDirectory $ra -ArgumentList $arguments -ErrorAction Stop
 } catch {
     [Console]::Error.WriteLine($_.Exception.Message)

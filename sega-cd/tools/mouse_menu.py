@@ -11,11 +11,12 @@ import mouse_opening
 import mouse_quantity
 import mouse_selectors
 import mouse_menu_wheel as wheel
+from android_touch import emit_gestures
 
 SMAIN = 0xc000
 # The initial program loads file $200..$7ff at $ff0000.
 IP_BASE = 0xff0000 - 0x200
-READER = 0x620
+READER = 0x5d4
 STATE = 0xff05e8  # zero-filled IP padding: buttons, wheel count, last packet.w
 SUB_BASE = 0xb080  # keep four entries of SMAIN's diagnostic command history
 EVENT = SUB_BASE   # press.l, press TTL.b, edge latch.b, new position.b, pad.b, position.w
@@ -28,13 +29,14 @@ HAREM_INPUT = 0x4f00  # space after the optional portrait loader in XXX.PRG
 INIT_INPUT = 0x17a40  # unused tail of INIT's last sector, below campaign data
 
 
-def boot_patches():
-    c = Code()
+def boot_patches(shared_input=True):
+    reader_at = READER if shared_input else 0x620
+    c = mouse_movement.ShortCode(wide=('absent', 'restore')) if shared_input else Code()
     c.emit('21f8fe20fde8')              # replay the BIOS pad mailbox copy
     c.emit('41f900a10005')              # port 2 data, control at +6
     c.emit('43f9'+f'{STATE:08x}')
     c.emit('10100200001f'); c.branch('66', 'absent')  # idle board ID
-    mouse_quantity.sample_wheel(c)
+    mouse_quantity.sample_wheel(c, shared_input)
     c.emit('1a2800061c10')              # retain previous direction/output bits
     c.emit('117c0060000610bc006010bc0040')
     c.emit('1610460302030007')          # active-high pen, menu and do buttons
@@ -46,6 +48,8 @@ def boot_patches():
                                  ('740014100202000fe94a','8401')]: # Y in D2
         c.emit('10bc0000'+read_high)
         c.emit('10bc004012100201000f'+merge_low)
+    if shared_input:
+        emit_gestures(c)
     c.emit('4278fdea')                  # board bits never act as a second pad
     c.emit('181112834604c803')           # new presses = held & ~previous
     c.emit('08030001'); c.branch('67', 'click')
@@ -67,12 +71,14 @@ def boot_patches():
     c.label('restore')
     c.emit('1086114500064e75')
     c.label('absent')
+    if shared_input:
+        c.emit('42290004')              # discard a gesture on disconnect
     c.emit('42114e75')
     reader = c.finish()
-    assert READER+len(reader) <= STATE-IP_BASE
+    assert reader_at+len(reader) <= STATE-IP_BASE, len(reader)
     return [(0x470, bytes.fromhex('21f8fe20fde8'),
-             bytes.fromhex('4eb9'+f'{IP_BASE+READER:08x}')),
-            (READER, bytes(len(reader)), reader)]
+             bytes.fromhex('4eb9'+f'{IP_BASE+reader_at:08x}')),
+            (reader_at, bytes(len(reader)), reader)]
 
 
 def sub_program(quick):
