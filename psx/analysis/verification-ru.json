@@ -1,0 +1,239 @@
+{
+  "source_sha1": "53138ce069e18d86e93a10449c3cf6b237636fde",
+  "target_sha1": "70f2b8d69f879c805f066034626488fec5d402ac",
+  "audio_sha1": "7c8508996d34d2a39fd75a8fab58e2c9b766b09b",
+  "bps_crc32": "29d74603",
+  "changed_sectors_verified": 6129,
+  "bps_exact_match": true,
+  "core": "Beetle PSX",
+  "bios": "SCPH-5500",
+  "bios_sha1": "b05def971d8ec59f346f2d9ac21fb742e3eb6917",
+  "game": "SLPS-01579",
+  "strings": 1388,
+  "name_fields": 1175,
+  "biography_frames_checked": 453,
+  "biography_frames_matched": 453,
+  "biography_nameplates_matched": 453,
+  "sega_cd_biographies": 428,
+  "exact_sega_cd_biographies": 1,
+  "ps1_variant_biographies": 3,
+  "traits_biographies": 22,
+  "max_biography_lines": 7,
+  "max_biography_line_chars": 22,
+  "names_verified": [
+    {
+      "source": "ﾃﾑｼﾞﾝ",
+      "culture": 0,
+      "mode": 41,
+      "expected": "Тэмудзин",
+      "actual": "Тэмудзин"
+    },
+    {
+      "source": "武田義経",
+      "culture": 3,
+      "mode": 41,
+      "expected": "Такэда ёсицунэ",
+      "actual": "Такэда ёсицунэ"
+    },
+    {
+      "source": "李世民",
+      "culture": 7,
+      "mode": 41,
+      "expected": "Лишиминь",
+      "actual": "Лишиминь"
+    },
+    {
+      "source": "ﾗｰｼﾞｬ",
+      "culture": 4,
+      "mode": 41,
+      "expected": "Раджа",
+      "actual": "Раджа"
+    },
+    {
+      "source": "瑠璃姫",
+      "culture": 3,
+      "mode": 15,
+      "expected": "Рури",
+      "actual": "Рури"
+    },
+    {
+      "source": "漢王朝",
+      "culture": 7,
+      "mode": 32,
+      "expected": "Хань династия",
+      "actual": "Хань династия"
+    },
+    {
+      "source": "\u001bKｱﾌﾞﾄﾞ\u001bH",
+      "culture": 5,
+      "mode": 41,
+      "expected": "Абд",
+      "actual": "Абд"
+    },
+    {
+      "source": "keyboard",
+      "expected": "Юлия",
+      "actual": "Юлия",
+      "encoded": "e2d0e888"
+    },
+    {
+      "source": "keyboard",
+      "expected": "Илья-Ёж",
+      "actual": "Илья-Ёж",
+      "encoded": "8647ef8c2dfabf"
+    },
+    {
+      "source": "keyboard",
+      "expected": "ШЩЪЫЬЭЮЯ",
+      "actual": "ШЩЪЫЬЭЮЯ",
+      "encoded": "9faae173e1fae2c4"
+    },
+    {
+      "source": "keyboard",
+      "expected": "Фёдор",
+      "actual": "Фёдор",
+      "encoded": "9e86e4e7fc70"
+    },
+    {
+      "source": "keyboard",
+      "expected": "Яя",
+      "actual": "Яя",
+      "encoded": "e369"
+    },
+    {
+      "source": "keyboard",
+      "expected": "Инок А",
+      "actual": "Инок А",
+      "encoded": "8649ea8720fc40"
+    }
+  ],
+  "movie_frames": {
+    "STR/OP_MOVIE.STR": 179,
+    "STR/ED_MOVIE.STR": 34,
+    "STR/PSLOGO.STR": 79
+  },
+  "voices": {
+    "checked": 78,
+    "minimum_snr_db": 28.73,
+    "minimum_correlation": 0.999331,
+    "original_sound_retained": true
+  },
+  "audio_playback": {
+    "compared_masters": 78,
+    "captures": {
+      "ordo-greeting.wav": {
+        "track": 5,
+        "score": 0.5733,
+        "start_seconds": 13.608
+      },
+      "ordo-answer.wav": {
+        "track": 62,
+        "score": 0.50059,
+        "start_seconds": 0.669
+      },
+      "track-24.wav": {
+        "track": 24,
+        "score": 0.50673,
+        "start_seconds": 0.378
+      },
+      "track-27.wav": {
+        "track": 27,
+        "score": 0.56936,
+        "start_seconds": 0.717
+      },
+      "track-34.wav": {
+        "track": 34,
+        "score": 0.55578,
+        "start_seconds": 0.425
+      },
+      "track-69.wav": {
+        "track": 69,
+        "score": 0.64075,
+        "start_seconds": 0.465
+      }
+    }
+  },
+  "gameplay": {
+    "starts": {
+      "1": 1184,
+      "2": 1180,
+      "3": 1206,
+      "4": 1271,
+      "5": 1185
+    },
+    "windows": {
+      "portraits": [
+        "Хубилай-хан",
+        "Всеволод III"
+      ],
+      "province": 24,
+      "menu_label": "Сценарий",
+      "changed_pixels_outside_plaques": 0,
+      "rus_playable_in_test": true
+    },
+    "victory": {
+      "modified_test_province_owners": 33,
+      "retail_ending_code": 5
+    },
+    "trade": {
+      "merchant_availability_set_in_test": true,
+      "price_questions_checked": [
+        "sell",
+        "buy"
+      ]
+    }
+  },
+  "portrait_dialogue": {
+    "layouts": 4832,
+    "more_than_one_page": 398,
+    "maximum_lines": 11,
+    "widths": [
+      13,
+      20,
+      23,
+      24
+    ]
+  },
+  "province_hud": {
+    "province_layouts": 3127,
+    "max_cells": 26,
+    "shortened_countries": 506,
+    "year_forms": 768
+  },
+  "save_compatibility": {
+    "bios_titles": 280,
+    "lookup_cases": 2040,
+    "historical_spellings": 510,
+    "converted_name_fields": 83,
+    "untouched_name_fields": 118,
+    "roundtrip_fields": 201,
+    "original_card_title": "蒼き狼と白き牝鹿 元朝秘史 データ1(シナリオ1 1184年春)",
+    "converted_card_title": "Чингисхан II 1/1, 1184, весна",
+    "original_card_unchanged_on_load": true
+  },
+  "card_title": "Чингисхан II 1/1, 1184, весна",
+  "composed_phrases": {
+    "merchants": [
+      "Уйгурский купец",
+      "Китайский купец",
+      "Мусульманский купец",
+      "Венецианский купец"
+    ],
+    "foreign_orders": [
+      "Начать поход за границу?",
+      "Перебросить войска за границу?",
+      "Отправить груз за границу?"
+    ]
+  },
+  "unit_and_resource_labels": {
+    "recruitment": 16,
+    "mercenaries": 16,
+    "unit_cards": 16,
+    "market_goods": 12,
+    "tactical_table_matches": 16,
+    "tactical_drawn": 16,
+    "pixel_matched_labels": 203
+  },
+  "uninstalled_mapped_strings": 0,
+  "bps_sha256": "3a5254b5e4e0848a998616de70a9c574674ac99ef3e5d65c1559f73050aa9f07"
+}

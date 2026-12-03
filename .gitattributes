@@ -6,3 +6,4 @@
 sega-cd/dub/play-with-mouse.cmd -text whitespace=trailing-space,space-before-tab,cr-at-eol
 sega-cd/dub/play-with-touch.cmd -text whitespace=trailing-space,space-before-tab,cr-at-eol
 *.ips binary
+*.bps binary
