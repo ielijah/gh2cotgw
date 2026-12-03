@@ -1,9 +1,9 @@
 {
   "source_sha1": "53138ce069e18d86e93a10449c3cf6b237636fde",
-  "target_sha1": "70f2b8d69f879c805f066034626488fec5d402ac",
+  "target_sha1": "debf9be3a79e735bac98c9451db4cf824eaeb937",
   "audio_sha1": "7c8508996d34d2a39fd75a8fab58e2c9b766b09b",
-  "bps_crc32": "29d74603",
-  "changed_sectors_verified": 6129,
+  "bps_crc32": "db41ccda",
+  "changed_sectors_verified": 6133,
   "bps_exact_match": true,
   "core": "Beetle PSX",
   "bios": "SCPH-5500",
@@ -184,15 +184,16 @@
     }
   },
   "portrait_dialogue": {
-    "layouts": 4832,
-    "more_than_one_page": 398,
+    "layouts": 4836,
+    "more_than_one_page": 400,
     "maximum_lines": 11,
     "widths": [
       13,
       20,
       23,
       24
-    ]
+    ],
+    "vertical_menus": 9
   },
   "province_hud": {
     "province_layouts": 3127,
@@ -235,5 +236,5 @@
     "pixel_matched_labels": 203
   },
   "uninstalled_mapped_strings": 0,
-  "bps_sha256": "3a5254b5e4e0848a998616de70a9c574674ac99ef3e5d65c1559f73050aa9f07"
+  "bps_sha256": "464ecbadcb8cfceb7e505cbe7a7982e30d391ea667a5fb929f6225abe63421aa"
 }

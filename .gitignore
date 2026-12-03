@@ -1,4 +1,5 @@
 /.runtime/
+/hack/
 **/__pycache__/
 /mega-drive/rom/
 /mega-drive/build/
