@@ -6,7 +6,10 @@ from apply_buttons import apply as apply_buttons
 
 ROOT = Path(__file__).resolve().parents[1]
 PROJECT = ROOT.parent
-OUT = ROOT/'build'
+from build_edition import modules, output_dir, read_edition
+edition = read_edition()
+cards, options = modules(edition)
+OUT = output_dir(edition)
 OUT.mkdir(exist_ok=True)
 inventory = json.loads((ROOT/'analysis/disc-inventory.json').read_text('utf8'))
 source = (ROOT/'disc'/inventory['image']).read_bytes()
@@ -108,7 +111,7 @@ from battle_text import TEXTS as BATTLE_TEXTS, apply as apply_battle_text
 from dialogue_layout import TEXTS as DIALOGUE_LAYOUT_TEXTS
 pairs = []
 from women_traits import texts as women_trait_texts, apply as apply_women_traits
-from harem_options import TEXTS as HAREM_OPTIONS_TEXTS, apply as apply_harem_options
+HAREM_OPTIONS_TEXTS = options.TEXTS if options else []
 from recruitment_text import TEXTS as RECRUITMENT_TEXTS, apply as apply_recruitment_text
 from save_summary import TEXTS as SAVE_SUMMARY_TEXTS, apply as apply_save_summary
 from children_limit import TEXTS as CHILDREN_TEXTS, apply as apply_children_limit
@@ -148,7 +151,7 @@ for text in catalogue_texts():
             assert all(ch in letter_rows for ch in value), value
             pairs.append(value)
 from text_compositor import install
-compositor, pair_codes = install(main, codes, unused, pairs, letter_rows, prompt['ru'], relocated)
+compositor, pair_codes = install(main, codes, unused, pairs, letter_rows, prompt['ru'], relocated, options)
 from battle_overlay import prepare as prepare_battle_overlay, apply as apply_battle_overlay
 battle_overlay = prepare_battle_overlay(compositor)
 replaced = []
@@ -269,12 +272,14 @@ scenario_courts=apply_scenario_courts(image,source,files,women_traits,compositor
     encode=encode_text, catalogue=catalog_index, biography_bank=biography_bank)
 apply_battle_overlay(image,source,files,compositor,battle_overlay)
 
-apply_harem_options(image,source,files,compositor['harem_options'])
+if options:
+    options.apply(image,source,files,compositor['harem_options'])
 from map_labels import apply as apply_map_labels
 apply_map_labels(image,source,files,compositor['map_labels'])
-from harem_cards import apply as apply_harem_success
-harem_success=apply_harem_success(image,source,files,resized_files={
+harem_success=cards.apply(image,source,files,resized_files={
     battle_overlay['file']:battle_overlay['size'],'INIT.PRG;1':compositor['selection_layout']['init_size'],**mouse_sizes})
+if edition == 'boosty':
+    cards.check_release(harem_success)
 
 # A full set of streamed scenes can grow past the 24-bit IPS address space.
 wide_patch = len(image) > 1 << 24
@@ -300,7 +305,7 @@ assert replayed==image
 stem='genchou-hishi-ru-experimental'
 (OUT/(stem+'.iso')).write_bytes(image)
 (OUT/(stem+('.ips32' if wide_patch else '.ips'))).write_bytes(patch)
-report=dict(scenario_courts=scenario_courts,battle_overlay=battle_overlay,harem_success=harem_success,version='0.0.5-experimental', source_sha256=inventory['sha256'],
+report=dict(edition=edition,scenario_courts=scenario_courts,battle_overlay=battle_overlay,harem_success=harem_success,version='0.0.5-experimental', source_sha256=inventory['sha256'],
             iso_sha256=hashlib.sha256(image).hexdigest(), ips_sha256=hashlib.sha256(patch).hexdigest(),
             iso_size=len(image), audio_tracks_modified=0, applied=applied, glyph_replacements=replaced,
             translated_field_count=len(applied)+len(relocated),
@@ -315,10 +320,10 @@ print(f'PASS: IPS replay, expanded ISO {len(source)} -> {len(image)}, {len(appli
 from package_disc import package, sync_dub_image
 build_packages = os.getenv('GH2_SKIP_PACKAGES') != '1'
 if build_packages:
-    package('japanese-audio')
-if build_packages and all((OUT/f'audio-ru/track{n:02}-ru.wav').is_file() for n in range(2,80)):
-    package('dub')
-else:
+    package('japanese-audio', OUT)
+if build_packages and all((ROOT/f'build/audio-ru/track{n:02}-ru.wav').is_file() for n in (*range(2,80),90)):
+    package('dub', OUT)
+elif edition == 'classic':
     sync_dub_image(OUT/(stem+'.iso'), report['iso_sha256'])
 if build_packages:
     for old_name in ('genchou-hishi-ru-experimental.cue','genchou-hishi-ru-dub.cue'):

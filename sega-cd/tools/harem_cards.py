@@ -7,6 +7,7 @@ from pathlib import Path
 import json,struct,hashlib
 from harem_success_europe import read_png,directory,ROOT,RESOURCE,SLOT,HOOK,HELPER,LOAD
 from text_compositor import Code
+from classic_disc import check_extent
 OPTION=0x7fd58
 MASK=0x40
 
@@ -65,13 +66,6 @@ def code():
  struct.pack_into('>I',raw,pointer,LOAD+HELPER+c.labels['filename'])
  assert HELPER+len(raw)<=0x5000
  return bytes(raw)
-
-def check_extent(source,files,name,size):
- item=files[name];start=item['lba']*2048
- next_lba=min((f['lba'] for f in files.values() if f['lba']>item['lba']),default=len(source)//2048)
- end=start+((size+2047)//2048)*2048
- assert item['size']<=size and end<=next_lba*2048
- assert not any(source[start+item['size']:end])
 
 def apply(image,source,files,resized_files=None):
  resized_files=resized_files or {}

@@ -1,0 +1,98 @@
+{
+  "track": 90,
+  "voice": "Государь",
+  "provider": "ElevenLabs",
+  "source_sha256": "94ca0ab90dd9bbd93d4bfaad234e140d49a8af1dd477d48db2a4a49bc8591fbd",
+  "sha256": "e647b04e3bdb7aaf90873f77dca2b1d94d204ef4659355a839bce0666e966722",
+  "frames": 13940304,
+  "sample_rate": 44100,
+  "modified_seconds": [
+    13.5,
+    96
+  ],
+  "peak": 0.5775604248046875,
+  "cues": [
+    {
+      "part": 1,
+      "source_start": 0,
+      "source_end": 3.5,
+      "start": 14.58,
+      "end": 18.823514739229026,
+      "speed": 0.82
+    },
+    {
+      "part": 1,
+      "source_start": 3.5,
+      "source_end": 5.9,
+      "start": 21.3,
+      "end": 24.216190476190476,
+      "speed": 0.82
+    },
+    {
+      "part": 1,
+      "source_start": 5.9,
+      "source_end": null,
+      "start": 26.1,
+      "end": 31.319433106575964,
+      "speed": 0.82
+    },
+    {
+      "part": 2,
+      "source_start": 0,
+      "source_end": 1.6,
+      "start": 34.0,
+      "end": 35.93884353741497,
+      "speed": 0.82
+    },
+    {
+      "part": 2,
+      "source_start": 1.6,
+      "source_end": 7.7,
+      "start": 37.0,
+      "end": 44.42310657596372,
+      "speed": 0.82
+    },
+    {
+      "part": 2,
+      "source_start": 7.7,
+      "source_end": 12.7,
+      "start": 47.0,
+      "end": 53.081814058956915,
+      "speed": 0.82
+    },
+    {
+      "part": 2,
+      "source_start": 12.7,
+      "source_end": 15.05,
+      "start": 54.0,
+      "end": 56.85351473922903,
+      "speed": 0.82
+    },
+    {
+      "part": 2,
+      "source_start": 15.05,
+      "source_end": 19.25,
+      "start": 58.0,
+      "end": 63.11616780045352,
+      "speed": 0.82
+    },
+    {
+      "part": 2,
+      "source_start": 19.25,
+      "source_end": null,
+      "start": 66.0,
+      "end": 73.57766439909297,
+      "speed": 0.82
+    },
+    {
+      "part": 3,
+      "source_start": 0,
+      "source_end": null,
+      "start": 87.9,
+      "end": 93.71866213151928,
+      "speed": 0.9
+    }
+  ],
+  "music_separation": "Demucs htdemucs",
+  "limitations": "Source separation may leave audible artifacts; preview for listening review."
+}

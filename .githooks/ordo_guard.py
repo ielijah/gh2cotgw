@@ -3,6 +3,7 @@ import base64
 import fnmatch
 import hashlib
 import io
+import json
 from pathlib import Path
 import re
 import subprocess
@@ -68,10 +69,37 @@ def blob_id(data):
     return hashlib.sha1(b'blob ' + str(len(data)).encode() + b'\0' + data).hexdigest()
 
 
+def check_public_patch(data):
+    """The public IPS may only edit the original track, outside its eleven art slots."""
+    inventory = json.loads((HOOKS.parent/'sega-cd/analysis/disc-inventory.json').read_text('utf8'))
+    graphics = next(f for f in inventory['files'] if f['path'] == 'GH2GRP.DAT;1')
+    first = (graphics['lba'] + 0x16b) * 2048
+    last = first + 11 * 8192
+    pos = 5
+    if not data.startswith(b'PATCH'):
+        raise ValueError('public data track requires a classic IPS')
+    while data[pos:pos+3] != b'EOF':
+        if pos + 5 > len(data):
+            raise ValueError('incomplete public IPS record')
+        offset = int.from_bytes(data[pos:pos+3], 'big')
+        size = int.from_bytes(data[pos+3:pos+5], 'big')
+        pos += 5
+        if size:
+            pos += size
+        else:
+            size = int.from_bytes(data[pos:pos+2], 'big')
+            pos += 3
+        if not size or pos > len(data) or offset + size > inventory['size'] or (offset < last and offset + size > first):
+            raise ValueError('public IPS contains an invalid or protected data range')
+    if pos + 3 != len(data):
+        raise ValueError('public IPS contains trailing data')
+
+
 class Inspector:
     def __init__(self):
         self.denied = set((HOOKS / 'ordo-media-ids.txt').read_text('ascii').split())
         self.scanned = set()
+        self.public_patches = set()
 
     def payload(self, data, depth=0):
         if blob_id(data) in self.denied:
@@ -107,6 +135,9 @@ class Inspector:
         for path, oid in rows:
             if private_path(path) or oid in self.denied:
                 raise ValueError(f'private Ordo media: {path}')
+            if path.lower() == 'sega-cd/patches/genghis-khan-ii-ru-public.ips' and oid not in self.public_patches:
+                check_public_patch(git('cat-file', 'blob', oid))
+                self.public_patches.add(oid)
             if not inspect_content or oid in self.scanned:
                 continue
             self.scanned.add(oid)
@@ -114,7 +145,8 @@ class Inspector:
                 continue
             if int(git('cat-file', '-s', oid)) > LIMIT:
                 raise ValueError(f'object exceeds inspection limit: {path}')
-            reason = self.payload(git('cat-file', 'blob', oid))
+            data = git('cat-file', 'blob', oid)
+            reason = self.payload(data)
             if reason:
                 raise ValueError(f'{reason}: {path}')
 

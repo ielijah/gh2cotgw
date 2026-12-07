@@ -5,10 +5,15 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from koei_decode import decode
 ROOT=Path(__file__).resolve().parents[1]
+from build_edition import modules, output_dir, read_edition
+edition = read_edition()
+cards, options = modules(edition)
+out = output_dir(edition)
 inventory=json.loads((ROOT/'analysis/disc-inventory.json').read_text('utf8'))
-manifest=json.loads((ROOT/'build/manifest.json').read_text('utf8'))
+manifest=json.loads((out/'manifest.json').read_text('utf8'))
+assert manifest['edition'] == edition
 source=(ROOT/'disc'/inventory['image']).read_bytes()
-image=(ROOT/'build/genchou-hishi-ru-experimental.iso').read_bytes()
+image=(out/'genchou-hishi-ru-experimental.iso').read_bytes()
 assert hashlib.sha256(source).hexdigest()==inventory['sha256']==manifest['source_sha256']
 assert hashlib.sha256(image).hexdigest()==manifest['iso_sha256']
 assert len(source)==inventory['size'] and len(image)==manifest['harem_success']['expanded_size']
@@ -67,7 +72,7 @@ from music_titles import patches as music_patches
 from chronicle_tables import patches as chronicle_patches
 from battle_text import patches as battle_patches
 from map_labels import patches as map_label_patches
-from harem_options import patches as harem_option_patches
+option_patches = options.patches(compositor['harem_options']) if options else []
 from dialogue_layout import patches as dialogue_layout_patches
 from tactical_input import patches as tactical_input_patches
 from attack_speed import patches as attack_speed_patches
@@ -90,7 +95,7 @@ for file,off,old,new in world_transition_patches()+tactical_input_patches(compos
     assert source[a:a+len(bytes.fromhex(old))]==bytes.fromhex(old)
     assert image[a:a+len(bytes.fromhex(new))]==bytes.fromhex(new)
     allowed[a:a+len(bytes.fromhex(new))]=b'\1'*len(bytes.fromhex(new))
-for file,off,old,new in dialogue_layout_patches(compositor['dialogue_layout'])+map_label_patches(compositor['map_labels'])+harem_option_patches(compositor['harem_options'])+battle_patches(compositor['battle_text'])+chronicle_patches(compositor['chronicle_tables'])+music_patches(compositor['music_titles'])+catalog_list_patches(compositor['catalog_list']):
+for file,off,old,new in dialogue_layout_patches(compositor['dialogue_layout'])+map_label_patches(compositor['map_labels'])+option_patches+battle_patches(compositor['battle_text'])+chronicle_patches(compositor['chronicle_tables'])+music_patches(compositor['music_titles'])+catalog_list_patches(compositor['catalog_list']):
     a=next(f['lba']*2048 for f in inventory['files'] if f['path']==file)+off
     before=bytes.fromhex(old);after=bytes.fromhex(new)
     assert source[a:a+len(before)]==before and image[a:a+len(after)]==after
@@ -461,8 +466,7 @@ for entry in manifest['applied']:
     if entry['ja'].endswith('\x1bW'): expected+=b'\x1bW'
     assert image[offset:offset+entry['translated_bytes']]==expected,entry
 
-from harem_cards import verify as verify_harem_success
-verify_harem_success(source,image,{f['path']:f for f in inventory['files']},manifest['harem_success'])
+cards.verify(source,image,{f['path']:f for f in inventory['files']},manifest['harem_success'])
 for off,length in manifest['harem_success']['ranges']:
     allowed[off:off+length]=b'\1'*length
 assert all(old==new or permit for old,new,permit in zip(source,image,allowed))
@@ -550,7 +554,7 @@ for n,code in enumerate(codes):
 for ch,address in zip(compositor['alphabet'],compositor['character_addresses']):
     if ch in rows: assert image[base+address:base+address+16]==rows[ch],ch
 from test_text_compositor import check
-check(ROOT,source,image,base,manifest)
+check(ROOT,source,image,base,manifest, out if edition == 'boosty' else ROOT/'analysis')
 for track in inventory['tracks']:
     path=ROOT/'disc'/track['name']
     with path.open('rb') as stream:
@@ -579,7 +583,7 @@ print(f'PASS: {checked_names} starting officer and child names across all five s
 
 import re
 for mode in ('japanese-audio','dub'):
-    folder=ROOT/'build'/('playable-'+mode)
+    folder=out/('playable-'+mode)
     if not folder.exists(): continue
     records=json.loads((folder/'tracks.json').read_text('utf8'))
     cue=(folder/'game.cue').read_text('ascii')

@@ -1,4 +1,4 @@
-"""Save-list palette coverage and portrait-button surround on the built CUE."""
+"""Save-list palette coverage and native menu cleanup on the built CUE."""
 from pathlib import Path
 import json,struct,sys
 import numpy as np
@@ -8,8 +8,6 @@ sys.path.insert(0,str(R.parent/'mega-drive/tools'))
 sys.path.insert(0,str(R/'tools'))
 from find_title import read_png
 from emulate import png
-from koei_decode import decode
-from harem_options import portrait_icon
 
 F=Path(__file__).resolve().parent/'final'
 assert (F/'cold-hash.txt').read_text()==qa.m['iso_sha256'], 'Run check.py on this build first'
@@ -18,18 +16,7 @@ def run(tag,state,frames=200,**kw):
  return qa.run(tag,state,frames,cart_size='128k',**kw)
 def pixels(path):
  w,h,b=read_png(path);return np.frombuffer(b,np.uint8).reshape(h,w,3)
-def tile_pixels(raw):
- return np.array([[(raw[(y//8*4+x//8)*32+y%8*4+x%8//2]>>(4 if x%2==0 else 0))&15 for x in range(32)] for y in range(16)])
-
-# The native heart button supplies the reference frame and inset palette.
-v=json.loads((R/'analysis/disc-inventory.json').read_text('utf8'))
-source=(R/'disc'/v['image']).read_bytes();f=next(f for f in v['files'] if f['path']=='GH2GRP.DAT;1')
-bank=source[f['lba']*2048:][:f['size']]
-pointer=struct.unpack_from('>I',bank,0x939c+0x60*4)[0]
-native=tile_pixels(decode(bank[pointer-0xb2800:])[0]);custom=tile_pixels(portrait_icon())
-surround=np.ones((16,32),dtype=bool);surround[3:13,8:25]=False
-assert np.array_equal(native[surround],custom[surround])
-run('menu-last',F/'menu.state',650,inputs=[[30+i*65,33+i*65,5] for i in range(7)])
+run('menu-last',F/'menu.state',650,inputs=[[30+i*65,33+i*65,5] for i in range(6)])
 run('menu-last-cancel',O/'menu-last.state',inputs=[[30,40,0]])
 assert np.array_equal(pixels(O/'menu-last-cancel.png')[168:184,200:232],pixels(F/'menu-cancel.png')[168:184,200:232])
 
@@ -94,7 +81,7 @@ views=[F/'menu.png',O/'menu-last.png',F/'saved-list.png',F/'overwritten-list.png
 sheet=np.concatenate([np.concatenate([pixels(p) for p in views[i:i+4]],axis=1) for i in range(0,8,4)],axis=0)
 png(O/'review.png',1024,448,sheet.tobytes())
 (O/'report.json').write_text(json.dumps(dict(iso_sha256=qa.m['iso_sha256'],checks=checks,
- icon='Native heart-button surround and dark inset match exactly; selected icon closes cleanly',
+ icon='Last native menu item closes cleanly',
  slot_layout='Season first, capitalized, single space before year; unpadded number; 14 green columns',
  scope='Real CUE and saved BRAM record; filename aliases in isolated QA state for all fifteen slots; original files untouched'),ensure_ascii=False,indent=2)+'\n',encoding='utf8')
-print('PASS: all fifteen complete selected rows, both pages, palette restoration, icon border and close')
+print('PASS: all fifteen complete selected rows, both pages, palette restoration, native menu close')

@@ -26,9 +26,9 @@ def run(tag,source='cold',frames=300,**kw):
 run('cold',None,38000,inputs=json.loads((qa.R/'analysis/qa-bugs/cold-route.json').read_text()))
 (O/'cold-hash.txt').write_text(qa.m['iso_sha256'])
 flags=mem('cold',0x7fd58,2)
-for tag,fn,mask,title in [('other',0x31dd8,8,'Чужие бои'),('legion',0x31dec,16,'Битвы легионов'),('ordo',0x31e00,32,'Ордо'),('cards',0xc000+qa.m['text_compositor']['harem_options']['handler'],64,'Новые карточки')]:
+for tag,fn,mask,title in [('other',0x31dd8,8,'Чужие бои'),('legion',0x31dec,16,'Битвы легионов'),('ordo',0x31e00,32,'Ордо')]:
  for enabled in (False,True):
-  bit=not enabled if tag=='cards' else enabled;value=(flags[0]&~mask)|(mask if bit else 0)
+  value=(flags[0]&~mask)|(mask if enabled else 0)
   name=tag+('-on' if enabled else '-off')
   run(name,code=qa.call(fn)+qa.waitloop,extra=[(0x7fd58,bytes([value,flags[1]]))])
   assert text(name).split('\n')[0].rstrip()==title+(': Вкл' if enabled else ': Выкл'),text(name)
@@ -73,8 +73,8 @@ assert mem('readback',0x7a002,16)==mem('cold',0x7e002,16)
 # Compare gameplay bytes, excluding the intended save bookkeeping field.
 assert mem('saved-list',0x7e000,0x1d5c)==mem('save-finished',0x7e000,0x1d5c)
 assert mem('load-list',0x7e000,0x1d5c)==mem('save-finished',0x7e000,0x1d5c)
-views=['menu','other-off','legion-on','ordo-on','cards-on','speed-0','speed-1','speed-2','speed-3','saved-list','caption','overwritten-list']
+views=['menu','other-off','legion-on','ordo-on','menu-cancel','speed-0','speed-1','speed-2','speed-3','saved-list','caption','overwritten-list']
 sheet=np.concatenate([np.concatenate([pixels(t) for t in views[i:i+4]],axis=1) for i in range(0,12,4)],axis=0)
 png(O/'review.png',1024,672,sheet.tobytes())
-(O/'report.json').write_text(json.dumps(dict(iso_sha256=qa.m['iso_sha256'],checks=['8 composed settings and exact word spacing','menu icon removed and restored','4 current speeds, long-to-short replacement and confirmation','save and load slot lists, including writable empty slots','native save, overwrite and BRAM readback','saved date independent of live date','live campaign unchanged by list browsing'],scope='Production CUE in Genesis Plus GX; native UI entry calls injected in isolated states; backup cart created for the test'),ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+(O/'report.json').write_text(json.dumps(dict(iso_sha256=qa.m['iso_sha256'],checks=['native settings and exact word spacing','menu icon removed and restored','4 current speeds, long-to-short replacement and confirmation','save and load slot lists, including writable empty slots','native save, overwrite and BRAM readback','saved date independent of live date','live campaign unchanged by list browsing'],scope='Production CUE in Genesis Plus GX; native UI entry calls injected in isolated states; backup cart created for the test'),ensure_ascii=False,indent=2)+'\n',encoding='utf8')
 print('PASS: native settings, icon lifecycle, speed selection and BRAM save/read/overwrite screenshots')

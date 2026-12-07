@@ -2,6 +2,16 @@
 from pathlib import Path
 import json,struct,sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
+from build_edition import ROOT
+manifest = json.loads((ROOT/'build/manifest.json').read_text('utf8'))
+if manifest.get('edition') == 'classic':
+ from classic_disc import verify
+ inventory = json.loads((ROOT/'analysis/disc-inventory.json').read_text('utf8'))
+ source = (ROOT/'disc'/inventory['image']).read_bytes()
+ disc = (ROOT/'build/genchou-hishi-ru-experimental.iso').read_bytes()
+ assert manifest['text_compositor']['harem_options'] is None
+ verify(source, disc, {f['path']: f for f in inventory['files']}, manifest['harem_success'])
+ sys.exit(0)
 from unicorn import Uc,UC_ARCH_M68K,UC_MODE_BIG_ENDIAN,UC_HOOK_CODE
 from unicorn.m68k_const import *
 from harem_cards import code,groups,LOAD,HELPER,ROOT

@@ -45,7 +45,7 @@ class Code:
         return bytes(self.data)
 
 
-def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=()):
+def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=(), options=None):
     assert len(pairs) <= MAX_PAIRS
     # The chosen codes belong to the native two-byte path, but no original
     # font entry uses the private F0..FC range.
@@ -89,8 +89,7 @@ def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=()):
     music_titles=allocate_music(reserve,put)
     from catalog_list import allocate as allocate_catalog_list
     catalog_list=allocate_catalog_list(reserve,put,Code)
-    from harem_options import allocate as allocate_harem_options
-    harem_options=allocate_harem_options(reserve,put,{p:pair_code(i) for i,p in enumerate(pairs)},Code)
+    harem_options = options.allocate(reserve,put,{p:pair_code(i) for i,p in enumerate(pairs)},Code) if options else None
     from map_labels import allocate as allocate_map_labels
     map_labels=allocate_map_labels(reserve,put,Code)
     from dialogue_layout import allocate as allocate_dialogue_layout, NAME_COLUMNS

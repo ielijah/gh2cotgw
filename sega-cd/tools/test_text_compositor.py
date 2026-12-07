@@ -5,7 +5,7 @@ import struct
 import capstone
 
 
-def check(root, source, image, base, manifest):
+def check(root, source, image, base, manifest, report_dir=None):
     c = manifest['text_compositor']
     main = image[base:]
     font = 0x37490
@@ -129,8 +129,9 @@ def check(root, source, image, base, manifest):
             assert instructions[-2].mnemonic=='move.l' and instructions[-2].op_str=='d0, -(a7)'
             assert 'cmpi.w #$'+format(c['pair_count'],'x')+', d0' in [x.mnemonic+' '+x.op_str for x in instructions]
         lines.extend(f'{x.address:06X}: {x.bytes.hex():<22} {x.mnemonic} {x.op_str}' for x in instructions)
-    (root/'analysis/text-compositor.asm').write_text('\n'.join(lines)+'\n',encoding='utf8')
-    (root/'analysis/text-compositor-check.json').write_text(json.dumps(dict(
+    report_dir = report_dir or root/'analysis'
+    (report_dir/'text-compositor.asm').write_text('\n'.join(lines)+'\n',encoding='utf8')
+    (report_dir/'text-compositor-check.json').write_text(json.dumps(dict(
         pairs=c['pair_count'],capacity=c['capacity'],extra_stack_bytes=32,
         checks=['all code boundaries','paged dictionary','every composed bitmap','native width/copy paths',
                 'stack and saved registers','68000 disassembly and branch targets'],

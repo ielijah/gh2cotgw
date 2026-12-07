@@ -67,10 +67,10 @@ def sync_dub_image(source, digest):
     write_mouse_launcher(dub/'play-with-mouse.cmd')
     install_track(source, dub/'track01.iso', digest)
 
-def package(mode):
+def package(mode, build=ROOT/'build'):
     inventory=json.loads((ROOT/'analysis/disc-inventory.json').read_text('utf8'))
     source_cue=next((ROOT/'disc').glob('*.cue')).read_text('utf-8-sig')
-    output=ROOT/'build'/('playable-'+mode)
+    output=build/('playable-'+mode)
     output.mkdir(exist_ok=True)
     records=[]; number=0
     def replace(match):
@@ -78,7 +78,7 @@ def package(mode):
         number+=1
         original=ROOT/'disc'/match[1]
         source=original
-        if number==1 and mode!='original': source=ROOT/'build/genchou-hishi-ru-experimental.iso'
+        if number==1 and mode!='original': source=build/'genchou-hishi-ru-experimental.iso'
         if (2<=number<=79 or number==90) and mode=='dub': source=ROOT/f'build/audio-ru/track{number:02}-ru.wav'
         target=output/f'track{number:02}{source.suffix.lower()}'
         assert source.is_file(),source
@@ -104,6 +104,7 @@ def package(mode):
     (output/'tracks.json').write_text(json.dumps(records,indent=2)+'\n',encoding='utf8')
     if mode == 'dub':
         write_mouse_launcher(output/'play-with-mouse.cmd')
+    if mode == 'dub' and build == ROOT/'build':
         dub = ROOT/'dub'
         sync_dub_image(output/'track01.iso', records[0]['sha256'])
         audio_records = []
