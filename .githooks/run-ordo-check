@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+guard=$(dirname "$0")/ordo_guard.py
+root=$(git rev-parse --show-toplevel)
+for python in "$root/.runtime/python/python.exe" "$(dirname "$0")/../.runtime/python/python.exe" python3 python; do
+    if "$python" -c 'import sys; sys.exit(sys.version_info < (3, 9))' 2>/dev/null; then
+        exec "$python" "$guard" "$@"
+    fi
+done
+echo 'Git requires Python 3.9+ for the Ordo media check.' >&2
+exit 1

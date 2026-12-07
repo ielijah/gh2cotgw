@@ -24,10 +24,13 @@ def groups():
  return out
 
 def bank(source,files):
+ rows = entries()
+ if not any((ROOT / entry['file']).is_file() for entry in rows):
+  return b'', []
  off=files['XXX.PRG;1']['lba']*2048+0x4de8
  pal=[tuple(((v>>s)&14)*255//14 for s in (0,4,8)) for v in struct.unpack_from('>16H',source,off)]
  result=bytearray();records=[]
- for entry in entries():
+ for entry in rows:
   path=ROOT/entry['file'];rgb=read_png(path);assert set(rgb)<=set(pal),path
   px=[pal.index(v) for v in rgb];raw=bytearray()
   for ty in range(20):
@@ -89,12 +92,17 @@ def apply(image,source,files,resized_files=None):
  new[0]=len(new);new[32]=len(RESOURCE)
  new[2:10]=struct.pack('<I',lba)+struct.pack('>I',lba)
  new[10:18]=struct.pack('<I',len(cards))+struct.pack('>I',len(cards))
- rows.append(new);rows.sort(key=lambda r:bytes(r[33:33+r[32]]))
+ if cards:
+  rows.append(new);rows.sort(key=lambda r:bytes(r[33:33+r[32]]))
  root=b''.join(rows);assert len(root)<=2048
  image[20*2048:21*2048]=root+bytes(2048-len(root))
  pvd=16*2048;assert source[pvd:pvd+7]==b'\x01CD001\x01'
  image[pvd+80:pvd+88]=struct.pack('<I',len(image)//2048)+struct.pack('>I',len(image)//2048)
- base=files['XXX.PRG;1']['lba']*2048;helper=code()
+ base=files['XXX.PRG;1']['lba']*2048
+ if not cards:
+  return dict(resized_files=resized_files,resource=None,source_size=len(source),expanded_size=len(image),
+              size=0,cards=[],groups=[],ranges=[(20*2048,2048)])
+ helper=code()
  assert source[base+HOOK:base+HOOK+6]==bytes.fromhex('4eb900015706')
  assert not any(source[base+0x4e08:base+0x5000])
  assert not any(image[base+HELPER:base+HELPER+len(helper)])
@@ -106,7 +114,7 @@ def verify(source,image,files,report):
  cards,_=bank(source,files);assert len(image)==len(source)+len(cards)
  assert image[len(source):]==cards
  old={bytes(r[33:33+r[32]]):r for r in directory(source)};new={bytes(r[33:33+r[32]]):r for r in directory(image)}
- assert set(new)==set(old)|{RESOURCE}
+ assert set(new)==(set(old)|{RESOURCE} if cards else set(old))
  for name,r in old.items():
   expected=bytearray(r)
   if name.decode('ascii') in report.get('resized_files',{}):
@@ -115,6 +123,13 @@ def verify(source,image,files,report):
    expected[10:18]=struct.pack('<I',size)+struct.pack('>I',size)
   if name==b'XXX.PRG;1':expected[10:18]=struct.pack('<I',0x5000)+struct.pack('>I',0x5000)
   assert new[name]==expected,name
+ if not cards:
+  base=files['XXX.PRG;1']['lba']*2048
+  assert image[base+HOOK:base+HOOK+6]==source[base+HOOK:base+HOOK+6]
+  g=files['GH2GRP.DAT;1']['lba']*2048+0x16b*2048
+  assert image[g:g+11*SLOT]==source[g:g+11*SLOT]
+  print('PASS: native illustrations from the input disc, without an added Ordo bank')
+  return
  r=new[RESOURCE];assert int.from_bytes(r[2:6],'little')==int.from_bytes(r[6:10],'big')==len(source)//2048
  assert int.from_bytes(r[10:14],'little')==int.from_bytes(r[14:18],'big')==len(cards)
  pvd=16*2048;assert int.from_bytes(image[pvd+80:pvd+84],'little')==int.from_bytes(image[pvd+84:pvd+88],'big')==len(image)//2048
