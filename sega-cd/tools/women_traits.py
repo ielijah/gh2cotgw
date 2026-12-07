@@ -21,11 +21,15 @@ def apply(image,source,files,bank,order,encode):
     base=files['INIT.PRG;1']['lba']*2048
     pos=(bank['start']+bank['used']+1)&~1
     table=pos;pos+=84*4
-    pointers=[];records=[]
+    pointers=[];records=[];stored={}
     for text in texts():
-        raw=encode(text)+b'\0';pointers.append(0x66000+pos)
-        image[base+pos:base+pos+len(raw)]=raw
-        records.append(dict(offset=pos,length=len(raw),text=text));pos+=len(raw)
+        raw=encode(text)+b'\0'
+        if raw not in stored:
+            stored[raw]=pos
+            image[base+pos:base+pos+len(raw)]=raw
+            pos+=len(raw)
+        pointers.append(0x66000+stored[raw])
+        records.append(dict(offset=stored[raw],length=len(raw),text=text))
     for dest,old in enumerate(order):struct.pack_into('>I',image,base+table+dest*4,pointers[old])
     pos=(pos+1)&~1;helper=pos
     # Original biography call, followed by an independent glyph pool for traits.

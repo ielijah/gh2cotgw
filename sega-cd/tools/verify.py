@@ -136,6 +136,9 @@ for entry in compositor.get('relocated_texts',[]):
     elif entry.get('kind')=='xxx_dialogue':
         assert entry['file']=='XXX.PRG;1' and off in (0x443c,0x444a,0x4450,0x4456,0x445c)
         load=0x66000;low,high=(0xe8a,0xe8e) if off==0x443c else (0x47ea,0x47fa)
+    elif entry.get('kind')=='scenario_title':
+        assert entry['file']=='INIT.PRG;1'
+        load=0x66000;low,high=0x150ca,0x150de
     elif entry.get('kind')=='catalog_group':
         assert entry['file']=='INIT.PRG;1' and 0x14f78<=off<=0x14f8a
         load=0x66000;low,high=0x1774e,0x17776
@@ -158,7 +161,7 @@ for entry in compositor.get('relocated_texts',[]):
         assert 0x4f00<=off<0x522a
         load=0x66000;low,high=0x16cc2,0x16f22
     elif entry.get('kind') in ('interface_label','dialogue_fragment'):
-        assert entry['file']=='SMAIN.PRG;1' and (0x26f40<=off<0x2b100 or off in (0x4af4e,0x4c7d8,0x4ca46,0x4cd60,0x4d48c))
+        assert entry['file']=='SMAIN.PRG;1' and (0x26f40<=off<0x2b100 or off in (0x4af4e,0x4c7d8,0x4ca46,0x4cab2,0x4cd60,0x4d48c))
         load=0xc000;low,high=0x4b000,0x4da00
     elif entry.get('kind')=='season':
         assert entry['file']=='SMAIN.PRG;1' and off in (0x26522,0x26526,0x2652a,0x2652e)
@@ -175,7 +178,7 @@ for entry in compositor.get('relocated_texts',[]):
         # replaces them, while formatting and the other controls stay intact.
         assert stream_tokens(re.sub(r'\x1b[KH]','',entry['ja']))==stream_tokens(entry['ru'])
     encoder=encode_stream if entry.get('native_stream') else encode_prompt
-    if entry.get('join_next'):
+    if entry.get('join_next') or entry.get('kind')=='scenario_title':
         from text_encoding import encode_fragment
         encoder=encode_fragment
     encoded=encoder(entry['ru'],{k:bytes.fromhex(v) for k,v in manifest['paired_glyphs'].items()})+b'\0'
@@ -185,6 +188,8 @@ for entry in compositor.get('relocated_texts',[]):
         assert len(entry['ru'])<=30 and '\n' not in entry['ru']
     elif entry.get('kind') in ('dialogue_fragment','xxx_dialogue','battle_dialogue','init_dialogue'):
         assert len(entry['ru'].split('\n'))<=4 and all((len(x)+1)//2*2<=22 for x in entry['ru'].split('\n'))
+    elif entry.get('kind')=='scenario_title':
+        assert len(entry['ru'])<=15 and '\n' not in entry['ru']
     else: assert len(entry['ru'])<=10 and '\n' not in entry['ru']
     dest=entry['storage_offset']
     assert entry['storage_length']==len(encoded)
@@ -258,9 +263,13 @@ for off,raw in ending_ranges:
     allowed[start:start+len(raw)]=b'\1'*len(raw)
 print('PASS: Russian final caption in all five ending banks; native map, tile count and palette retained')
 opening=manifest['opening_text']
+from opening_text import CREDIT_MAP, CREDIT_LINES, canvas
 opening_base=next(f['lba']*2048 for f in inventory['files'] if f['path']=='G2GRPOE.DAT;1')
+bank_size=opening['credit_bank_tiles']*32
+assert tuple(opening['credit_lines'])==CREDIT_LINES
+assert 0x17e*32<=bank_size<=CREDIT_MAP-0x356
 opening_ranges={(0xf0,14*2*2),(0x128,24*3*2),(0x1b8,28*2*2),
-                (0x356,0x17e*32),(7*2048,28*22*2),(7*2048+0x354c,0x263*32)}
+                (0x356,bank_size),(CREDIT_MAP,18*9*2),(7*2048,28*22*2),(7*2048+0x354c,0x263*32)}
 assert {(e['offset'],e['length']) for e in opening['ranges']}==opening_ranges
 for entry in opening['ranges']:
     start=opening_base+entry['offset'];length=entry['length']
@@ -270,7 +279,14 @@ for entry in opening['ranges']:
     assert actual==(ROOT/entry['asset']).read_bytes()
     allowed[start:start+length]=b'\1'*length
 # Original card layout and bounds; verify paper survives outside the new ink.
-from opening_text import canvas
+main_base=next(f['lba']*2048 for f in inventory['files'] if f['path']=='SMAIN.PRG;1')
+for off,raw in [(0x15ab0,struct.pack('>H',bank_size//32)),(0x15aea,struct.pack('>I',0x90000+CREDIT_MAP)),(0x15af0,b'\0\x09')]:
+    assert image[main_base+off:main_base+off+len(raw)]==raw
+    allowed[main_base+off:main_base+off+len(raw)]=b'\1'*len(raw)
+start=opening_base+0x356
+legal=canvas(image,opening_base+CREDIT_MAP,18,9,image[start:start+bank_size],0x2c0)
+assert legal[:40]==canvas(source,opening_base+0x25a,18,5,source[start:start+0x17e*32],0x2c0)
+assert bytes(v for row in legal[40:] for v in row)==(ROOT/'assets/publisher-credit-pixels.bin').read_bytes()
 card_offset=opening_base+7*2048
 before=canvas(source,card_offset,28,22,source[card_offset+0x354c:card_offset+0x81ac],0x200)
 after=canvas(image,card_offset,28,22,image[card_offset+0x354c:card_offset+0x81ac],0x200)
@@ -283,10 +299,14 @@ for pos in range(0,0x356,2):
     if 0x2c0<=tile<0x43e:
         start=opening_base+0x356+(tile-0x2c0)*32
         assert source[start:start+32]==image[start:start+32]
-print('PASS: wider start-menu bounds, opening graphic ranges, parchment background and unchanged logo tiles')
+print('PASS: start-menu bounds, opening graphics, original KOEI notices, country and contact caption, parchment and logo tiles')
 buttons=manifest['buttons']
 graphic_file=next(f for f in inventory['files'] if f['path']==buttons['file'])
 graphic_base=graphic_file['lba']*2048
+from map_colors import patches as map_color_patches
+for offset, pixels in map_color_patches(source, graphic_base):
+    assert image[offset:offset+len(pixels)] == pixels
+    allowed[offset:offset+len(pixels)] = b'\1' * len(pixels)
 start=graphic_base+buttons['allowed_offset'];length=buttons['allowed_length']
 allowed[start:start+length]=b'\1'*length
 button_reference=json.loads((ROOT/'translation/buttons.json').read_text('utf8'))
@@ -344,7 +364,13 @@ for ptr,record in zip(original_bios,bank['records']):
 assert cursor<=0x14f1a and bank['free']==0x14f1a-cursor and bank['used']==cursor-0x522a
 traits=manifest['women_traits']
 assert cursor<=traits['table']<traits['helper']<traits['end']<=0x14f1a
-assert image[cat_base+traits['end']:cat_base+0x14f1a]==bytes(0x14f1a-traits['end'])
+court=manifest['scenario_courts']
+assert traits['end'] <= court['end'] <= 0x14f1a
+assert image[cat_base+court['end']:cat_base+0x14f1a]==bytes(0x14f1a-court['end'])
+for change in court['patches']:
+    start=cat_base+change['offset']; raw=bytes.fromhex(change['after'])
+    assert image[start:start+len(raw)]==raw
+    allowed[start:start+len(raw)]=bytes([1])*len(raw)
 from women_traits import texts as inheritance_texts
 assert len(traits['records'])==84
 for record,text in zip(traits['records'],inheritance_texts()):
@@ -361,7 +387,7 @@ assert image[cat_base+traits['helper']:cat_base+traits['end']]==bytes.fromhex(tr
 allowed[cat_base+0x522a:cat_base+0x14f1a]=b'\1'*(0x14f1a-0x522a)
 allowed[cat_base+0x16fba:cat_base+0x176ce]=b'\1'*(453*4)
 assert struct.unpack_from('>27I',image,cat_base+0x17662)==tuple(bio_pointers[426:])
-print(f'PASS: all 453 biographies repacked, {bank["free"]} bytes spare; children retain matching pointers')
+print(f'PASS: 453 original biographies, {len(court["profiles"])} added family cards; {bank["end"]-court["end"]} bytes free in INIT')
 for dest,old in enumerate(order):
     a=cat_base+CAT_REC+dest*20;b=cat_base+CAT_REC+old*20
     assert image[a+16:a+20]==source[b+16:b+20], 'Portrait and attributes changed'
@@ -392,6 +418,11 @@ for entry in manifest['applied']:
     length=(entry['translated_bytes'] if entry['file']=='INIT.PRG;1' and 0x522a<=int(entry['offset'],16)<0x14f1a else entry['original_bytes'])+1
     allowed[offset:offset+length]=b'\1'*length
     assert image[offset+entry['translated_bytes']]==0
+    if entry.get('kind')=='scenario_title':
+        from text_encoding import encode_fragment
+        expected=encode_fragment(entry['ru'],{k:bytes.fromhex(v) for k,v in manifest['paired_glyphs'].items()})
+        assert len(entry['ru'])<=15 and image[offset:offset+len(expected)+1]==expected+b'\0',entry
+        continue
     if entry.get('native_stream'):
         from text_encoding import encode_stream
         pattern=r'\x1b[CB][0-9A-F]|%[0-9]*[ds]'
@@ -442,7 +473,7 @@ rows={ch:font[n*16:(n+1)*16] for n,ch in enumerate(alphabet)}
 rows[' ']=bytes(16)
 # Independent explicit native indices, including all supported punctuation.
 for ch,index in {',':0xe8,'?':0xee,'!':0xe1,'.':0x06,':':0xe9,';':0xea,
-                 '(':0x01,')':0x02,'/':0x07,'-':0x05,'C':0x14,'I':0x1a,'V':0x27,'X':0x29,
+                 '(':0x01,')':0x02,'/':0x07,'-':0x05,'+':0x04,'C':0x14,'I':0x1a,'V':0x27,'X':0x29,
                  **{str(n):0x08+n for n in range(10)}}.items():
     rows[ch]=source[base+0x36490+index*16:base+0x36490+(index+1)*16]
 from font_symbols import ROWS as SYMBOL_ROWS
@@ -529,6 +560,23 @@ print('PASS: allowed patch ranges, verified ISO directory extension and code out
 print(f'PASS: {len(modified)} translated graphics, including {sum(e.get("origin")=="sega-cd-harem" for e in modified.values())} native harem labels and {adapted_count} two-line adaptations; all {255-len(modified)} other resources unchanged')
 
 # Validate the actual launch packages, not only the patched ISO.
+from scenario_names import FAMILY_BLOCKS
+family_names={int(e['offset'],16):e for e in manifest['applied'] if e['file']=='SMAIN.PRG;1'}
+family_pairs={k:bytes.fromhex(v) for k,v in manifest['paired_glyphs'].items()}
+checked_names=0
+for first,stride,count in FAMILY_BLOCKS:
+    for off in range(first,first+stride*count,stride):
+        index=base+off
+        if source[index]:
+            entry=family_names[off]
+            expected=encode_prompt(entry['ru'],family_pairs)+b'\0'
+            assert entry['ru'] and image[index:index+len(expected)]==expected,entry
+            checked_names+=1
+        else:
+            assert image[index:index+15]==source[index:index+15]
+        assert image[index+15:index+stride]==source[index+15:index+stride],hex(off)
+print(f'PASS: {checked_names} starting officer and child names across all five scenarios')
+
 import re
 for mode in ('japanese-audio','dub'):
     folder=ROOT/'build'/('playable-'+mode)

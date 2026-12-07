@@ -26,9 +26,22 @@ def allocate(reserve,put,pairs,Code):
     c.emit('487800034eb90000fc16588f4eb900066fd64e5e4e75')
     error=c.finish();dispatch=reserve(len(error),'battle_destination_error')
     put(dispatch,error)
-    return dict(helper=helper,text=text,ru=TEXTS[0]['ru'],destination_error=dispatch,ambush_error=ambush)
+    # The march display shares its tiles with command windows. Clear its tilemap
+    # rectangle before redrawing all three fields, including after a completed order.
+    c=Code()
+    for arg in (0x8000,2,9,1,19,0,26):
+        c.emit('2f3c'+f'{arg:08x}')
+    c.emit('4eb90000c0f44fef001c4eb900067a5e4eb9000679fa4ef900067a32')
+    raw=c.finish();hud=reserve(len(raw),'march_hud');put(hud,raw)
+    # A2 sets up the bottom line. The caller pushes D0 for its original print call.
+    raw=bytes.fromhex('4eb9'+f'{0xc000+hud:08x}'+'4e92203c00079d544e75')
+    done=reserve(len(raw),'march_order_report');put(done,raw)
+    return dict(helper=helper,text=text,ru=TEXTS[0]['ru'],destination_error=dispatch,ambush_error=ambush,
+                march_hud=hud,march_order_report=done)
 def patches(d):
     return [('HEX.PRG;1',0x7c50,'207900065504','4eb9'+f'{0xc000+d["helper"]:08x}'),
+            ('HEX.PRG;1',0x982,'4eb900067a5e','4eb9'+f'{0xc000+d["march_hud"]:08x}'),
+            ('HEX.PRG;1',0x6dea,'4e92487900079d544e93','4eb9'+f'{0xc000+d["march_order_report"]:08x}'+'2f004e93'),
             ('HEX.PRG;1',0x685e,'4eb900011034','4ef9'+f'{0xc000+d["destination_error"]:08x}'),
             # Province prefix + 14-column name ends at column 19.
             # Keep a blank separator before the defence field at column 20.

@@ -23,6 +23,8 @@ PADDED = ['\n'.join(line.ljust(COLUMNS) for line in text.split('\n')) for text i
 MERCHANT_PROMPTS = [t.replace('Набирать', 'Нанимать', 1) for t in PROMPTS]
 MERCHANT_PADDED = ['\n'.join(line.ljust(COLUMNS) for line in text.split('\n')) for text in MERCHANT_PROMPTS]
 TEXTS = [dict(ru=t,max_columns=COLUMNS,max_lines=2) for t in PADDED+MERCHANT_PADDED+NAMES]
+CARD_LABELS = [label.ljust(14) for label in ('Боевой дух', 'Подвижность')]
+TEXTS.extend(dict(ru=label) for label in CARD_LABELS)
 
 
 def allocate(reserve,put,pairs,Code):
@@ -32,7 +34,12 @@ def allocate(reserve,put,pairs,Code):
         raw=encode(padded,pairs)+b'\0'
         p=reserve(len(raw),'recruitment_prompt');put(p,raw)
         name_raw=encode(name,pairs)+b'\0'
-        n=reserve(len(name_raw),'recruitment_name');put(n,name_raw)
+        # The prompt already owns whole 32-byte glyph cells. Use its spare tail
+        # for the immutable name whenever the complete, aligned string fits.
+        end=(len(raw)+1)&~1
+        capacity=(len(raw)+31)//32*32
+        n=p+end if end+len(name_raw)<=capacity else reserve(len(name_raw),'recruitment_name')
+        put(n,name_raw)
         records.append(dict(id=i,name=name,ru=text,padded=padded,offset=p,length=len(raw),name_offset=n,name_length=len(name_raw)))
     for record,text,padded in zip(records,MERCHANT_PROMPTS,MERCHANT_PADDED):
         record.update(merchant_ru=text,merchant_padded=padded)
@@ -40,6 +47,8 @@ def allocate(reserve,put,pairs,Code):
     put(table,struct.pack('>16I',*(0xc000+r['offset'] for r in records)))
     names=reserve(64,'recruitment_names')
     put(names,struct.pack('>16I',*(0xc000+r['name_offset'] for r in records)))
+    raw = b'%-22s\n' + b'\n'.join(encode(label,pairs)+b'%3d' for label in CARD_LABELS) + b'\0'
+    card_format = reserve(len(raw),'unit_card_format'); put(card_format,raw)
     state=reserve(2,'recruitment_last_unit')
     def save(c,kind):
         raw=c.finish();p=reserve(len(raw),kind);put(p,raw);return p,len(raw)
@@ -73,14 +82,25 @@ def allocate(reserve,put,pairs,Code):
         return save(c,kind)
     draw,draw_size=draw_code(3,table,0x24932,'recruitment_draw')
     merchant_draw,merchant_draw_size=draw_code(2,table,0x26df8,'merchant_draw',True)
-    return dict(records=records,table=table,names=names,state=state,
+    return dict(records=records,table=table,names=names,state=state,card_format=card_format,
                 entry=entry,entry_size=entry_size,draw=draw,draw_size=draw_size,
                 merchant_entry=merchant_entry,merchant_entry_size=merchant_entry_size,
                 merchant_draw=merchant_draw,merchant_draw_size=merchant_draw_size,columns=COLUMNS)
 
 
 def patches(d):
-    return [('SMAIN.PRG;1',0x18794,'4e56ffec48e73f3c','4ef9'+f'{0xc000+d["entry"]:08x}'+'4e71'),
+    return [
+            # Native 28x10 panel at x=2. The right-hand grade column stays at x=25.
+            ('SMAIN.PRG;1',0x1c7cc,'4878000d','48780000'),
+            ('SMAIN.PRG;1',0x1c7d4,'4878000e','48780002'),
+            ('SMAIN.PRG;1',0x1c808,'48780015','48780003'),
+            ('SMAIN.PRG;1',0x1c816,'4878000f','48780003'),
+            ('SMAIN.PRG;1',0x1c838,'00057b24',f'{0xc000+d["names"]:08x}'),
+            ('SMAIN.PRG;1',0x1c842,'00034be8',f'{0xc000+d["card_format"]:08x}'),
+            # The two old compact stat badges would overwrite the new text.
+            ('SMAIN.PRG;1',0x1c8c6,'48790005919a','600e4e714e71'),
+            ('SMAIN.PRG;1',0x1c8d6,'4fef0024','4fef001c'),
+            ('SMAIN.PRG;1',0x18794,'4e56ffec48e73f3c','4ef9'+f'{0xc000+d["entry"]:08x}'+'4e71'),
             ('SMAIN.PRG;1',0x188d8,'4878000f4eb9','4ef9'+f'{0xc000+d["draw"]:08x}'),
             ('SMAIN.PRG;1',0x19608,'00057b24',f'{0xc000+d["names"]:08x}'),
             ('SMAIN.PRG;1',0x1aca2,'4e56fffc48e73f3c','4ef9'+f'{0xc000+d["merchant_entry"]:08x}'+'4e71'),

@@ -21,7 +21,7 @@ BLOCKS=125
 TEXTS=[dict(ru='Дети')]
 
 
-def allocate(reserve,put,pairs,Code,roster):
+def allocate(reserve,put,pairs,Code,roster,main):
     d=dict(count=COUNT,record_bytes=STRIDE,families=2,save_blocks=BLOCKS,
            extension_offset=0x1d62,extension_bytes=EXT_SIZE,rows_per_page=5)
     for key,size in (('pool0',352),('pool1',352),('backup0',352),('backup1',352),('state',32)):
@@ -56,6 +56,26 @@ def allocate(reserve,put,pairs,Code,roster):
         pos=len(c.data);c.emit(f'{0x51c8+reg:04x}0000')
         c.refs.append((pos+2,label))
     def copy(c,src,dst,n):call(c,0xfda0,src,dst,n)
+    # Native saves hold actual name bytes. Match complete old names, even
+    # after promotion or transfer, and copy the corrected scenario spelling.
+    from scenario_names import LEGACY_FAMILY_NAMES
+    table = reserve(20*len(LEGACY_FAMILY_NAMES),'legacy_family_names')
+    put(table,b''.join(main[o:o+16]+struct.pack('>I',LOAD+o) for o in LEGACY_FAMILY_NAMES))
+    c=Code()
+    for base,count,stride in [(0x7e002,109,26),(0x7f564,8,26),(0x7f6b6,8,26),
+                              (pools[0],COUNT,22),(pools[1],COUNT,22)]:
+        c.emit('47f9'+f'{base:08x}'+f'7a{count-1:02x}7c{stride:02x}')
+        c.branch('61','records')
+    c.emit('4e75')
+    c.label('records');c.emit('45f9'+f'{LOAD+table:08x}'+f'78{len(LEGACY_FAMILY_NAMES)-1:02x}')
+    c.label('candidate');c.emit('204b224a')
+    c.label('compare');c.emit('1018b019');c.branch('66','next')
+    c.emit('4a00');c.branch('66','compare')
+    # Leave name[15] and the following age, flags and portrait intact.
+    c.emit('226a0010204b20d920d920d930d94210');c.branch('60','advance')
+    c.label('next');c.emit('45ea0014');dbra(c,4,'candidate')
+    c.label('advance');c.emit('d6c6');dbra(c,5,'records');c.emit('4e75')
+    save('translate_loaded_names',c)
     # Reconstruct the original five records and explicitly empty eleven more.
     c=Code();c.emit('48e7fffe')
     for family in range(2):
@@ -132,7 +152,8 @@ def allocate(reserve,put,pairs,Code,roster):
         c.label('name'+str(family));c.emit('12d8');dbra(c,0,'name'+str(family))
         c.emit('42197005');c.label('fields'+str(family));c.emit('12d8');dbra(c,0,'fields'+str(family))
         dbra(c,3,'record'+str(family))
-    c.label('done');c.emit('4cdf7fff4e75');save('unpack',c)
+    c.label('done');call(c,a('translate_loaded_names'));call(c,a('sync'))
+    c.emit('4cdf7fff4e75');save('unpack',c)
     c=Code();c.emit('2f2f000c2f2f000c2f2f000c');call(c,0xf724)
     c.emit('4fef000c');call(c,a('pack'));c.emit('4e75');save('save_tail',c)
     c=Code();c.emit('2f2f000c2f2f000c2f2f000c');call(c,0xf75c);c.emit('4fef000c')

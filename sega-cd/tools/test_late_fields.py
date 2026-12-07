@@ -26,12 +26,13 @@ for w in wave:
 assert names==13
 f=files['SMAIN.PRG;1'];main=patched[f['lba']*2048:f['lba']*2048+f['size']]
 u=Uc(UC_ARCH_M68K,UC_MODE_BIG_ENDIAN);u.ctl_set_cpu_model(UC_CPU_M68K_M68000);u.mem_map(0,0x100000);u.mem_write(0xc000,main);u.reg_write(UC_M68K_REG_SR,0x2700)
-for index,label in enumerate(['Поход','Переход','Доставка']):
+for index,expected in enumerate(['Выполнить поход\nза границу?', 'За границу: Переход\nВыполнить?', 'За границу: Доставка\nВыполнить?']):
  u.reg_write(UC_M68K_REG_A7,0x90000);u.mem_write(0x90000,b'STACKGUARD');u.reg_write(UC_M68K_REG_D2,index);u.reg_write(UC_M68K_REG_A2,0x11ade)
- u.emu_start(0x259c4,0x259f0,count=10000)
- assert u.reg_read(UC_M68K_REG_PC)==0x259f0 and u.reg_read(UC_M68K_REG_A7)==0x90000
+ u.emu_start(0x259c4,0x25a46,count=10000)
+ assert u.reg_read(UC_M68K_REG_PC)==0x25a46 and u.reg_read(UC_M68K_REG_A7)==0x90000
  assert bytes(u.mem_read(0x90000,10))==b'STACKGUARD'
- text=decode(bytes(u.mem_read(0x59ec8,128)).split(b'\0')[0]);assert label in text and 'Выполнить?' in text,text
+ text=decode(bytes(u.mem_read(0x59ec8,128)).split(b'\0')[0])
+ assert '\n'.join(line.rstrip() for line in text.splitlines())==expected,text
  assert len(text.splitlines())<=2,repr(text)
  assert all(len(line.rstrip())<=22 for line in text.splitlines())
 print(f'PASS: {len(wave)} late fields; all 13 names preserve adjacent flags/records; all three expanded mission labels execute and fit the native report')

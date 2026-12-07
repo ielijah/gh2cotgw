@@ -89,7 +89,7 @@ letter_rows = {ch:font[n*16:(n+1)*16] for n,ch in enumerate(alphabet)}
 letter_rows[' '] = bytes(16)
 # Reuse the original half-width punctuation/digits. Native table indices are
 # defined by the ASCII branch at SMAIN 4B96..4C7C, not by Unicode values.
-for ch in ',?!.:;()0123456789/CIVX-':
+for ch in ',?!.:;()0123456789/CIVX-+':
     value=ord(ch)
     delta = 0xc0 if 0x21<=value<=0x27 else 0xd9 if 0x28<=value<=0x2b else 0xbc if ch==',' else 0xaf if 0x3a<=value<=0x3f else 0xd1 if ch in 'CIVX' else 0xd8
     index = (value+delta)&255
@@ -99,8 +99,8 @@ letter_rows.update(SYMBOL_ROWS)
 # Digits, slash and spaces already have the same native half-width pixels.
 # Two native bytes occupy the same 16px as a paired glyph, without consuming
 # another Japanese font slot. Keep Cyrillic pairs on the imported font.
-from text_encoding import pieces, encode, decimal_tokens, stream_tokens, stream_pieces, encode_stream
-native_pair = lambda pair: all(ch in '0123456789/ ?,CIVX-!.:;()' for ch in pair)
+from text_encoding import NATIVE, pieces, encode, encode_fragment, decimal_tokens, stream_tokens, stream_pieces, encode_stream
+native_pair = lambda pair: all(ch in NATIVE for ch in pair)
 prompt = json.loads((ROOT/'translation/start-menu-prompt.json').read_text('utf8'))
 relocated = json.loads((ROOT/'translation/relocated-text.json').read_text('utf8'))
 from chronicle_tables import TEXTS as CHRONICLE_TEXTS, apply as apply_chronicle_tables
@@ -129,7 +129,10 @@ for entry in translations + [prompt] + relocated + CHRONICLE_TEXTS + BATTLE_TEXT
     else: assert '%' not in entry['ru']
     if 'max_lines' in entry:
         assert len(entry['ru'].split('\n'))<=entry['max_lines'], entry
-    if 'max_columns' in entry:
+    if entry.get('kind')=='scenario_title':
+        from selection_layout import SCENARIO_FRAME
+        assert '\n' not in entry['ru'] and len(entry['ru'])<=SCENARIO_FRAME[2]-2, entry
+    elif 'max_columns' in entry:
         assert all((len(line)+1)//2*2<=entry['max_columns'] for line in entry['ru'].split('\n')), entry
     for kind,value in (stream_pieces(entry['ru']) if entry.get('native_stream') else pieces(entry['ru'],formatted)):
         if kind=='pair':
@@ -138,6 +141,12 @@ for entry in translations + [prompt] + relocated + CHRONICLE_TEXTS + BATTLE_TEXT
 from generated_names_data import required_pairs
 for pair in required_pairs():
     if not native_pair(pair) and pair not in pairs:pairs.append(pair)
+from scenario_families import catalogue_texts
+for text in catalogue_texts():
+    for kind,value in pieces(text):
+        if kind=='pair' and value not in pairs:
+            assert all(ch in letter_rows for ch in value), value
+            pairs.append(value)
 from text_compositor import install
 compositor, pair_codes = install(main, codes, unused, pairs, letter_rows, prompt['ru'], relocated)
 from battle_overlay import prepare as prepare_battle_overlay, apply as apply_battle_overlay
@@ -177,7 +186,10 @@ for entry in translations:
             assert padding==limit-len(old)>0 and len(entry['ru'])<=limit
             assert original[position:position+limit+1]==old+bytes(limit+1-len(old)),entry
         old+=bytes(padding)
-    new = encode_stream(entry['ru'],pair_codes) if entry.get('native_stream') else encode_text(entry['ru'],entry.get('native_decimal_format',False))
+    if entry.get('kind')=='scenario_title':
+        new = encode_fragment(entry['ru'],pair_codes)
+    else:
+        new = encode_stream(entry['ru'],pair_codes) if entry.get('native_stream') else encode_text(entry['ru'],entry.get('native_decimal_format',False))
     controls = re.findall(b'\x1b(.)',old)
     if entry.get('native_prefix'):
         prefix=bytes.fromhex(entry['native_prefix'])
@@ -214,6 +226,9 @@ ending_graphics=apply_ending_graphics(image,source,files)
 from title_graphics import apply as apply_title_graphics
 title_graphics=apply_title_graphics(image,source,files)
 buttons=apply_buttons(image,source,files)
+from map_colors import patches as map_color_patches
+for offset, pixels in map_color_patches(source, files['GH2GRP.DAT;1']['lba'] * 2048):
+    image[offset:offset+len(pixels)] = pixels
 assert len(image)==len(source)
 # Encode and replay standard IPS. No source file is included in the patch.
 from catalog_graphics import apply as apply_catalog_graphics
@@ -249,6 +264,9 @@ for pos, old, new in mouse_changes:
     assert len(old) == len(new) and image[pos:pos+len(old)] == old, hex(pos)
     image[pos:pos+len(new)] = new
 apply_children_limit(image,source,files,compositor['children_limit'])
+from scenario_courts import apply as apply_scenario_courts
+scenario_courts=apply_scenario_courts(image,source,files,women_traits,compositor['children_limit'],
+    encode=encode_text, catalogue=catalog_index, biography_bank=biography_bank)
 apply_battle_overlay(image,source,files,compositor,battle_overlay)
 
 apply_harem_options(image,source,files,compositor['harem_options'])
@@ -258,23 +276,31 @@ from harem_cards import apply as apply_harem_success
 harem_success=apply_harem_success(image,source,files,resized_files={
     battle_overlay['file']:battle_overlay['size'],'INIT.PRG;1':compositor['selection_layout']['init_size'],**mouse_sizes})
 
-patch = bytearray(b'PATCH')
+# A full set of streamed scenes can grow past the 24-bit IPS address space.
+wide_patch = len(image) > 1 << 24
+address_bytes = 4 if wide_patch else 3
+patch_end = b'EEOF' if wide_patch else b'EOF'
+patch = bytearray(b'IPS32' if wide_patch else b'PATCH')
 pos = 0
 while pos<len(image):
     if pos<len(source) and source[pos]==image[pos]: pos+=1; continue
     start=pos
     while pos<len(image) and (pos>=len(source) or source[pos]!=image[pos]) and pos-start<65535: pos+=1
-    patch += start.to_bytes(3,'big')+(pos-start).to_bytes(2,'big')+image[start:pos]
-patch += b'EOF'
+    if start == int.from_bytes(patch_end,'big'):
+        start -= 1  # include the preceding byte to avoid the reserved end marker
+        pos = min(pos, start + 65535)
+    patch += start.to_bytes(address_bytes,'big')+(pos-start).to_bytes(2,'big')+image[start:pos]
+patch += patch_end
 replayed=bytearray(source);pos=5
-while patch[pos:pos+3]!=b'EOF':
-    address=int.from_bytes(patch[pos:pos+3],'big');size=int.from_bytes(patch[pos+3:pos+5],'big');pos+=5
+while patch[pos:pos+address_bytes]!=patch_end:
+    address=int.from_bytes(patch[pos:pos+address_bytes],'big');pos+=address_bytes
+    size=int.from_bytes(patch[pos:pos+2],'big');pos+=2
     replayed[address:address+size]=patch[pos:pos+size];pos+=size
 assert replayed==image
 stem='genchou-hishi-ru-experimental'
 (OUT/(stem+'.iso')).write_bytes(image)
-(OUT/(stem+'.ips')).write_bytes(patch)
-report=dict(battle_overlay=battle_overlay,harem_success=harem_success,version='0.0.5-experimental', source_sha256=inventory['sha256'],
+(OUT/(stem+('.ips32' if wide_patch else '.ips'))).write_bytes(patch)
+report=dict(scenario_courts=scenario_courts,battle_overlay=battle_overlay,harem_success=harem_success,version='0.0.5-experimental', source_sha256=inventory['sha256'],
             iso_sha256=hashlib.sha256(image).hexdigest(), ips_sha256=hashlib.sha256(patch).hexdigest(),
             iso_size=len(image), audio_tracks_modified=0, applied=applied, glyph_replacements=replaced,
             translated_field_count=len(applied)+len(relocated),
@@ -286,11 +312,15 @@ report=dict(battle_overlay=battle_overlay,harem_success=harem_success,version='0
 (OUT/'manifest.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
 print(f'PASS: IPS replay, expanded ISO {len(source)} -> {len(image)}, {len(applied)+len(relocated)} fields ({len(relocated)} relocated), 66 source Cyrillic glyphs, {len(pairs)} pairs; CDDA unchanged')
 
-if os.getenv('GH2_SKIP_PACKAGES')!='1':
-    from package_disc import package
+from package_disc import package, sync_dub_image
+build_packages = os.getenv('GH2_SKIP_PACKAGES') != '1'
+if build_packages:
     package('japanese-audio')
-    if all((OUT/f'audio-ru/track{n:02}-ru.wav').is_file() for n in range(2,80)):
-        package('dub')
+if build_packages and all((OUT/f'audio-ru/track{n:02}-ru.wav').is_file() for n in range(2,80)):
+    package('dub')
+else:
+    sync_dub_image(OUT/(stem+'.iso'), report['iso_sha256'])
+if build_packages:
     for old_name in ('genchou-hishi-ru-experimental.cue','genchou-hishi-ru-dub.cue'):
         old=OUT/old_name
         if old.exists(): old.replace(OUT/(old_name+'.disabled'))

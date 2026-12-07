@@ -51,6 +51,14 @@ for context,unit in [(context,unit) for context in ('province','merchant') for u
 for record in d['records']:
     i=record['id'];assert record['ru']==PROMPTS[i] and record['name']==NAMES[i]
     assert cstr(0xc000+record['name_offset'])==encode(NAMES[i],pairs)
+    # Run the info card up to its native printf, using the actual selected unit.
+    u.reg_write(UC_M68K_REG_D2,i); u.reg_write(UC_M68K_REG_A7,0x90000)
+    u.emu_start(0x287e8,0x28846,count=1000)
+    sp=u.reg_read(UC_M68K_REG_A7)
+    fmt,name,morale,mobility=struct.unpack('>4I',u.mem_read(sp,16))
+    assert cstr(name)==encode(NAMES[i],pairs)
+    assert cstr(fmt)==b'%-22s\n'+encode('Боевой дух'.ljust(14),pairs)+b'%3d\n'+encode('Подвижность'.ljust(14),pairs)+b'%3d'
+    assert (morale&255,mobility&255)==tuple(u.mem_read(0x590da+8*i+1,2))
 # Replay the replaced native LINK/MOVEM entry, checking stack size and cache reset.
 u.reg_write(UC_M68K_REG_A7,0x90000);u.reg_write(UC_M68K_REG_A6,0x91111)
 u.mem_write(state,b'\0\x0c');u.emu_start(0x24794,0x2479c,count=1000)

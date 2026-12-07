@@ -1,4 +1,4 @@
-"""Translate off-item wheel detents into native menu selection changes."""
+"""Translate wheel detents into native menu selection changes."""
 from mouse_movement import ShortCode
 
 
@@ -32,6 +32,15 @@ def core(save):
     c.emit('58000200003c13400010')
     c.label('done'); c.emit('46df429070004e75')
     save('wheel_ignore',c)
+
+    # On a two-answer question the wheel works over either button. A move
+    # sampled on that same tile must not undo the detent on the next poll.
+    # Keep any newer motion to a different tile for ordinary hover.
+    c = ShortCode()
+    c.emit('40e7007c070030280002b0690008'); c.branch('66','done')
+    c.emit('42290006')
+    c.label('done'); c.emit('46df4e75')
+    save('wheel_answer',c)
 
     # On a real miss, return directly to the native game poll. A left press
     # on the background confirms the current focus. Only a wheel probe
@@ -84,14 +93,18 @@ def actions(c, kind, menus):
     def step():
         c.transfer(menus['wheel_index'], call=True)
 
-    c.label('wheel_hit'); jump('ignore')
+    c.label('wheel_hit')
+    if kind in ('yes_no','campaign_battle_answer','tactical_battle_answer'):
+        c.transfer(menus['wheel_answer'], call=True)
+    else:
+        jump('ignore')
     c.label('miss'); c.transfer(menus['wheel_miss'], call=True)
     if kind in ('text','catalog','roster','paged_rows','allocation','five_rows',
                 'six_rows','music_choice','music_player','battle_text_menu'):
         if kind=='music_player':
             c.emit('4a6efffa'); c.branch('66','wheel_hit')
         jump('vertical')
-    elif kind in ('legions','battle_commands'):
+    elif kind in ('legions','battle_commands','campaign_battle_answer','tactical_battle_answer'):
         jump('horizontal')
     elif kind=='yes_no':
         c.emit('4a43'); c.branch('67','across')

@@ -1,9 +1,9 @@
 # Title artwork, 10 November 2026
 
-Both masters were generated with the built-in imagegen tool. No external font is required.
+The brush title uses an ImageGen master. The subtitle uses native pixel lettering.
 
 * `title-brush-source.png`: reference `analysis/title-original.png`; prompt requested the exact two lines `СЕРЫЙ ВОЛК` / `И БЕЛАЯ ЛАНЬ`, rough thick calligraphic brushwork, tapered angular strokes, readable Cyrillic, flat white with thin indigo outline on black, 16-bit pixel art, no additional text.
-* `title-subtitle-source.png`: prompt requested the exact one-line `ТАЙНАЯ ИСТОРИЯ ЮАНЬ`, readable angular square uppercase lettering, open counters and separate letters, medium weight, solid yellow on black, no additional text, no gradients or shadows, readable at 176×14 pixels.
+* `title-subtitle-source.png` contains the lettering for `ТАЙНАЯ ИСТОРИЯ ЮАНЬ` at its in-game size of 192×18. Edit it on the pixel grid. Yellow (#FFDF00) maps to palette index 1 and black to the olive strip at index 2.
 
 Reproduce the indexed assets from the project root:
 

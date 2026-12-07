@@ -14,7 +14,11 @@ SETUP = {
     'six_rows': (0x229c,), 'music_program': (0x4270,),
     'music_choice': (0x4694,), 'music_player': (0x4810,),
 }
-BATTLE = {'battle_roster': (0x6f56,)}
+BATTLE = {
+    'battle_roster': (0x6f56,),
+    'campaign_battle_answer': (0x2f34,),
+    'tactical_battle_answer': (0xc57a,),
+}
 
 
 def selector(kind, menus, base=None):
@@ -101,6 +105,14 @@ def selector(kind, menus, base=None):
         axis(0,1,10,2); axis(1,1,8,2)
         wheel.guard(c)
         c.emit('c2fc0005d2403401')  # playlist cell, native redraw tracks d4
+    elif kind in ('campaign_battle_answer', 'tactical_battle_answer'):
+        # HEX draws the same two 4x2 buttons at different X origins.
+        # D3 is the highlighted answer. Steer through the native redraw
+        # before consuming a hover or confirming a click.
+        axis(0, 2 if kind=='campaign_battle_answer' else 14, 8, 4)
+        axis(1, 1, 2, 1)
+        wheel.guard(c)
+        compare('b043','left','right')
     elif kind=='battle_roster':
         axis(0,8,18,9); axis(1,12,8,2)
         c.emit('b23600fe'); c.branch('64','miss')  # count at -2(a6,column.w)

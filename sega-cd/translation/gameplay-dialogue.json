@@ -4811,7 +4811,7 @@
     "file": "INIT.PRG;1",
     "offset": "13524",
     "ja": "\u001bKﾌﾟﾚｲ\u001bH開始時ﾉ\u001bKｺﾞｰﾘｰ\u001bHﾉ后｡\n戦闘力･魅力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Жена Гури в начале\nигры.",
+    "ru": "В оригинальной игре\nсупруга Гури.",
     "kind": "biography",
     "max_columns": 22,
     "max_lines": 3
@@ -4820,7 +4820,7 @@
     "file": "INIT.PRG;1",
     "offset": "1335C",
     "ja": "\u001bKﾌﾟﾚｲ\u001bH開始時ﾉ\u001bKﾊﾞｲﾊﾞﾙｽ\u001bHﾉ后｡\n戦闘力･指揮力ﾉ高ｲ子ｦ産ﾑ｡",
-    "ru": "Жена Бейбарса\nв начале игры.",
+    "ru": "В оригинальной игре\nсупруга Бейбарса.",
     "kind": "biography",
     "max_columns": 22,
     "max_lines": 3
@@ -4829,7 +4829,7 @@
     "file": "INIT.PRG;1",
     "offset": "12D38",
     "ja": "\u001bKﾌﾟﾚｲ\u001bH開始時ﾉ\u001bKｼﾞｬﾑｶ\u001bHﾉ后｡\n戦闘力･魅力ﾉ高ｲ子ｦ産ﾑ｡",
-    "ru": "Жена Джамухи\nв начале игры.",
+    "ru": "В оригинальной игре\nсупруга Джамухи.",
     "kind": "biography",
     "max_columns": 22,
     "max_lines": 3
@@ -7560,7 +7560,7 @@
     "file": "INIT.PRG;1",
     "offset": "12636",
     "ja": "\u001bKﾌﾟﾚｲ\u001bH開始時ﾉ\u001bKﾀﾞﾔﾝ･ﾊｰﾝ\u001bHﾉ后｡\n政治力･戦闘力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Жена Таян-хана\nв начале игры.",
+    "ru": "В оригинальной игре\nсупруга Таян-хана.",
     "kind": "biography",
     "max_columns": 22,
     "max_lines": 4
@@ -7569,7 +7569,7 @@
     "file": "INIT.PRG;1",
     "offset": "1306A",
     "ja": "\u001bKﾌﾟﾚｲ\u001bH開始時ﾉ\u001bKﾑﾊﾝﾏﾄﾞ\u001bHﾉ后｡\n指揮力･魅力ﾉ高ｲ子ｦ産ﾑ女性｡",
-    "ru": "Жена Мухаммада\nсо старта игры.",
+    "ru": "В оригинальной игре\nсупруга Мухаммада.",
     "kind": "biography",
     "max_columns": 22,
     "max_lines": 4
@@ -7578,7 +7578,7 @@
     "file": "INIT.PRG;1",
     "offset": "140B8",
     "ja": "\u001bKﾌﾟﾚｲ\u001bH開始時ﾉ\u001bKﾄｵﾘﾙ･ﾊｰﾝ\u001bHﾉ后｡\n戦闘力･指揮力ﾉ高ｲ子ｦ産ﾑ｡",
-    "ru": "Жена Тогорил-хана\nв начале игры.",
+    "ru": "В оригинальной игре\nсупруга Тогорил-хана.",
     "kind": "biography",
     "max_columns": 22,
     "max_lines": 4
@@ -9056,7 +9056,7 @@
     "file": "INIT.PRG;1",
     "offset": "135D0",
     "ja": "\u001bKﾌﾟﾚｲ\u001bH開始時ﾉ\u001bKｻﾗﾃﾞｨﾝ\u001bHﾉ后｡\n政治力･指揮力･魅力ﾉ高ｲ子ｦ\n産ﾑ女性｡",
-    "ru": "Жена Салах ад-Дина\nсо старта.",
+    "ru": "В оригинальной игре\nсупруга Салах ад-Дина.",
     "kind": "biography",
     "max_columns": 22,
     "max_lines": 4
@@ -14633,15 +14633,6 @@
   },
   {
     "file": "SMAIN.PRG;1",
-    "offset": "4CAB2",
-    "ja": "ｵ戯ﾚｦ… 姫様ﾊ\nｲﾗｯｼｬｲﾏｾﾝ",
-    "ru": "У вас нет дочерей",
-    "kind": "dialogue",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
     "offset": "4CB42",
     "ja": "今､ｵ后様ﾊ誰ﾓ\nｲﾗｯｼｬｲﾏｾﾝ",
     "ru": "У вас нет супруг",
@@ -14789,33 +14780,6 @@
     "offset": "28858",
     "ja": "食糧",
     "ru": "Еда",
-    "kind": "dialogue",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "28862",
-    "ja": "数量",
-    "ru": "Кол",
-    "kind": "dialogue",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "28958",
-    "ja": "数量",
-    "ru": "Кол",
-    "kind": "dialogue",
-    "max_columns": 22,
-    "max_lines": 2
-  },
-  {
-    "file": "SMAIN.PRG;1",
-    "offset": "289FC",
-    "ja": "数量",
-    "ru": "Кол",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 2
@@ -16013,7 +15977,7 @@
     "file": "SMAIN.PRG;1",
     "offset": "2B0D6",
     "ja": "ｺﾉ\u001bKｹﾞ-ﾑ\u001bHｦ終了ｼﾏｽ\n",
-    "ru": "Завершить игру",
+    "ru": "Завершить игру?",
     "kind": "dialogue",
     "max_columns": 22,
     "max_lines": 1
@@ -20337,7 +20301,7 @@
     "file": "INIT.PRG;1",
     "offset": "4D7E",
     "ja": "ﾉ\u001bKﾃﾞｰﾀ\u001bHｦ\u001bKﾛｰﾄﾞ\u001bHｼﾏｽ",
-    "ru": "\nЗагрузить игру",
+    "ru": "\nЗагружаю игру",
     "kind": "scenario_prompt"
   },
   {
@@ -21543,6 +21507,65 @@
     "ru": "%2d д",
     "kind": "battle_day_counter",
     "native_decimal_format": true,
+    "max_lines": 1
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2CBB6",
+    "ja": "平 維盛",
+    "ru": "Корэмори",
+    "kind": "person_name",
+    "max_columns": 14,
+    "max_lines": 1,
+    "original_padding_bytes": 7
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2CC04",
+    "ja": "平 貞能",
+    "ru": "Садаёси",
+    "kind": "person_name",
+    "max_columns": 14,
+    "max_lines": 1,
+    "original_padding_bytes": 7
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2CC34",
+    "ja": "平 知度",
+    "ru": "Томонори",
+    "kind": "person_name",
+    "max_columns": 14,
+    "max_lines": 1,
+    "original_padding_bytes": 7
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "2CC4A",
+    "ja": "平 清房",
+    "ru": "Киёфуса",
+    "kind": "person_name",
+    "max_columns": 14,
+    "max_lines": 1,
+    "original_padding_bytes": 7
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "30DF2",
+    "ja": "\u001bKﾙｲ8世\u001bH",
+    "ru": "Людовик VIII",
+    "kind": "person_name",
+    "max_columns": 14,
+    "max_lines": 1,
+    "original_padding_bytes": 5
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "351E8",
+    "ja": "\u001bKﾊｲﾝﾘﾋ6世\u001bH",
+    "ru": "Генрих VI",
+    "kind": "person_name",
+    "max_columns": 14,
     "max_lines": 1
   }
 ]

@@ -13,7 +13,7 @@ CAPACITY=96
 STRIDE=960
 MAGIC=0x504f5254
 
-def allocate(reserve,put,Code,music):
+def allocate(reserve,put,Code,music,children):
     state=reserve(32,'portrait_cache_state')
     depth=LOAD+state
     ms=LOAD+music['state']
@@ -39,18 +39,49 @@ def allocate(reserve,put,Code,music):
     c=Code();c.emit('5279'+f'{depth:08x}'+'206f00044e905379'+f'{depth:08x}'+'4e75')
     save('overlay',c)
     c=Code();c.emit('4a79'+f'{depth:08x}');c.branch('66','return')
-    c.emit('48e73f3e4279'+f'{depth+2:08x}'+'4df9000660100cb9504f525400066000');c.branch('67','existing')
+    c.emit('48e73f3e0cb9504f525400066000');c.branch('67','existing')
     c.emit('23fc504f52540006600042790006600433fcffff00059f50')
-    c.label('existing');c.emit('74003439000660040c420060');c.branch('63','count_ok')
-    c.emit('7400427900066004')
-    c.label('count_ok');c.emit('36022a7c0007e0027a42')
-    c.label('province');c.branch('61','add');c.emit('4bed001a5345');c.branch('66','province')
-    c.emit('2a7c0007f5647a1a')
-    c.label('army');c.branch('61','add');c.emit('4bed001a5345');c.branch('66','army')
-    # A long campaign can introduce more than 96 different faces over time.
-    # Repack the current <=92 active records before playing the map theme.
-    c.emit('4a79'+f'{depth+2:08x}');c.branch('67','gathered')
-    c.emit('4279'+f'{depth+2:08x}'+'4279000660047400');c.branch('60','count_ok')
+    # Build a bounded list in the unused part of the cache header. The two
+    # armies start 338 bytes apart; the children between them are 22-byte
+    # records. Treating this area as one army misreads names and statistics.
+    desired=TABLE+2*CAPACITY
+    assert desired+2*CAPACITY <= DATA
+    c.label('existing');call(c,LOAD+children['ensure'])
+    c.emit('76004df9'+f'{desired:08x}')
+    def scan(label,base,count,stride,flags,face,portrait_type='officer'):
+        c.emit('2a7c'+f'{base:08x}')
+        if count is not None:c.emit(f'7a{count:02x}')
+        c.label(label);c.emit('082d0007'+f'{flags:04x}');c.branch('66',label+'_next')
+        c.emit('7000302d'+f'{face:04x}')
+        if portrait_type in ('child','wife'):
+            if portrait_type=='child':
+                c.emit('082d0005'+f'{flags:04x}');c.branch('67',label+'_add')
+            # Female preset faces start 74 images after the male bank.
+            c.emit('4a40');c.branch('6b',label+'_add');c.emit('0640004a')
+            c.branch('61','bounded');c.branch('60',label+'_next')
+        c.label(label+'_add');c.branch('61','add')
+        c.label(label+'_next');c.emit('4bed'+f'{stride:04x}'+'5345');c.branch('66',label)
+    for n in range(2):
+        scan('army'+str(n),0x7f564+n*338,8,26,23,24)
+        scan('children'+str(n),LOAD+children['pool'+str(n)],children['count'],22,19,20,'child')
+    # 109 records are inspected by the game's own portrait search at $18182.
+    scan('province',0x7e002,109,26,23,24)
+    c.emit('7a001a390007fda6');c.branch('67','collected')
+    c.emit('0c45003b');c.branch('63','wives_start');c.emit('7a3b')
+    c.label('wives_start');scan('wives',0x7f808,None,22,17,20,'wife')
+    c.label('collected');c.emit('3e034df90006601074003439000660040c420060')
+    c.branch('63','merge');c.emit('7400427900066004')
+    # Keep previously loaded faces if the new ones fit. If capacity is
+    # exceeded, rebuild once from the current priority list (at most 96).
+    c.label('merge');c.emit('36022a7c'+f'{desired:08x}'+'3a07')
+    c.label('merge_next');c.emit('4a45');c.branch('67','gathered')
+    c.emit('301d204e3203')
+    c.label('lookup');c.emit('4a41');c.branch('67','missing')
+    c.emit('b058');c.branch('67','merged');c.emit('5341');c.branch('60','lookup')
+    c.label('missing');c.emit('0c430060');c.branch('65','insert')
+    c.emit('7400427900066004');c.branch('60','merge')
+    c.label('insert');c.emit('30805243')
+    c.label('merged');c.emit('5345');c.branch('60','merge_next')
     c.label('gathered')
     c.emit('b642');c.branch('67','done')
     # Sort only new IDs; existing images retain their table/slot association.
@@ -87,23 +118,22 @@ def allocate(reserve,put,Code,music):
     c.label('return');c.emit('4e75')
     # Add an active record's actual image index, respecting the native
     # generated-face decomposition (culture, face modulo seven, hairstyle).
-    c.label('add');c.emit('082d00070017');c.branch('66','added')
-    c.emit('7000302d00180c400078');c.branch('65','find')
+    c.label('add');c.emit('0c400078');c.branch('65','find')
     c.emit('3c002200e049e84902410007c2fc00e0e048e248024000070c400007')
     c.branch('66','face');c.emit('7000')
-    c.label('face');c.emit('c0fc0020d2403006e8480240001fd041064000760c400776')
+    c.label('face');c.emit('c0fc0020d2403006e8480240001fd04106400076')
+    c.label('bounded');c.emit('0c400776')
     c.branch('65','find');c.emit('7000')
     c.label('find');c.emit('204e3203')
     c.label('find_next');c.emit('4a41');c.branch('67','append')
     c.emit('b058');c.branch('67','added');c.emit('5341');c.branch('60','find_next')
-    c.label('append');c.emit('0c430060');c.branch('64','full')
+    c.label('append');c.emit('0c430060');c.branch('64','added')
     c.emit('30805243')
     c.label('added');c.emit('4e75')
-    c.label('full');c.emit('33fc0001'+f'{depth+2:08x}'+'4e75')
     # Reclaimed font cells are fragmented. Split only at instruction/label
     # boundaries and relocate every word branch to the actual cell address.
     import struct
-    cuts=[0,c.labels['sort_outer'],c.labels['read'],c.labels['close'],c.labels['add'],len(c.data)]
+    cuts=[0,c.labels['army1'],c.labels['collected'],c.labels['sort_outer'],c.labels['read'],c.labels['close'],c.labels['add'],len(c.data)]
     chunks=[(lo,hi,reserve(hi-lo+6,'portrait_cache_warm')) for lo,hi in zip(cuts,cuts[1:])]
     def location(pos):
         return next(LOAD+p+pos-lo for lo,hi,p in chunks if lo<=pos<hi)

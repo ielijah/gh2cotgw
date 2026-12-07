@@ -2,7 +2,7 @@
 import re
 
 DECIMAL = re.compile(r'%[0-9]*d')
-NATIVE = '0123456789/ ?,CIVX-!.:;()'
+NATIVE = '0123456789/ ?,CIVX-+!.:;()'
 
 def decimal_tokens(text):
     tokens=DECIMAL.findall(text)

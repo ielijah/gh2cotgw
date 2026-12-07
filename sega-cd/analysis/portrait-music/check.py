@@ -68,6 +68,24 @@ for slot in range(world_count):
 qa.run('world-all-cached',world_state,1200,
        code=b''.join(qa.call(0x1555c,i)+qa.call(0xc0f4,14,5) for i in world_indices)+qa.waitloop)
 report['world-all-cached']=gaps(O/'world-all-cached.wav');assert not report['world-all-cached']
+# This actual Genpei officer (slot 66, generated face C2F0) was the first
+# record beyond the old scan. Show him through the game's map dialogue panel.
+japan=(qa.R/'analysis/qa-japan-release.state').read_bytes()
+officer=0x7e002+66*26
+assert qa.rd(japan,officer+24,2)==bytes.fromhex('c2f0')
+children=qa.m['text_compositor']['children_limit']
+portrait=qa.m['text_compositor']['portrait_cache']
+qa.run('japan-warmed',cold,3000,extra=[(0x7e000,qa.rd(japan,0x7e000,0x2000)),(0x66000,bytes(8))],
+       code=qa.call(0x15256)+qa.call(0xc000+children['reset'])+qa.call(0xc000+portrait['warm'])+
+            qa.call(0x152ae,1)+qa.waitloop)
+show=qa.call(0xc0f4,14,120)+qa.call(0x127bc)+qa.call(0x1348a,2,officer)+qa.waitloop
+for tag,extra in [('japan-officer-native',[(0x1555c,bytes.fromhex('48e73000262f000c'))]),
+                  ('japan-officer-cached',[])]:
+    qa.run(tag,O/'japan-warmed.state',720,code=show,extra=extra)
+    report[tag]=gaps(O/(tag+'.wav'))
+assert any(gap['duration']>.8 for gap in report['japan-officer-native'])
+assert not report['japan-officer-cached']
+assert read_png(O/'japan-officer-native.png')==read_png(O/'japan-officer-cached.png')
 # Reload INIT through its native disc loader, then return to map music. Place
 # the QA driver in an unused-for-this-probe text slot outside the overlay bank.
 d=qa.m['text_compositor']['portrait_cache'];flag=0xc000+d['state']+4

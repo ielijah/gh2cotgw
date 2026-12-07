@@ -6,6 +6,7 @@ handlers use their live tile bounds and follow the original pad selection path.
 """
 from struct import pack
 from text_compositor import Code
+from selection_layout import init_menu_program
 import mouse_movement
 import mouse_opening
 import mouse_quantity
@@ -26,7 +27,7 @@ POLLS = dict(text=0x524a, buttons=0x5408, yes_no=0x598e,
              commands=0xfa4e, roster=0xb198, paged_rows=0x18128)
 CATALOG_POLL = 0x3888
 HAREM_INPUT = 0x4f00  # space after the optional portrait loader in XXX.PRG
-INIT_INPUT = 0x17a40  # unused tail of INIT's last sector, below campaign data
+INIT_INPUT = init_menu_program()[1]['init_size']
 
 
 def boot_patches(shared_input=True):
@@ -472,8 +473,6 @@ def patches(files, quick):
         changes.append((main+off, bytes.fromhex('4eb9000100b0'),
                         bytes.fromhex('4eb9'+f'{layout[key]:08x}')))
     init = files['INIT.PRG;1']['lba']*2048
-    from selection_layout import review_program
-    assert review_program()[1]['init_size'] <= INIT_INPUT
     init_size = INIT_INPUT + len(init_data)
     assert init_size <= 0x18000
     changes.append((init+INIT_INPUT,bytes(len(init_data)),init_data))
@@ -517,6 +516,10 @@ def patches(files, quick):
                                 (main+0x5642,0x100b0,'quantity'),
                                 (main+0x25bb4,0x100b0,'paged_rows'),
                                 (init+CATALOG_POLL,0x100b0,'catalog'),
+                                # After previewing a save, discard the selecting
+                                # press, then accept a fresh click or pad press.
+                                (init+0x13b0,0x10090,'wait_any'),
+                                (init+0x13ba,0x10090,'wait_any'),
                                 (init+0x2686,0x10090,'peek'),
                                 (init+0x26c6,0x10060,'wait_key'),
                                 (init+0x3a0a,0x100b0,'letters'),

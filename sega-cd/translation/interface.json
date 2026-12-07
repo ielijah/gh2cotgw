@@ -159,15 +159,8 @@
     "file": "INIT.PRG;1",
     "offset": "4C96",
     "ja": "･\u001bKﾁﾝｷﾞｽ･ﾊｰﾝ\u001bHﾉ雄飛",
-    "ru": "Чингисхан",
-    "max_columns": 14
-  },
-  {
-    "file": "INIT.PRG;1",
-    "offset": "4CB6",
-    "ja": "･\u001bKﾓﾝｺﾞﾙ高原\u001bHﾉ統一",
-    "ru": "Монголия",
-    "max_columns": 14
+    "ru": "Путь Чингисхана",
+    "kind": "scenario_title"
   },
   {
     "file": "INIT.PRG;1",
@@ -321,24 +314,10 @@
   },
   {
     "file": "INIT.PRG;1",
-    "offset": "4C7C",
-    "ja": "･世界帝国ﾍﾉ道",
-    "ru": "Покорить мир",
-    "max_columns": 14
-  },
-  {
-    "file": "INIT.PRG;1",
     "offset": "4C8A",
     "ja": "･元朝ﾉ成立",
     "ru": "Эпоха Юань",
-    "max_columns": 14
-  },
-  {
-    "file": "INIT.PRG;1",
-    "offset": "4CAA",
-    "ja": "･源平ﾉ争乱",
-    "ru": "Гэмпэй",
-    "max_columns": 14
+    "kind": "scenario_title"
   },
   {
     "file": "INIT.PRG;1",

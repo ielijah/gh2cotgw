@@ -63,11 +63,18 @@ def call(pc,*args,native=False):
     assert u.reg_read(UC_M68K_REG_A7)==0x90004
     for i,reg in enumerate(saved):assert u.reg_read(reg)==0x12340000+i,(reg,hex(u.reg_read(reg)))
 def index(p):return p if p<120 else 118+((p>>12)&7)*224+(((p>>9)&7)%7)*32+((p>>4)&31)
-records=[0x7e002+26*i for i in range(66)]+[0x7f564+26*i for i in range(26)]
+records=[0x7f564+338*f+26*i for f in range(2) for i in range(8)]
+records += [0x7e002+26*i for i in range(109)]
+children=m['text_compositor']['children_limit']
+child_slots=[0xc000+children['pool'+str(f)]+22*i for f in range(2) for i in range(16)]
 def reset(ids):
     global failure
     failure=None;events.clear();put(HEADER,0,4);put(0xc000+d['state'],0)
     u.mem_write(DATA,b'\xcc'*(STRIDE*CAPACITY));u.mem_write(DATA+STRIDE*CAPACITY,b'GUARDEND')
+    from children_limit import MAGIC as CHILD_MAGIC
+    put(0xc000+children['state'],CHILD_MAGIC,4)
+    for a in child_slots:put(a+19,128,1)
+    put(0x7fda6,0,1)
     for i,a in enumerate(records):
         u.mem_write(a,bytes(26));put(a+23,0 if i<len(ids) else 128,1)
         if i<len(ids):put(a+24,ids[i])
@@ -96,6 +103,20 @@ replacement=list(range(100,110))+list(range(10,92))
 for a,p in zip(records,replacement):put(a+24,p)
 events.clear();call(0xc000+d['warm']);verify(replacement)
 assert get(HEADER+4)==92;cases+=1
+# Exercise the tail of the 109-record list, both families, expanded children
+# and the separate female preset bank used in the spouse selection screen.
+reset([])
+for a,p in [(records[15],51),(records[-1],0xc2f0)]:
+    put(a+23,0,1);put(a+24,p)
+for a,flag,p in [(child_slots[-1],0,43),(child_slots[12],32,5),(child_slots[1],32,0x8e00)]:
+    put(a+19,flag,1);put(a+20,p)
+put(0x7fda6,2,1);put(0x7f808+17,128,1);put(0x7f808+22+17,0,1);put(0x7f808+22+20,9)
+call(0xc000+d['warm']);verify([51,0xc2f0,43,79,0x8e00,83]);cases+=1
+# More live faces than slots: retain household priority, never loop or
+# repeatedly reload the same full set at the next menu.
+reset(list(range(105)));call(0xc000+d['warm']);verify(list(range(96)))
+events.clear();call(0xc000+d['warm']);assert not events
+put(records[0]+24,113);call(0xc000+d['warm']);verify([113]+list(range(1,96)));cases+=1
 for bad in ('open','seek','read'):
     reset([1,2]);failure=bad;call(0xc000+d['warm'])
     assert get(HEADER+4)==0 and get(0xc000+music['state']+2)==0

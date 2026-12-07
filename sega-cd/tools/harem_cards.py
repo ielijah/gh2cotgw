@@ -97,9 +97,11 @@ def apply(image,source,files,resized_files=None):
  root=b''.join(rows);assert len(root)<=2048
  image[20*2048:21*2048]=root+bytes(2048-len(root))
  pvd=16*2048;assert source[pvd:pvd+7]==b'\x01CD001\x01'
- image[pvd+80:pvd+88]=struct.pack('<I',len(image)//2048)+struct.pack('>I',len(image)//2048)
+ if cards:
+  image[pvd+80:pvd+88]=struct.pack('<I',len(image)//2048)+struct.pack('>I',len(image)//2048)
  base=files['XXX.PRG;1']['lba']*2048
  if not cards:
+  assert image[16*2048+80:16*2048+88]==source[16*2048+80:16*2048+88]
   return dict(resized_files=resized_files,resource=None,source_size=len(source),expanded_size=len(image),
               size=0,cards=[],groups=[],ranges=[(20*2048,2048)])
  helper=code()

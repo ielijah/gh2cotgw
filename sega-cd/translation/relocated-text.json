@@ -1,6 +1,51 @@
 [
   {
     "file": "INIT.PRG;1",
+    "offset": "4CB6",
+    "ja": "･\u001bKﾓﾝｺﾞﾙ高原\u001bHﾉ統一",
+    "ru": "Стяг Монголии",
+    "kind": "scenario_title",
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "INIT.PRG;1",
+        "offset": "150CA",
+        "before": "0006acb6"
+      }
+    ]
+  },
+  {
+    "file": "INIT.PRG;1",
+    "offset": "4CAA",
+    "ja": "･源平ﾉ争乱",
+    "ru": "Война Гэмпэй",
+    "kind": "scenario_title",
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "INIT.PRG;1",
+        "offset": "150CE",
+        "before": "0006acaa"
+      }
+    ]
+  },
+  {
+    "file": "INIT.PRG;1",
+    "offset": "4C7C",
+    "ja": "･世界帝国ﾍﾉ道",
+    "ru": "Покорение мира",
+    "kind": "scenario_title",
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "INIT.PRG;1",
+        "offset": "150DA",
+        "before": "0006ac7c"
+      }
+    ]
+  },
+  {
+    "file": "INIT.PRG;1",
     "offset": "4F30",
     "ja": "ﾌｹﾞﾁ",
     "ru": "Хугэчи",
@@ -2637,6 +2682,54 @@
         "file": "SMAIN.PRG;1",
         "offset": "1785A",
         "before": "00034352"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "28862",
+    "ja": "数量",
+    "ru": "Кол-во",
+    "kind": "interface_label",
+    "max_columns": 6,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "1A028",
+        "before": "00034862"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "28958",
+    "ja": "数量",
+    "ru": "Кол-во",
+    "kind": "interface_label",
+    "max_columns": 6,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "1A690",
+        "before": "00034958"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "289FC",
+    "ja": "数量",
+    "ru": "Кол-во",
+    "kind": "interface_label",
+    "max_columns": 6,
+    "max_lines": 1,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "1AA46",
+        "before": "000349fc"
       }
     ]
   },
@@ -6687,6 +6780,23 @@
         "file": "SMAIN.PRG;1",
         "offset": "A944",
         "before": "00056f4e"
+      }
+    ]
+  },
+  {
+    "file": "SMAIN.PRG;1",
+    "offset": "4CAB2",
+    "ja": "ｵ戯ﾚｦ… 姫様ﾊ\nｲﾗｯｼｬｲﾏｾﾝ",
+    "ru": "У вас нет дочери,\nготовой выйти замуж",
+    "kind": "dialogue_fragment",
+    "native_stream": true,
+    "max_columns": 22,
+    "max_lines": 2,
+    "references": [
+      {
+        "file": "SMAIN.PRG;1",
+        "offset": "17C5E",
+        "before": "00058ab2"
       }
     ]
   },

@@ -388,8 +388,6 @@ def patches(d):
         ('HEX.PRG;1',0xc8c2,'4eb9000100b0','enemy'),
         ('HEX.PRG;1',0xc118,'4eb900010060','deployment'),
         ('HEX.PRG;1',0xbb2e,'4eb90000fc90','deployment_ready'),
-        ('HEX.PRG;1',0x2f34,'4eb9000100b0','wait_repeat'),
-        ('HEX.PRG;1',0xc57a,'4eb9000100b0','wait_repeat'),
         ('HEX.PRG;1',0x104b6,'340002800000ffff','troop'),
     ]:
         yield file, off, old, '4eb9'+f'{d[name]:08x}'+('4e71' if len(old)==16 else '')

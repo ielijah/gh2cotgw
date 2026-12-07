@@ -82,7 +82,7 @@ def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=()):
     from selection_layout import allocate as allocate_selection_layout
     selection_layout=allocate_selection_layout(reserve,put,Code)
     from children_limit import allocate as allocate_children_limit
-    children_limit=allocate_children_limit(reserve,put,{p:pair_code(i) for i,p in enumerate(pairs)},Code,selection_layout)
+    children_limit=allocate_children_limit(reserve,put,{p:pair_code(i) for i,p in enumerate(pairs)},Code,selection_layout,main)
     from single_letters import prepare as prepare_singles, finish as finish_singles
     singles = prepare_singles(reserve)
     from music_titles import allocate as allocate_music
@@ -104,7 +104,7 @@ def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=()):
     from cd_music import allocate as allocate_cd_music
     cd_music=allocate_cd_music(reserve,put,Code)
     from portrait_cache import allocate as allocate_portrait_cache
-    portrait_cache=allocate_portrait_cache(reserve,put,Code,cd_music)
+    portrait_cache=allocate_portrait_cache(reserve,put,Code,cd_music,children_limit)
     from recruitment_text import allocate as allocate_recruitment_text
     recruitment_text=allocate_recruitment_text(reserve,put,{p:pair_code(i) for i,p in enumerate(pairs)},Code)
     from save_summary import allocate as allocate_save_summary
@@ -182,7 +182,7 @@ def install(main, codes, unused, pairs, rows, start_prompt=None, relocated=()):
     for entry in relocated:
         from text_encoding import encode, encode_fragment, encode_stream
         encoder = encode_stream if entry.get('native_stream') else encode
-        if entry.get('join_next'):
+        if entry.get('join_next') or entry.get('kind')=='scenario_title':
             encoder = encode_fragment
         data = encoder(entry['ru'], {pair:pair_code(i) for i,pair in enumerate(pairs)}) + b'\0'
         # Share unused tails of glyph cells between immutable text records.

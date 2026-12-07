@@ -6,6 +6,9 @@ def validate(entry, source, files):
     ending=entry.get('kind')=='ending_caption'
     dialogue=entry.get('kind') in ('dialogue_fragment','xxx_dialogue','battle_dialogue','init_dialogue')
     if entry.get('kind')=='music_title': assert len(entry['ru'].split('\n'))<=3 and all(len(line)<=12 for line in entry['ru'].split('\n'))
+    elif entry.get('kind')=='scenario_title':
+        from selection_layout import SCENARIO_FRAME
+        assert len(entry['ru'])<=SCENARIO_FRAME[2]-2 and '\n' not in entry['ru']
     elif ending: assert len(entry['ru'])<=30 and '\n' not in entry['ru']
     elif dialogue:
         assert len(entry['ru'].split('\n'))<=4 and all((len(x)+1)//2*2<=22 for x in entry['ru'].split('\n'))
@@ -16,6 +19,9 @@ def validate(entry, source, files):
     elif entry.get('kind')=='xxx_dialogue':
         assert file=='XXX.PRG;1' and off in (0x443c,0x444a,0x4450,0x4456,0x445c)
         load=0x66000;low,high=(0xe8a,0xe8e) if off==0x443c else (0x47ea,0x47fa)
+    elif entry.get('kind')=='scenario_title':
+        assert file=='INIT.PRG;1'
+        load=0x66000;low={0x4cb6:0x150ca,0x4caa:0x150ce,0x4c7c:0x150da}[off];high=low+4
     elif entry.get('kind')=='catalog_group':
         assert file=='INIT.PRG;1' and 0x14f78<=off<=0x14f8a
         load=0x66000;low,high=0x1774e,0x17776
@@ -38,7 +44,7 @@ def validate(entry, source, files):
         assert 0x4f00<=off<0x522a
         load=0x66000;low,high=0x16cc2,0x16f22
     elif entry.get('kind') in ('interface_label','dialogue_fragment'):
-        assert file=='SMAIN.PRG;1' and (0x26f40<=off<0x2b100 or off in (0x4af4e,0x4c7d8,0x4ca46,0x4cd60,0x4d48c))
+        assert file=='SMAIN.PRG;1' and (0x26f40<=off<0x2b100 or off in (0x4af4e,0x4c7d8,0x4ca46,0x4cab2,0x4cd60,0x4d48c))
         load=0xc000;low,high=0x4b000,0x4da00
     elif entry.get('kind')=='season':
         assert file=='SMAIN.PRG;1' and off in (0x26522,0x26526,0x2652a,0x2652e)

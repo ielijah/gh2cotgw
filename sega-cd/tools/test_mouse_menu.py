@@ -12,6 +12,32 @@ ROOT = Path(__file__).resolve().parents[1]
 ROUTE = json.loads((ROOT/'analysis/qa-bugs/cold-route.json').read_text())
 
 
+def check_scenario_titles(screen):
+    # Check the actual foreground pixels. A wrapped VRAM glyph ring can overwrite
+    # earlier rows even when the strings and the selector bounds are correct.
+    font = (ROOT/'assets/cyrillic-8x16.bin').read_bytes()
+    alphabet = ''.join(chr(ord('А')+n) for n in range(64))+'Ёё'
+    glyphs = {ch:font[n*16:n*16+16] for n,ch in enumerate(alphabet)}
+    glyphs[' '] = bytes(16)
+    stride = 1+3*int.from_bytes(screen[16:20], 'big')
+    pixels = zlib.decompress(screen[screen.index(b'IDAT')+4:])
+    titles = ('Стяг Монголии','Война Гэмпэй','Путь Чингисхана','Эпоха Юань','Покорение мира')
+    # An odd-length title must leave the colored stripe in the next tile intact.
+    stripe_x = 230  # Original right-hand stripe, just inside tile boundary 29.
+    text_x = stripe_x-6-8*max(map(len,titles))
+    for y in range(128,128+16*len(titles)):
+        p = y*stride+1+3*stripe_x
+        assert pixels[p:p+3] == bytes((0,206,98)), ('scenario frame',y)
+    for row,title in enumerate(titles):
+        color = bytes((32,238,98)) if row == 0 else bytes((238,238,238))
+        for col,ch in enumerate(title):
+            start = (128+16*row)*stride+1+(text_x+8*col)*3
+            for y,bits in enumerate(glyphs[ch]):
+                for x in range(8):
+                    p = start+y*stride+3*x
+                    assert (pixels[p:p+3] == color) == bool(bits & (128>>x)), (title,col,x,y)
+
+
 def check_opening(run, start_keys, main):
     # Reach the publisher and the voiced parchment through the installed disc.
     publisher = run('publisher',9150,keys=start_keys)
@@ -90,12 +116,15 @@ def run_suite(work):
     assert name == run('pad-card',550,'letter-group',keys=[(10,20,5),(65,75,5),(110,120,8)])
     for tag,source,ticks,pad_keys in [
         ('letters-cross','wives',[5]*5,[7]), ('letters-wrap','wives',[4],[6,4]),
-        ('short-name-list','letter-group',[5]*8,[5])]:
+        # Wrap to the last name, then past the first, regardless of group size.
+        ('short-name-list','letter-group',[4,5,5],[5])]:
         events=[(35+i*2,36+i*2,12,25,key) for i,key in enumerate(ticks)]
         keys=[(35+i*60,43+i*60,key) for i,key in enumerate(pad_keys)]
         assert run('wheel-'+tag,300,source,clicks=events)==run('pad-'+tag,300,source,keys=keys),tag
     scenarios = run('scenarios',500,'main-menu',clicks=[(30,36,125,136,2)])
+    check_scenario_titles(scenarios)
     assert scenarios != main
+    assert run('scenario-outside',240,'scenarios',clicks=[(30,36,75,198,0),(90,96,235,198,0)]) == scenarios
     assert run('back',500,'scenarios',clicks=[(30,34,128,125,3)]) == main
     player = run('fourth-scenario',1000,'scenarios',clicks=[(10,13,157,182,2)])
     assert player != scenarios

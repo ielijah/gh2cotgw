@@ -27,6 +27,22 @@ def call(pc,*args):
     return u.reg_read(UC_M68K_REG_D0)
 
 rng=random.Random(16)
+
+# Load a native save containing the six old scenario spellings. This covers
+# a promoted child, both army slots and both families' child pools.
+from scenario_names import LEGACY_FAMILY_NAMES
+applied={int(e['offset'],16):e for e in m['applied'] if e['file']=='SMAIN.PRG;1'}
+slots=[0x7e002+108*26,0x7f6b6+7*26,0x7f634,0x7f634+338,0x7f564,0x7e002]
+for off,dest in zip(LEGACY_FAMILY_NAMES,slots):
+    ja=applied[off]['ja'].encode('shift_jis')+b'\0'
+    u.mem_write(dest,ja.ljust(15,b'\0')+b'FLAG')
+longer=applied[LEGACY_FAMILY_NAMES[0]]['ja'].encode('shift_jis')+b'X\0'
+u.mem_write(0x7e002+26,longer)
+call(addr('unpack'))
+for off,dest in zip(LEGACY_FAMILY_NAMES,slots):
+    assert read(dest,15)==read(0xc000+off,15) and read(dest+15,4)==b'FLAG'
+assert read(0x7e002+26,len(longer))==longer
+for i in range(2):assert read(addr('pool'+str(i)),22)==read(0x7f634+i*338,22)
 def record(i,female=False):
     name=('Child%02d'%i).encode();return name+bytes(16-len(name))+bytes([i%14,rng.randrange(256),rng.randrange(256),(32 if female else 0)|rng.randrange(32)])+struct.pack('>H',600+i)
 countries=[0x7f1c8,0x7f1e4]
@@ -120,6 +136,26 @@ for female,start,selected,epilogue in ((False,0x23a4e,0x23b04,0x23bce),(True,0x2
             seen.append('last');u.reg_write(UC_M68K_REG_PC,epilogue)
     h=u.hook_add(UC_HOOK_CODE,menu_hook);call(start);u.hook_del(h)
     assert seen==['array','last']
+
+# Both failures used to go through the generic "nobody to assign" composer.
+# Check the real dispatcher, including the oldest selectable daughter in slot 16.
+from text_encoding import encode_fragment, encode_stream
+pair_codes = {k:bytes.fromhex(v) for k,v in m['paired_glyphs'].items()}
+no_daughter = encode_stream('У вас нет дочери,\nготовой выйти замуж',pair_codes)
+no_groom = encode_fragment('Нет подходящего\nжениха',pair_codes)
+for suitors,age,expected in [(0,None,no_daughter),(1,None,no_daughter),(0,7,no_daughter),(0,8,no_groom)]:
+    vacant = bytes(19)+b'\x80\0\0'
+    u.mem_write(addr('pool0'),vacant*16)
+    if age is not None:
+        child = bytearray(record(15,True)); child[16] = age
+        u.mem_write(addr('pool0')+15*22,bytes(child))
+    shown = []
+    def refusal_hook(uc,pc,size,data):
+        if pc==0x22f2c: ret(suitors)
+        elif pc==0x1a810:
+            shown.append(read(args(1)[0],80).split(b'\0')[0]); ret()
+    h=u.hook_add(UC_HOOK_CODE,refusal_hook); call(0x23bd8); u.hook_del(h)
+    assert shown==[expected],(suitors,age,shown)
 
 # Succession builds sixteen adult previews in the enlarged local frame, uses
 # the last child pointer and copies that preview before destroying all temps.

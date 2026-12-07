@@ -4,11 +4,16 @@ START,COUNT,STRIDE,BIO,COUNTS=0x15232,342,20,0x16fba,0x17776
 GROUPS=['А-Б','В-Г','Д-З','И-К','Л-М','Н-П','Р-С','Т-У','Ф-Ч','Ш-Я']
 WIFE_NAMES,WIFE_PORTRAITS,WIFE_BIOS,WIFE_COUNTS,WIFE_COUNT=0x16dc2,0x16f12,0x17512,0x17780,84
 
-def wives_plan(source,files,entries,relocated):
+def translated_names(source,files,entries,relocated,table,count):
  base=files['INIT.PRG;1']['lba']*2048
  translated={0x66000+int(e['offset'],16):e['ru'].strip() for e in entries+relocated if e['file']=='INIT.PRG;1'}
- pointers=struct.unpack_from('>84I',source,base+WIFE_NAMES)
- names=[translated[p] for p in pointers]
+ pointers=struct.unpack_from(f'>{count}I',source,base+table)
+ return [translated[p] for p in pointers]
+
+CHILD_NAMES,CHILD_COUNT=0x16cea,27
+
+def wives_plan(source,files,entries,relocated):
+ names=translated_names(source,files,entries,relocated,WIFE_NAMES,WIFE_COUNT)
  keys=[n.upper().replace('Ё','Е') for n in names]
  order=sorted(range(WIFE_COUNT),key=lambda i:keys[i])
  counts=[sum(g[0]<=keys[i][0]<=g[-1] for i in order) for g in GROUPS]
@@ -42,5 +47,6 @@ def apply(image,source,files,entries,relocated=()):
   for dest,old in enumerate(wo):
    image[base+table+dest*stride:base+table+(dest+1)*stride]=original[old*stride:(old+1)*stride]
  image[base+WIFE_COUNTS:base+WIFE_COUNTS+10]=bytes(wc)
- return dict(order=order,counts=counts,groups=GROUPS,record_start=START,biography_table=BIO,
+ child_names=translated_names(source,files,entries,list(relocated),CHILD_NAMES,CHILD_COUNT)
+ return dict(order=order,counts=counts,groups=GROUPS,record_start=START,biography_table=BIO,child_names=child_names,
              wives=dict(order=wo,counts=wc,names=[wn[i] for i in wo]))

@@ -23,11 +23,14 @@ ORDER_PROMPTS = (
 CARGO_PROMPTS = (
     (0x16bfe, 0x1a810, 0, 'В этой провинции\nнет золота'),
     (0x16c12, 0x1753e, 1, 'Куда послать\nпродовольствие?'),
+    (0x16ce0, 0x173be, 0, 'Сколько\nзолота?'),
 )
 TEXTS.extend(dict(ru=text) for order in ORDER_PROMPTS for text in order)
 TEXTS.extend(dict(ru=text) for _,_,_,text in CARGO_PROMPTS)
 ATTACK_GOLD = 'Недостаточно золота\nдля атаки'
 TEXTS.append(dict(ru=ATTACK_GOLD))
+NO_GROOM = 'Нет подходящего\nжениха'
+TEXTS.append(dict(ru=NO_GROOM))
 
 
 def allocate(reserve, put, Code, pairs):
@@ -142,6 +145,16 @@ def allocate(reserve, put, Code, pairs):
     c.emit('2f7c'+f'{0xc000+prompt:08x}'+'00044ef900011ac6')
     c.label('append'); c.emit('4ef900011ade')
     attack_gold = reserve(len(c.data),'attack_gold_reason'); put(attack_gold,c.finish())
+    groom_text = encode_fragment(NO_GROOM,pairs)+b'\0'
+    no_groom = reserve(len(groom_text),'no_groom'); put(no_groom,groom_text)
+    # D4 counts available generals. Always inspect the ruler's daughters first.
+    # Without a suitor, the original minimum age determines which reason to show.
+    c = Code(); c.emit('4a04'); c.branch('66','store')
+    c.emit('0c2a00080010'); c.branch('65','next')
+    c.emit('4ef900023bfa')
+    c.label('next'); c.emit('4ef900023c4c')
+    c.label('store'); c.emit('70001003e5484ef900023c46')
+    check_daughter = reserve(len(c.data),'marriage_eligibility'); put(check_daughter,c.finish())
     return dict(name_columns=NAME_COLUMNS, speed_initial=speed_initial, backgrounds=backgrounds,
                 background_bytes=3*NAME_COLUMNS*4, speech_pages=helper,
                 speech_pages_size=len(data), speech_native=native,
@@ -150,11 +163,15 @@ def allocate(reserve, put, Code, pairs):
                 roster_draw=roster_draw, policy_format=policy_format,
                 policy_columns=16, scout_prompt=scout_prompt, personnel_suffix=personnel_suffix,
                 character_card_y=17, action_cost_color=1, merchant_names=merchant_names,
-                order_tables=order_tables, cargo_hooks=cargo_hooks, attack_gold=attack_gold)
+                order_tables=order_tables, cargo_hooks=cargo_hooks, attack_gold=attack_gold,
+                no_groom=no_groom, check_daughter=check_daughter)
 
 
 def patches(data):
     result = [
+        (0x17bf8, '6618', '6018'),
+        (0x17bfa, '48790003449c6100f30c', '4879'+f'{0xc000+data["no_groom"]:08x}'+'60064e71'),
+        (0x17c40, '70001003e548', '4ef9'+f'{0xc000+data["check_daughter"]:08x}'),
         # Character cards must start below both expanded ruler/advisor plates.
         # D2 selects the frame/text row; D4 selects the matching label/icon map.
         (0xcea2, '7401', '7411'),
@@ -193,6 +210,7 @@ def patches(data):
         (0xb01e, '4eb900011034', '4eb9'+f'{0xc000+data["roster_draw"]:08x}'),
         # This prompt is a complete question; do not append generic "Хорошо?".
         (0x21b24, '00017460', '00017436'),
+        (0x2621a, '4eb900017460', '4eb900017436'),  # exit confirmation
         # Speed selection: update a complete ten-column second line inside
         # the compact speech frame, away from the arrow menu at column 25.
         (0xf730, '48780012', '48780008'),

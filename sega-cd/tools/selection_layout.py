@@ -6,30 +6,37 @@ LOAD = 0xc000
 INIT_LOAD = 0x66000
 INIT_END = 0x178de
 REVIEW_FRAME = (21,7,10,12)
+SCENARIO_FRAME = (12,15,17,12)  # Keep the original right edge at tile 29.
 
 
-def review_program():
-    # Keep the review-only sprite table and wrappers with their callers, in
-    # the remaining bytes of INIT's last CD sector.
+def init_menu_program():
+    # Each widened window borrows its native descriptor until the menu closes.
     data = bytearray()
-    _, _, width, height = REVIEW_FRAME
-    for y in range(0,height,4):
-        for x in range(0,width,4):
-            size = (min(4,width-x)-1)<<10 | (min(4,height-y)-1)<<8
-            data.extend(pack('>4H',8*y,size,0x6010,8*x))
-    def descriptor(c,width,sprites,count):
-        c.emit('33fc'+f'{width:04x}'+'000559cc')
-        for addr in (0x55a38,0x55a54):c.emit('13fc'+f'{width:04x}{addr:08x}')
-        c.emit('23fc'+f'{sprites:08x}'+'00055a04')
-        c.emit('13fc'+f'{count:04x}'+'00055a2a')
-    opened = INIT_END+len(data)
-    c=Code();descriptor(c,width,INIT_LOAD+INIT_END,len(data)//8)
-    c.emit('4ef900014d18');data.extend(c.finish())
-    closed = INIT_END+len(data)
-    c=Code();c.emit('2f2f00044eb900014da0588f')
-    descriptor(c,8,0x557d4,6);c.emit('4e75');data.extend(c.finish())
+    layout = {}
+    def descriptor(c,slot,width,sprites,count):
+        c.emit('33fc'+f'{width:04x}{0x559b4+4*slot:08x}')
+        for addr in (0x55a32,0x55a4e):c.emit('13fc'+f'{width:04x}{addr+slot:08x}')
+        c.emit('23fc'+f'{sprites:08x}{0x559ec+4*slot:08x}')
+        c.emit('13fc'+f'{count:04x}{0x55a24+slot:08x}')
+    for name,frame,slot,original in (
+        ('review',REVIEW_FRAME,6,(8,0x557d4,6)),
+        ('scenario',SCENARIO_FRAME,3,(16,0x556f4,12)),
+    ):
+        _, _, width, height = frame
+        table = len(data)
+        for y in range(0,height,4):
+            for x in range(0,width,4):
+                size = (min(4,width-x)-1)<<10 | (min(4,height-y)-1)<<8
+                data.extend(pack('>4H',8*y,size,0x6010,8*x))
+        layout[name+'_open'] = INIT_END+len(data)
+        c=Code();descriptor(c,slot,width,INIT_LOAD+INIT_END+table,(len(data)-table)//8)
+        c.emit('4ef900014d18');data.extend(c.finish())
+        layout[name+'_close'] = INIT_END+len(data)
+        c=Code();c.emit('2f2f00044eb900014da0588f')
+        descriptor(c,slot,*original);c.emit('4e75');data.extend(c.finish())
     assert INIT_END+len(data) <= (INIT_END+2047)//2048*2048
-    return bytes(data), dict(review_open=opened,review_close=closed,init_size=INIT_END+len(data))
+    layout['init_size'] = INIT_END+len(data)
+    return bytes(data), layout
 
 
 def allocate(reserve, put, Code):
@@ -50,7 +57,7 @@ def allocate(reserve, put, Code):
     out['roster_shadow_count'] = 25
     out['roster_shadow_first'] = 22
     out['roster_shadow_stack_bytes'] = 200
-    out.update(review_program()[1])
+    out.update(init_menu_program()[1])
     # The original 16x20 window saves 640 bytes per plane. A 20x20 frame
     # needs private 800-byte buffers, inside the selector's expanded stack.
     c=Code();c.emit('48e7fffe');call(c,0x14ea4)
@@ -90,11 +97,25 @@ def allocate(reserve, put, Code):
 
 def patches(d):
     jsr=lambda key:'4eb9'+f'{LOAD+d[key]:08x}'
-    review,layout=review_program()
+    menus,layout=init_menu_program()
     assert all(d[k]==v for k,v in layout.items())
     init_jsr=lambda key:'4eb9'+f'{INIT_LOAD+d[key]:08x}'
+    scenario_x, _, scenario_width, _ = SCENARIO_FRAME
+    scenario_text_x = f'4878{scenario_x+1:04x}'
     return [
-        ('INIT.PRG;1',INIT_END,bytes(len(review)).hex(),review.hex()),
+        ('INIT.PRG;1',INIT_END,bytes(len(menus)).hex(),menus.hex()),
+        # Scenario list, newline origin, native highlight and mouse hit area.
+        # The five rows share one glyph pattern ring. The stock
+        # 60-column pattern ring wraps the last row onto the first.
+        ('INIT.PRG;1',0xe82,'487800a3','487800af'),
+        ('INIT.PRG;1',0xe86,'48780068','48780060'),
+        ('INIT.PRG;1',0xe90,'4878000e',scenario_text_x),
+        ('INIT.PRG;1',0xe9e,'4878000e',scenario_text_x),
+        ('INIT.PRG;1',0xeba,'4878000d',f'4878{scenario_x:04x}'),
+        ('INIT.PRG;1',0xec0,'4eb900014d18',init_jsr('scenario_open')),
+        ('INIT.PRG;1',0xefa,'4878000e',f'4878{scenario_width-2:04x}'),
+        ('INIT.PRG;1',0xf02,'4878000e',scenario_text_x),
+        ('INIT.PRG;1',0xf10,'4eb900014da0',init_jsr('scenario_close')),
         # The native border builder now has room for 20x20 tiles. Other frame
         # descriptors retain their dimensions and use the same drawing path.
         ('SMAIN.PRG;1',0x8aa2,'4e56fd7c','4e56fcdc'),

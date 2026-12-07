@@ -75,6 +75,18 @@ def check(work):
     slots = open_list('slots','4878000f42a74878000f4eb900031a58')
     assert result('slot-second',slots,[click(170,89)]) & 255 == 2
     assert result('slot-next',slots,[page,click(170,89,start=150)]) & 255 == 11
+    # The load preview has its own release/press loops in INIT. Run both
+    # from the built disc, so this regression needs no personal save file.
+    inventory = json.loads((ROOT/'analysis/disc-inventory.json').read_text('utf8'))
+    init = next(f for f in inventory['files'] if f['path']=='INIT.PRG;1')
+    with (DISC.parent/'track01.iso').open('rb') as iso:
+        iso.seek(init['lba']*2048+0x13b0)
+        preview_wait = iso.read(0x13c4-0x13b0)
+    # The caller ignores which button ended the wait. Mark its fall-through.
+    preview = open_list('load-preview',preview_wait.hex()+'7001')
+    assert result('preview-hover',preview,[click(40,50,0)]) == waiting
+    assert result('preview-left',preview,[click(40,50)]) == result('preview-pad-c',preview,keys=[(30,34,8)]) == 1
+    assert result('preview-right',preview,[click(220,180,3)]) == result('preview-pad-b',preview,keys=[(30,34,0)]) == 1
     # Hover across two entries, leave the list over its page tab, then press
     # C on the controller. The last pointed row must still be active.
     for tag,source,x,y,expected in [('wives',wives,170,150,records[5]),
@@ -90,7 +102,6 @@ def check(work):
     room = work/'room.state'
     refresh(ROOT/'analysis/harem-menu.state',room,battle=False)
     state = bytearray(room.read_bytes())
-    inventory = json.loads((ROOT/'analysis/disc-inventory.json').read_text('utf8'))
     file = next(f for f in inventory['files'] if f['path']=='XXX.PRG;1')
     with (DISC.parent/'track01.iso').open('rb') as iso:
         iso.seek(file['lba']*2048)
